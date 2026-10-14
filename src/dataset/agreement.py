@@ -22,13 +22,17 @@ def compare(cases: Sequence[Mapping], labels: Sequence[Mapping]) -> dict:
 
     - attributes: 정답 속성마다 같은 판정을 냈는지 (라벨러가 빠뜨린 속성은 불일치)
     - attribute_sets: 속성 집합과 판정이 모두 정확히 같은 사례 수
-    - extra_attributes / missing_attributes: 라벨러가 더 적거나 빠뜨린 속성 수
-    중복 라벨 ID는 ValueError, 정답에 없는 라벨 ID는 unknown_case_ids로 보고한다.
+    - extra_attributes / missing_attributes: 라벨러가 더 적거나 빠뜨린 속성 수 (사례 전체 누락 포함)
+    - complete: 라벨과 정답의 사례 집합이 정확히 같은가 (False면 일치율을 결론에 쓰지 않는다)
+    정답·라벨 어느 쪽이든 중복 ID는 ValueError, 정답에 없는 라벨 ID는 unknown_case_ids로 보고한다.
     """
     ids = [label["case_id"] for label in labels]
     duplicated = sorted(i for i, n in Counter(ids).items() if n > 1)
     if duplicated:
         raise ValueError(f"라벨 case_id 중복: {duplicated}")
+    gold_dup = sorted(i for i, n in Counter(c["case_id"] for c in cases).items() if n > 1)
+    if gold_dup:
+        raise ValueError(f"정답 case_id 중복: {gold_dup}")
     by_id = {label["case_id"]: label for label in labels}
     gold_ids = {case["case_id"] for case in cases}
     action = tags = attr_agree = attr_total = exact_sets = extra = missing_attrs = 0
@@ -40,6 +44,7 @@ def compare(cases: Sequence[Mapping], labels: Sequence[Mapping]) -> dict:
         label = by_id.get(case["case_id"])
         if label is None:
             missing.append(case["case_id"])
+            missing_attrs += len(gold_attrs)   # 사례 전체 누락도 누락 속성으로 센다
             continue
         other = dict(label.get("attributes", {}))
         same_action = label["expected_action"] == gold["expected_action"]
@@ -65,6 +70,7 @@ def compare(cases: Sequence[Mapping], labels: Sequence[Mapping]) -> dict:
         "disagreements": disagreements,
         "missing_case_ids": missing,
         "unknown_case_ids": sorted(set(by_id) - gold_ids),
+        "complete": not missing and not (set(by_id) - gold_ids),
     }
 
 
@@ -80,8 +86,13 @@ def main(argv: Sequence[str] | None = None) -> int:
         print(f"입력을 읽을 수 없음: {exc}", file=sys.stderr)
         return 2
     labels = data["labels"] if isinstance(data, dict) else data
-    print(json.dumps(compare(cases, labels), ensure_ascii=False, indent=2))
-    return 0
+    try:
+        report = compare(cases, labels)
+    except (KeyError, ValueError) as exc:
+        print(f"비교 실패: {exc}", file=sys.stderr)
+        return 1
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    return 0 if report["complete"] else 1
 
 
 if __name__ == "__main__":

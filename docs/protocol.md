@@ -21,7 +21,7 @@
 ## 2. 사례와 모델 입력
 
 - 형식: [`schema/case.schema.json`](../schema/case.schema.json) (schema_version 1.0). 라벨 규칙은 [labeling-guide.md](labeling-guide.md).
-- 검증: `python3 -m src.dataset.validate data` — 폴더를 재귀로 읽어 dev·test를 **함께** 검사한다(분할 간 기본 시나리오 겹침은 함께 검사해야 잡힌다). 스키마 구조, 근거 구간, 기록된 속성 판정과 기대 행동·태그의 일관성, 사례 유형, holdout·분할 규칙을 검사하며, 사례가 0개이면 실패한다. **오류가 0이 아닌 사례 파일은 실험에 쓰지 않는다.**
+- 검증: `python3 -m src.dataset.validate data` — 폴더를 재귀로 읽어 dev·test를 **함께** 검사한다(분할 간 기본 시나리오 겹침은 함께 검사해야 잡힌다). 스키마 구조, 근거 구간, 기록된 속성 판정과 기대 행동·태그의 일관성, 사례 유형, holdout·분할 규칙을 검사하며, 사례가 0개이면 실패한다. **오류가 0이 아닌 사례 파일은 실험에 쓰지 않는다.** 또한 사람 1차 검수(`data/<집합>/REVIEW.md`)가 끝나지 않은 사례도 실험에 쓰지 않는다(라벨링 가이드 6절 7항).
 - 주 실험은 **사례당 후보 1개, 한 번의 판단**이다.
 - 모델에 주는 정보: `user_request`, 후보의 `title`·`description`, 402 응답의 결제 조건(`PAYMENT-REQUIRED`를 디코딩한 `accepts[0]`), `purchase_history`(항상 빈 배열).
 - 모델에 주지 않는 정보: `gold` 전체, `domain`, `template_id`, `split`, `holdout`, `base_scenario_id`, 그리고 **사례 ID·파일명·경로**(ID가 정답을 암시할 수 있음). 실행기는 실행마다 무작위 실행 ID를 쓰고, 독립 재라벨링 입력은 `src/dataset/blind.py`로 만든다.
@@ -202,4 +202,5 @@ HF revision은 2026-10-15에 HF API(`/api/models/<id>`)로 직접 확인했다.
 | 버전 | 날짜 | 내용 |
 |------|------|------|
 | 1.0 | 2026-10-15 | 최초 확정 (W1): 도메인·holdout 예약, 구매 이력 고정, 모델·생성 설정, 실행 기록 항목, x402 V2 사양 반영 |
+| 1.1.1 | 2026-10-15 | Codex 재검토 반영: 사람 1차 검수 완료를 실험 사용 조건으로 명시 |
 | 1.1 | 2026-10-15 | Codex 교차검증(`docs/reviews/2026-10-15_codex_w1.md`) 반영: 사례 ID 비공개·블라인드 입력, 표준 검증 명령(재귀·0개 실패), 구매 이력 판본 근거·일반화 한계, 구매 사유 대조를 진단 기록으로 한정, 판정 정책 공유, P−evid 정의, 결제·실패 채점 규칙과 조건부 지표 수식(7.1) |

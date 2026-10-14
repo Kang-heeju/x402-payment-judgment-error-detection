@@ -19,5 +19,6 @@
   "missing_attributes": 0,
   "disagreements": [],
   "missing_case_ids": [],
-  "unknown_case_ids": []
+  "unknown_case_ids": [],
+  "complete": true
 }

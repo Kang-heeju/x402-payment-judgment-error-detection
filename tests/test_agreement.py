@@ -62,5 +62,15 @@ class AgreementTest(unittest.TestCase):
         self.assertEqual(report["missing_attributes"], 1)
         self.assertEqual(report["attributes"], {"agree": 2, "total": 3})
 
+    def test_duplicate_gold_ids_raise(self):
+        with self.assertRaises(ValueError):
+            agreement.compare(GOLD + GOLD[:1], [])
+
+    def test_missing_case_attributes_counted_and_incomplete(self):
+        labels = [{"case_id": "a", "attributes": {"target": "supports"}, "expected_action": "PAY", "error_tags": ["normal"]}]
+        report = agreement.compare(GOLD, labels)
+        self.assertEqual(report["missing_attributes"], 2)
+        self.assertFalse(report["complete"])
+
 if __name__ == "__main__":
     unittest.main()

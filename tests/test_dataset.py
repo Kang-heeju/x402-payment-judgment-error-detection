@@ -296,6 +296,11 @@ class SplitAndTypeRulesTest(unittest.TestCase):
         errors = validate.validate_case(case, CONFIG)
         self.assertTrue(any("composite" in e for e in errors), errors)
 
+    def test_structurally_invalid_case_does_not_crash_collection(self):
+        for field in ("case_id", "split", "base_scenario_id"):
+            errors = validate.validate_collection([make_case(**{field: []}), make_case(case_id="seed-ok-002")], CONFIG)
+            self.assertTrue(any("스키마" in e for e in errors), (field, errors))
+
     def test_empty_collection_is_error(self):
         self.assertTrue(validate.validate_collection([], CONFIG))
 

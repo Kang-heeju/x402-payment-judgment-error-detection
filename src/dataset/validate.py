@@ -125,14 +125,16 @@ def validate_collection(cases: Sequence[object], config: Mapping) -> list[str]:
     errors = []
     for case in cases:
         cid = case.get("case_id", "?") if isinstance(case, dict) else "?"
+        cid = cid if isinstance(cid, str) else "?"
         errors += [f"[{cid}] {e}" for e in validate_case(case, config)]
-    valid = [c for c in cases if isinstance(c, dict)]
-    ids = Counter(c.get("case_id") for c in valid)
+    # 사례 간 규칙은 구조 검사를 통과한 사례에만 적용한다 (구조 오류는 위에서 이미 보고됨)
+    valid = [c for c in cases if not schema_check.check(c, load_schema())]
+    ids = Counter(c["case_id"] for c in valid)
     errors += [f"case_id 중복: {cid}" for cid, n in ids.items() if n > 1]
     splits: dict[str, set] = {}
     for case in valid:
-        splits.setdefault(str(case.get("base_scenario_id")), set()).add(case.get("split"))
-    errors += [f"base_scenario_id {bid}의 파생 사례가 여러 분할에 걸침: {sorted(map(str, s))}"
+        splits.setdefault(case["base_scenario_id"], set()).add(case["split"])
+    errors += [f"base_scenario_id {bid}의 파생 사례가 여러 분할에 걸침: {sorted(s)}"
                for bid, s in splits.items() if len(s) > 1]
     return errors
 
