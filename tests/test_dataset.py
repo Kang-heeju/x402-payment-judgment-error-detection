@@ -160,6 +160,13 @@ class ValidateCaseTest(unittest.TestCase):
         case["gold"]["attributes"][0]["evidence"][0]["end"] += 1
         self.assert_error(case, "quote")
 
+    def test_rule_checked_even_when_evidence_is_broken(self):
+        case = with_gold(make_case(), expected_action="REJECT")
+        case["gold"]["attributes"][0]["evidence"][0]["end"] += 1
+        errors = validate.validate_case(case, CONFIG)
+        self.assertTrue(any("quote" in e for e in errors), errors)
+        self.assertTrue(any("expected_action" in e for e in errors), errors)
+
     def test_not_stated_must_not_cite_evidence(self):
         case = make_case()
         case["gold"]["attributes"][0]["status"] = "not_stated"

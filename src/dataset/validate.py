@@ -187,9 +187,14 @@ def _check_gold(case: Mapping) -> list[str]:
         for c in case["candidates"]
         if isinstance(c, dict) and "service_id" in c and "description" in c
     }
-    attr_errors = _check_attributes(gold["attributes"], descriptions)
-    if attr_errors:
-        return attr_errors
+    errors += _check_attributes(gold["attributes"], descriptions)
+    # 근거 구간 오류가 있어도 속성·판정 값이 유효하면 결정 규칙은 계속 검사한다
+    structurally_valid = bool(gold["attributes"]) and all(
+        isinstance(a, dict) and a.get("attr") in labels.ATTRIBUTES and a.get("status") in labels.STATUSES
+        for a in gold["attributes"]
+    )
+    if not structurally_valid:
+        return errors
     action = labels.derive_action(gold["attributes"])
     tags = labels.derive_tags(gold["attributes"])
     if gold["expected_action"] != action:
