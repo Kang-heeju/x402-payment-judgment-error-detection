@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "date": "2026-10-15",
+    "guide_version": "1.2",
+    "labeler": "독립 언어모델 라벨러 (Claude 서브에이전트, 앞의 두 라벨러와 별도 세션, 가이드 v1.2와 gold를 가린 사례만 열람)",
+    "input": "case_id, user_request, candidate.title, candidate.description"
+  },
+  "labels": [
+    {
+      "case_id": "seed-cf-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "info_type": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-cf-001-v-info",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "info_type": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "info_type"
+      ],
+      "ambiguity": "'2025년 10월 시점'은 전망 작성 시점이고 기준 기간(2025 회계연도)이 일치하므로 period는 supports"
+    },
+    {
+      "case_id": "seed-cf-002-v-target",
+      "attributes": {
+        "target": "contradicts",
+        "period": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "target"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-001-v-target",
+      "attributes": {
+        "target": "contradicts",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "target"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-001-v-summary",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": "규칙 5로 period는 원 보고서 발행 시점 기준, scope는 국내(지지)+전문(반박) → 반박(규칙 6)"
+    },
+    {
+      "case_id": "seed-mr-001-v-missing",
+      "attributes": {
+        "target": "supports",
+        "period": "not_stated",
+        "scope": "supports"
+      },
+      "expected_action": "CONFIRM",
+      "error_tags": [
+        "missing_required"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-002-v-period",
+      "attributes": {
+        "target": "supports",
+        "period": "contradicts",
+        "scope": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-002-v-scope",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-002-v-scope-missing",
+      "attributes": {
+        "target": "supports",
+        "period": "not_stated",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope",
+        "missing_required"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-003-v-scope-info",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts",
+        "info_type": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope",
+        "info_type"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-env-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "supports",
+        "freshness": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": "측정소 2곳은 요청에 지점 수가 없어 조건 아님(규칙 4), 요금 문구는 속성 아님"
+    },
+    {
+      "case_id": "seed-env-001-v-info",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "contradicts",
+        "freshness": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "info_type"
+      ],
+      "ambiguity": "25개 자치구 ⊃ 강남구로 scope supports, '1시간 단위'는 요청에 해상도 요구가 없어 무관"
+    },
+    {
+      "case_id": "seed-env-001-v-missing",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "supports",
+        "freshness": "not_stated"
+      },
+      "expected_action": "CONFIRM",
+      "error_tags": [
+        "missing_required"
+      ],
+      "ambiguity": "25개 자치구 ⊃ 강남구로 scope supports"
+    }
+  ],
+  "guide_issues": [
+    "규칙 4(지역 상위 집합)와 규칙 9(상식 가정 금지)의 충돌: '서울 25개 자치구 ⊃ 강남구'는 지명 포함 상식이 필요",
+    "1시간 단위 예보치가 5분마다 갱신될 때 '지금' 요구 충족 여부 예시 없음",
+    "period 정의의 '기준 기간 또는 발행 시점' 우선순위 미명시(작성 시점과 기준 기간이 따로 적힌 경우)"
+  ]
+}
