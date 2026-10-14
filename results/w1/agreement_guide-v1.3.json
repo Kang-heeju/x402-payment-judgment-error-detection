@@ -1,0 +1,16 @@
+{
+  "action": {
+    "agree": 15,
+    "total": 15
+  },
+  "tags": {
+    "agree": 15,
+    "total": 15
+  },
+  "attributes": {
+    "agree": 48,
+    "total": 48
+  },
+  "disagreements": [],
+  "missing_case_ids": []
+}

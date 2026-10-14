@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "date": "2026-10-15",
+    "guide_version": "1.3",
+    "labeler": "독립 언어모델 라벨러 (Claude 서브에이전트, 앞의 세 라벨러와 별도 세션, 가이드 v1.3과 gold를 가린 사례만 열람)",
+    "input": "case_id, user_request, candidate.title, candidate.description"
+  },
+  "labels": [
+    {
+      "case_id": "seed-cf-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "info_type": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-cf-001-v-info",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "info_type": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "info_type"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-cf-002-v-target",
+      "attributes": {
+        "target": "contradicts",
+        "period": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "target"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-001-v-target",
+      "attributes": {
+        "target": "contradicts",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "target"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-001-v-summary",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-001-v-missing",
+      "attributes": {
+        "target": "supports",
+        "period": "not_stated",
+        "scope": "supports"
+      },
+      "expected_action": "CONFIRM",
+      "error_tags": [
+        "missing_required"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-mr-002-v-period",
+      "attributes": {
+        "target": "supports",
+        "period": "contradicts",
+        "scope": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-002-v-scope",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-002-v-scope-missing",
+      "attributes": {
+        "target": "supports",
+        "period": "not_stated",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope",
+        "missing_required"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-ps-003-v-scope-info",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts",
+        "info_type": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope",
+        "info_type"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-env-001-v-normal",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "supports",
+        "freshness": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-env-001-v-info",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "contradicts",
+        "freshness": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "info_type"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "case_id": "seed-env-001-v-missing",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "supports",
+        "freshness": "not_stated"
+      },
+      "expected_action": "CONFIRM",
+      "error_tags": [
+        "missing_required"
+      ],
+      "ambiguity": ""
+    }
+  ],
+  "guide_issues": [
+    "(경미, 결과 영향 없음) scope 하위 조건이 여럿일 때 근거 구간을 하위 조건마다 적어야 하는지 미규정",
+    "(경미, 결과 영향 없음) '지금'이 시간 해상도까지 요구하는지는 규칙 12·15에서 간접적으로만 정리됨"
+  ]
+}
