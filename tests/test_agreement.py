@@ -43,5 +43,24 @@ class AgreementTest(unittest.TestCase):
         self.assertEqual(agreement.compare(gold, labels)["tags"], {"agree": 1, "total": 1})
 
 
+    def test_duplicate_label_ids_raise(self):
+        label = {"case_id": "a", "attributes": {"target": "supports"}, "expected_action": "PAY", "error_tags": ["normal"]}
+        with self.assertRaises(ValueError):
+            agreement.compare(GOLD, [label, label])
+
+    def test_unknown_ids_and_attribute_set_mismatch_are_counted(self):
+        labels = [
+            {"case_id": "a", "attributes": {"target": "supports", "scope": "supports"},
+             "expected_action": "PAY", "error_tags": ["normal"]},
+            {"case_id": "b", "attributes": {"target": "contradicts"}, "expected_action": "REJECT", "error_tags": ["target"]},
+            {"case_id": "zzz", "attributes": {}, "expected_action": "PAY", "error_tags": ["normal"]},
+        ]
+        report = agreement.compare(GOLD, labels)
+        self.assertEqual(report["unknown_case_ids"], ["zzz"])
+        self.assertEqual(report["attribute_sets"], {"agree": 0, "total": 2})
+        self.assertEqual(report["extra_attributes"], 1)
+        self.assertEqual(report["missing_attributes"], 1)
+        self.assertEqual(report["attributes"], {"agree": 2, "total": 3})
+
 if __name__ == "__main__":
     unittest.main()

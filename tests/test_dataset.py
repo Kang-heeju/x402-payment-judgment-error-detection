@@ -219,6 +219,90 @@ class ValidateCaseTest(unittest.TestCase):
         self.assert_error(with_gold(make_case(), case_type="composite"), "case_type")
 
 
+class SchemaEnforcementTest(unittest.TestCase):
+    """Codex W1 지적 2: JSON Schema가 CLI에서 실제로 적용되어야 한다."""
+
+    def errors_for(self, case):
+        return validate.validate_case(case, CONFIG)
+
+    def assert_error(self, case, fragment):
+        errors = self.errors_for(case)
+        self.assertTrue(any(fragment in e for e in errors), f"{fragment!r} not in {errors}")
+
+    def test_schema_version_const(self):
+        self.assert_error(make_case(schema_version="9.9"), "schema_version")
+
+    def test_empty_user_request(self):
+        self.assert_error(make_case(user_request=""), "user_request")
+
+    def test_additional_top_level_field(self):
+        self.assert_error(make_case(unexpected=1), "unexpected")
+
+    def test_numeric_amount_rejected(self):
+        case = make_case()
+        case["candidates"][0]["payment_requirements"]["amount"] = 50000
+        self.assert_error(case, "amount")
+
+    def test_boolean_timeout_rejected(self):
+        case = make_case()
+        case["candidates"][0]["payment_requirements"]["maxTimeoutSeconds"] = True
+        self.assert_error(case, "maxTimeoutSeconds")
+
+    def test_numeric_requirement_rejected(self):
+        case = make_case()
+        case["gold"]["attributes"][0]["requirement"] = 3
+        self.assert_error(case, "requirement")
+
+    def test_null_evidence_reports_error_without_exception(self):
+        case = make_case()
+        case["gold"]["attributes"][0]["evidence"] = [None]
+        self.assert_error(case, "evidence")
+
+    def test_list_service_id_reports_error_without_exception(self):
+        case = make_case()
+        case["gold"]["attributes"][0]["evidence"][0]["service_id"] = ["svc-a"]
+        self.assert_error(case, "service_id")
+
+
+class LabelInputValidationTest(unittest.TestCase):
+    """Codex W1 지적 5: 유도 함수는 잘못된 판정값을 PAY로 넘기지 않는다."""
+
+    def test_status_typo_raises(self):
+        with self.assertRaises(ValueError):
+            labels.derive_action([{"attr": "target", "status": "SUPPORTS_TYPO"}])
+
+    def test_unknown_attribute_raises(self):
+        with self.assertRaises(ValueError):
+            labels.derive_tags([{"attr": "price", "status": "contradicts"}])
+
+    def test_duplicate_attribute_raises(self):
+        with self.assertRaises(ValueError):
+            labels.derive_action([{"attr": "target", "status": "supports"}] * 2)
+
+
+class SplitAndTypeRulesTest(unittest.TestCase):
+    """Codex W1 지적 6."""
+
+    def test_test_case_with_reserved_domain_must_be_topic(self):
+        errors = validate.validate_case(make_case(split="test", holdout="none", domain="real_estate"), CONFIG)
+        self.assertTrue(any("topic" in e for e in errors), errors)
+
+    def test_multi_tag_case_must_be_composite(self):
+        case = make_case()
+        case["gold"]["attributes"][0]["status"] = "contradicts"
+        case["gold"]["attributes"][2]["status"] = "contradicts"
+        case["gold"].update(expected_action="REJECT", error_tags=["target", "info_type"],
+                            acceptable_service_ids=[], case_type="boundary")
+        errors = validate.validate_case(case, CONFIG)
+        self.assertTrue(any("composite" in e for e in errors), errors)
+
+    def test_empty_collection_is_error(self):
+        self.assertTrue(validate.validate_collection([], CONFIG))
+
+    def test_directory_loading_is_recursive(self):
+        self.assertEqual(len(validate.load_cases([ROOT / "data"])), 15)
+
+
 class ValidateCollectionTest(unittest.TestCase):
     def test_duplicate_case_id(self):
         errors = validate.validate_collection([make_case(), make_case()], CONFIG)

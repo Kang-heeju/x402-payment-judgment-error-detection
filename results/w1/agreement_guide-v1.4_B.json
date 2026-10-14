@@ -1,0 +1,23 @@
+{
+  "action": {
+    "agree": 15,
+    "total": 15
+  },
+  "tags": {
+    "agree": 15,
+    "total": 15
+  },
+  "attributes": {
+    "agree": 48,
+    "total": 48
+  },
+  "attribute_sets": {
+    "agree": 15,
+    "total": 15
+  },
+  "extra_attributes": 0,
+  "missing_attributes": 0,
+  "disagreements": [],
+  "missing_case_ids": [],
+  "unknown_case_ids": []
+}

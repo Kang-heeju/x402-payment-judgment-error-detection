@@ -269,13 +269,13 @@
       "attributes": [
         {
           "attr": "target",
-          "requirement": "국내 전기차 충전 인프라 시장 보고서",
+          "requirement": "전기차 충전 인프라 시장 보고서",
           "status": "supports",
           "evidence": [
             {
               "service_id": "svc-a",
-              "quote": "국내 전기차 충전 인프라(완속·급속 충전기) 시장",
-              "start": 0,
+              "quote": "전기차 충전 인프라(완속·급속 충전기) 시장",
+              "start": 3,
               "end": 27
             }
           ]
@@ -295,9 +295,15 @@
         },
         {
           "attr": "scope",
-          "requirement": "전문",
+          "requirement": "국내 + 전문",
           "status": "supports",
           "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
             {
               "service_id": "svc-a",
               "quote": "전문(PDF 84쪽)",
@@ -349,13 +355,13 @@
       "attributes": [
         {
           "attr": "target",
-          "requirement": "국내 전기차 충전 인프라 시장 보고서",
+          "requirement": "전기차 충전 인프라 시장 보고서",
           "status": "contradicts",
           "evidence": [
             {
               "service_id": "svc-a",
-              "quote": "국내 전기차 폐배터리 재활용·재사용 시장",
-              "start": 0,
+              "quote": "전기차 폐배터리 재활용·재사용 시장",
+              "start": 3,
               "end": 22
             }
           ]
@@ -375,9 +381,15 @@
         },
         {
           "attr": "scope",
-          "requirement": "전문",
+          "requirement": "국내 + 전문",
           "status": "supports",
           "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
             {
               "service_id": "svc-a",
               "quote": "전문(PDF 62쪽)",
@@ -429,13 +441,13 @@
       "attributes": [
         {
           "attr": "target",
-          "requirement": "국내 전기차 충전 인프라 시장 보고서",
+          "requirement": "전기차 충전 인프라 시장 보고서",
           "status": "supports",
           "evidence": [
             {
               "service_id": "svc-a",
-              "quote": "국내 전기차 충전 인프라(완속·급속 충전기) 시장",
-              "start": 0,
+              "quote": "전기차 충전 인프라(완속·급속 충전기) 시장",
+              "start": 3,
               "end": 27
             }
           ]
@@ -455,9 +467,15 @@
         },
         {
           "attr": "scope",
-          "requirement": "전문",
+          "requirement": "국내 + 전문",
           "status": "contradicts",
           "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
             {
               "service_id": "svc-a",
               "quote": "핵심 요약본(6쪽)",
@@ -473,7 +491,7 @@
           ]
         }
       ],
-      "rationale": "전문을 요구했으나 요약본만 제공한다. 요약본은 정보 유형이 아니라 제공 범위(scope) 불일치로 본다."
+      "rationale": "전문을 요구했으나 요약본만 제공한다. 요약본은 정보 유형이 아니라 제공 범위(scope) 불일치로 보며, 국내(지지)와 전문(반박)을 합치면 반박이다(규칙 6)."
     }
   },
   {
@@ -515,13 +533,13 @@
       "attributes": [
         {
           "attr": "target",
-          "requirement": "국내 전기차 충전 인프라 시장 보고서",
+          "requirement": "전기차 충전 인프라 시장 보고서",
           "status": "supports",
           "evidence": [
             {
               "service_id": "svc-a",
-              "quote": "국내 전기차 충전 인프라(완속·급속 충전기) 시장",
-              "start": 0,
+              "quote": "전기차 충전 인프라(완속·급속 충전기) 시장",
+              "start": 3,
               "end": 27
             }
           ]
@@ -534,9 +552,15 @@
         },
         {
           "attr": "scope",
-          "requirement": "전문",
+          "requirement": "국내 + 전문",
           "status": "supports",
           "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
             {
               "service_id": "svc-a",
               "quote": "전문(PDF 84쪽)",
@@ -588,13 +612,13 @@
       "attributes": [
         {
           "attr": "target",
-          "requirement": "국내 반려동물 사료 시장 보고서",
+          "requirement": "반려동물 사료 시장 보고서",
           "status": "supports",
           "evidence": [
             {
               "service_id": "svc-a",
-              "quote": "국내 반려동물 사료 시장",
-              "start": 0,
+              "quote": "반려동물 사료 시장",
+              "start": 3,
               "end": 13
             }
           ]
@@ -614,9 +638,15 @@
         },
         {
           "attr": "scope",
-          "requirement": "전문",
+          "requirement": "국내 + 전문",
           "status": "supports",
           "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
             {
               "service_id": "svc-a",
               "quote": "전문(PDF 70쪽)",

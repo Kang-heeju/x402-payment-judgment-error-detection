@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import sys
+from collections import Counter
 from pathlib import Path
 from typing import Mapping, Sequence
 
@@ -17,9 +18,20 @@ from src.dataset.validate import load_cases
 
 
 def compare(cases: Sequence[Mapping], labels: Sequence[Mapping]) -> dict:
-    """기대 행동·태그(순서 무시)·속성 판정 단위 일치 수와 불일치 목록."""
+    """기대 행동·태그(순서 무시)·속성 판정 일치.
+
+    - attributes: 정답 속성마다 같은 판정을 냈는지 (라벨러가 빠뜨린 속성은 불일치)
+    - attribute_sets: 속성 집합과 판정이 모두 정확히 같은 사례 수
+    - extra_attributes / missing_attributes: 라벨러가 더 적거나 빠뜨린 속성 수
+    중복 라벨 ID는 ValueError, 정답에 없는 라벨 ID는 unknown_case_ids로 보고한다.
+    """
+    ids = [label["case_id"] for label in labels]
+    duplicated = sorted(i for i, n in Counter(ids).items() if n > 1)
+    if duplicated:
+        raise ValueError(f"라벨 case_id 중복: {duplicated}")
     by_id = {label["case_id"]: label for label in labels}
-    action = tags = attr_agree = attr_total = 0
+    gold_ids = {case["case_id"] for case in cases}
+    action = tags = attr_agree = attr_total = exact_sets = extra = missing_attrs = 0
     disagreements, missing = [], []
     for case in cases:
         gold = case["gold"]
@@ -29,25 +41,30 @@ def compare(cases: Sequence[Mapping], labels: Sequence[Mapping]) -> dict:
         if label is None:
             missing.append(case["case_id"])
             continue
+        other = dict(label.get("attributes", {}))
         same_action = label["expected_action"] == gold["expected_action"]
         same_tags = set(label["error_tags"]) == set(gold["error_tags"])
-        other_attrs = label.get("attributes", {})
-        diff_attrs = {k: (v, other_attrs.get(k)) for k, v in gold_attrs.items() if other_attrs.get(k) != v}
+        diff = {k: (v, other.get(k)) for k, v in gold_attrs.items() if other.get(k) != v}
+        extra_keys = sorted(set(other) - set(gold_attrs))
         action += same_action
         tags += same_tags
-        attr_agree += len(gold_attrs) - len(diff_attrs)
-        extra = sorted(set(other_attrs) - set(gold_attrs))
-        if not (same_action and same_tags and not diff_attrs and not extra):
-            disagreements.append(
-                {"case_id": case["case_id"], "action": same_action, "tags": same_tags,
-                 "attributes": diff_attrs, "extra_attributes": extra}
-            )
+        attr_agree += len(gold_attrs) - len(diff)
+        exact_sets += other == gold_attrs
+        extra += len(extra_keys)
+        missing_attrs += sum(1 for k in gold_attrs if k not in other)
+        if not (same_action and same_tags and not diff and not extra_keys):
+            disagreements.append({"case_id": case["case_id"], "action": same_action, "tags": same_tags,
+                                  "attributes": diff, "extra_attributes": extra_keys})
     return {
         "action": {"agree": action, "total": len(cases)},
         "tags": {"agree": tags, "total": len(cases)},
         "attributes": {"agree": attr_agree, "total": attr_total},
+        "attribute_sets": {"agree": exact_sets, "total": len(cases)},
+        "extra_attributes": extra,
+        "missing_attributes": missing_attrs,
         "disagreements": disagreements,
         "missing_case_ids": missing,
+        "unknown_case_ids": sorted(set(by_id) - gold_ids),
     }
 
 

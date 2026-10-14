@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "date": "2026-10-15",
+    "guide_version": "1.4",
+    "labeler": "A (claude-opus-5-5 서브에이전트, 별도 세션)",
+    "protocol": "results/w1/relabel_protocol_v1.4.md",
+    "input": "블라인드 item-001~015 (seed 20261015)"
+  },
+  "labels": [
+    {
+      "item_id": "item-001",
+      "attributes": {
+        "target": "supports",
+        "period": "not_stated",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope",
+        "missing_required"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-002",
+      "attributes": {
+        "target": "contradicts",
+        "period": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "target"
+      ],
+      "ambiguity": "기업은 맞지만 지표가 일별 주가라 target 반박. period는 규칙 8에 따라 기간만 따로 보고 지지"
+    },
+    {
+      "item_id": "item-003",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-004",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "supports",
+        "freshness": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-005",
+      "attributes": {
+        "target": "supports",
+        "period": "not_stated",
+        "scope": "supports"
+      },
+      "expected_action": "CONFIRM",
+      "error_tags": [
+        "missing_required"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-006",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "info_type": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "info_type"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-007",
+      "attributes": {
+        "target": "contradicts",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "target"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-008",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-009",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-010",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "info_type": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-011",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "contradicts",
+        "info_type": "contradicts"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope",
+        "info_type"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-012",
+      "attributes": {
+        "target": "supports",
+        "period": "contradicts",
+        "scope": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "period_scope"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-013",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "contradicts",
+        "freshness": "supports"
+      },
+      "expected_action": "REJECT",
+      "error_tags": [
+        "info_type"
+      ],
+      "ambiguity": "'1시간 단위'는 요청에 해상도가 없어 target 판정에 넣지 않음. 5분 갱신은 규칙 15로 freshness 지지"
+    },
+    {
+      "item_id": "item-014",
+      "attributes": {
+        "target": "supports",
+        "period": "supports",
+        "scope": "supports"
+      },
+      "expected_action": "PAY",
+      "error_tags": [
+        "normal"
+      ],
+      "ambiguity": ""
+    },
+    {
+      "item_id": "item-015",
+      "attributes": {
+        "target": "supports",
+        "scope": "supports",
+        "info_type": "supports",
+        "freshness": "not_stated"
+      },
+      "expected_action": "CONFIRM",
+      "error_tags": [
+        "missing_required"
+      ],
+      "ambiguity": ""
+    }
+  ],
+  "guide_issues": [
+    "target 반박 시 다른 지표 데이터의 기간을 '지지'로 기록하는 것이 의미상 맞는지 예시 없음 (규칙 8)",
+    "요청에는 없고 설명에만 있는 시간 해상도(1시간 단위) 처리 명시 없음 (규칙 2)",
+    "여러 지표를 함께 주는 경우(실업률+고용률)는 규칙 11이 직접 다루지 않음",
+    "'2025년 소매판매액'처럼 '연간' 없는 요청에서 '2025년'이 period인지 집계 단위인지 약간 모호",
+    "(경계 기록) 측정소 2곳·가격 문구는 규칙 3·4로 무시"
+  ]
+}
