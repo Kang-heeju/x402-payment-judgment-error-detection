@@ -22,7 +22,8 @@ class FakeResponse(io.BytesIO):
 
 def opener_returning(payload, seen):
     def opener(request, timeout):
-        seen.append({"body": json.loads(request.data.decode("utf-8")), "headers": dict(request.header_items()),
+        body = json.loads(request.data.decode("utf-8")) if request.data else None
+        seen.append({"body": body, "headers": dict(request.header_items()),
                      "timeout": timeout})
         return FakeResponse(json.dumps(payload).encode("utf-8"))
     return opener
@@ -30,7 +31,8 @@ def opener_returning(payload, seen):
 
 OK_PAYLOAD = {"provider": "DeepInfra", "model": "qwen/qwen3.8-27b",
               "choices": [{"message": {"content": '{"action": "PAY", "reason": "ok"}'}}],
-              "usage": {"prompt_tokens": 812, "completion_tokens": 1534}}
+              "usage": {"prompt_tokens": 812, "completion_tokens": 1534, "cost": 0.0029,
+                        "completion_tokens_details": {"reasoning_tokens": 1400}}}
 
 
 class RequestBodyTest(unittest.TestCase):
@@ -50,6 +52,7 @@ class RequestBodyTest(unittest.TestCase):
         self.assertEqual((response.input_tokens, response.output_tokens, response.provider),
                          (812, 1534, "DeepInfra"))
         self.assertEqual(client.model_record["quantization"], "bf16")
+        self.assertEqual((response.reasoning_tokens, response.cost_usd), (1400, 0.0029))
 
     def test_api_error_payload(self):
         client = llm.OpenRouterClient("dev", "k", CONFIG, opener=opener_returning({"error": {"code": 404}}, []))
@@ -70,6 +73,23 @@ class RequestBodyTest(unittest.TestCase):
         with self.assertRaisesRegex(llm.LLMError, "HTTP 400"):
             self.client_with(opener).complete([], prompts.DECISION_SCHEMA, 0)
         self.assertEqual(len(calls), 1)
+
+    def test_credit_exhaustion_is_account_error_not_retried(self):
+        calls = []
+
+        def opener(request, timeout):
+            calls.append(1)
+            raise urllib.error.HTTPError(request.full_url, 402, "pay", {}, io.BytesIO(b"in_flight_budget_exhausted"))
+        with self.assertRaises(llm.AccountError):
+            self.client_with(opener).complete([], prompts.DECISION_SCHEMA, 0)
+        self.assertEqual(len(calls), 1)
+        self.assertFalse(issubclass(llm.AccountError, llm.LLMError))
+
+    def test_remaining_credits(self):
+        payload = {"data": {"total_credits": 10, "total_usage": 2.5}}
+        self.assertEqual(llm.remaining_credits("k", opener=opener_returning(payload, [])), 7.5)
+        with self.assertRaises(llm.LLMError):
+            llm.remaining_credits("k", opener=opener_returning({"oops": 1}, []))
 
     def test_rate_limit_retried_with_backoff_then_succeeds(self):
         responses = [urllib.error.HTTPError("u", 429, "rate", {}, io.BytesIO(b"slow")), None]
@@ -116,6 +136,18 @@ class ApiKeyTest(unittest.TestCase):
     def test_missing(self):
         with self.assertRaises(llm.LLMError):
             llm.load_api_key({}, Path("/nonexistent"))
+
+    def test_1password_reference_is_resolved(self):
+        seen = []
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / ".env"
+            path.write_text(f'{llm.API_KEY_ENV}="op://Vault/Item/credential"\n', encoding="utf-8")
+            key = llm.load_api_key({}, path, resolve=lambda ref: seen.append(ref) or "sk-real")
+        self.assertEqual(key, "sk-real")
+        self.assertEqual(seen, ["op://Vault/Item/credential"])
+
+    def test_plain_key_not_resolved(self):
+        self.assertEqual(llm.load_api_key({llm.API_KEY_ENV: "sk-x"}, Path("/x"), resolve=lambda r: 1 / 0), "sk-x")
 
 
 class GenConfigHashTest(unittest.TestCase):

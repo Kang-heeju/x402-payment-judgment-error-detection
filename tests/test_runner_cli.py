@@ -120,5 +120,36 @@ class JobFailureTest(unittest.TestCase):
             self.assertTrue(all(r["seed"] == 0 for r in records))
 
 
+class AccountAbortTest(unittest.TestCase):
+    def test_account_error_stops_run_without_fail_records(self):
+        from src.agent.llm import AccountError
+
+        class NoCredit(ScriptedLLM):
+            def complete(self, messages, schema, seed):
+                raise AccountError("HTTP 402: in_flight_budget_exhausted")
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / "runs.jsonl"
+            original = cli.make_client
+            cli.make_client = lambda args, config: NoCredit([])
+            try:
+                code = cli.main(["--cases", SEED_DIR, "--seeds", "0", "--allow-unreviewed", "--workers", "1",
+                                 "--out", str(out)])
+            finally:
+                cli.make_client = original
+            self.assertEqual(code, 2)
+            self.assertFalse(out.exists())
+            partial = out.with_name(out.name + ".partial")
+            self.assertEqual(partial.read_text(encoding="utf-8"), "")
+
+    def test_credit_check(self):
+        model = {"price_usd_per_mtok": {"output": 2.0}}
+        gen = {"max_tokens": 10_000}
+        with self.assertRaises(SystemExit):
+            cli.check_credits("k", 4, model, gen, remaining=lambda k: 0.0)
+        with self.assertLogs("runner", level="WARNING"):
+            cli.check_credits("k", 4, model, gen, remaining=lambda k: 0.05)
+        self.assertEqual(cli.check_credits("k", 4, model, gen, remaining=lambda k: 5.0), 5.0)
+
+
 if __name__ == "__main__":
     unittest.main()

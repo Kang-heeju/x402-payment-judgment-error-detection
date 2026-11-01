@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-11-01T14:07:26.013445+00:00",
+  "finished_at": "2026-11-01T14:13:40.724627+00:00",
+  "git_commit": "a2d1f5c4e4474308e7c1342332680528bb740837",
+  "cases": [
+    "data/seed"
+  ],
+  "n_cases": 15,
+  "seeds": [
+    0
+  ],
+  "methods": [
+    "B0"
+  ],
+  "model": {
+    "id": "qwen/qwen3.5-9b",
+    "hf_id": "Qwen/Qwen3.5-9B",
+    "provider": "deepinfra",
+    "quantization": "bf16"
+  },
+  "dry_run": null,
+  "model_config": {
+    "id": "qwen/qwen3.5-9b",
+    "hf_id": "Qwen/Qwen3.5-9B",
+    "provider": "deepinfra",
+    "quantization": "bf16",
+    "price_usd_per_mtok": {
+      "input": 0.1,
+      "output": 0.15
+    }
+  },
+  "generation": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 0.0,
+    "max_tokens": 16384,
+    "reasoning": {
+      "effort": "medium"
+    }
+  },
+  "structured_output_retries": 1,
+  "gen_config_hash": "7d181cb11fae1d08",
+  "initial_from": null,
+  "allow_unreviewed": false,
+  "prompt_hashes": {
+    "B0": "8961d03ffcfbc2d7"
+  },
+  "n_records": 15,
+  "n_fail": 0,
+  "failed_jobs": 0
+}

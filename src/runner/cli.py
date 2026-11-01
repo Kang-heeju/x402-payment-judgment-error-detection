@@ -23,9 +23,9 @@ import logging
 import re
 import subprocess
 import sys
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import CancelledError, ThreadPoolExecutor, as_completed
 from pathlib import Path
-from typing import Dict, List, Mapping, Optional, Sequence, Tuple
+from typing import Callable, Dict, List, Mapping, Optional, Sequence, Tuple
 
 from src.agent import decide, llm as llm_mod, prompts
 from src.agent.decide import StepResult
@@ -111,7 +111,22 @@ def git_commit() -> str:
 def make_client(args: argparse.Namespace, config: Mapping) -> LLMClient:
     if args.dry_run:
         return DryRunLLM(args.dry_run)
-    return llm_mod.OpenRouterClient(args.model, llm_mod.load_api_key(), config)
+    api_key = llm_mod.load_api_key()
+    check_credits(api_key, args.workers, config["models"][args.model], config["generation"])
+    return llm_mod.OpenRouterClient(args.model, api_key, config)
+
+
+def check_credits(api_key: str, workers: int, model: Mapping, generation: Mapping,
+                  remaining: Callable[[str], float] = llm_mod.remaining_credits) -> float:
+    """실행 전 크레딧 확인. OpenRouter는 동시 요청마다 max_tokens 기준 비용을 미리 잡아 둔다."""
+    left = remaining(api_key)
+    reserve = workers * generation["max_tokens"] * model["price_usd_per_mtok"]["output"] / 1e6
+    if left <= 0:
+        raise SystemExit(f"OpenRouter 크레딧이 없습니다(남은 금액 ${left:.4f}). 충전 후 다시 실행하세요.")
+    if left < reserve:
+        log.warning("남은 크레딧 $%.2f < 동시 %d건 예약액 $%.2f — 402가 날 수 있으니 --workers를 줄이세요",
+                    left, workers, reserve)
+    return left
 
 
 def parse_args(argv: Optional[Sequence[str]]) -> argparse.Namespace:
@@ -138,9 +153,10 @@ def check_method_plan(methods: Sequence[str], initial_from: Optional[str]) -> No
         raise SystemExit("검사기 방법은 B0과 같은 최초 판단을 써야 합니다 — B0을 함께 돌리거나 --initial-from을 주세요.")
 
 
-def execute_jobs(jobs, args, client, settings, initials, partial: Path) -> Tuple[List[dict], int]:
-    """완료되는 대로 partial 파일에 쓴다. 한 작업의 예외는 기록하고 나머지는 계속한다."""
-    records, failed = [], 0
+def execute_jobs(jobs, args, client, settings, initials, partial: Path) -> Tuple[List[dict], int, bool]:
+    """완료되는 대로 partial 파일에 쓴다. 한 작업의 예외는 기록하고 나머지는 계속한다.
+    계정 오류(크레딧 부족 등)가 나면 남은 작업을 취소한다 — 그 결과를 FAIL로 남기지 않는다."""
+    records, failed, aborted = [], 0, False
     with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool, partial.open("w", encoding="utf-8") as f:
         futures = {pool.submit(run_pair, case, seed, args.methods, client, settings,
                                initials.get((case["case_id"], seed)) if initials is not None else None):
@@ -148,6 +164,16 @@ def execute_jobs(jobs, args, client, settings, initials, partial: Path) -> Tuple
         for future in as_completed(futures):
             try:
                 group = future.result()
+            except llm_mod.AccountError as e:
+                failed += 1
+                if not aborted:
+                    log.error("계정 오류로 실행을 멈춥니다: %s", str(e)[:200])
+                    aborted = True
+                    for pending in futures:
+                        pending.cancel()
+                continue
+            except CancelledError:
+                continue
             except Exception as e:  # 한 사례의 예상 밖 오류가 전체 실행을 버리지 않게 한다
                 failed += 1
                 log.error("작업 실패 %s: %s: %s", futures[future], type(e).__name__, e)
@@ -156,7 +182,7 @@ def execute_jobs(jobs, args, client, settings, initials, partial: Path) -> Tuple
                 f.write(json.dumps(record, ensure_ascii=False) + "\n")
             f.flush()
             records.extend(group)
-    return records, failed
+    return records, failed, aborted
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
@@ -180,7 +206,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     out.parent.mkdir(parents=True, exist_ok=True)
     partial = out.with_name(out.name + ".partial")
     started = dt.datetime.now(dt.timezone.utc).isoformat()
-    records, failed_jobs = execute_jobs(jobs, args, client, settings, initials, partial)
+    records, failed_jobs, aborted = execute_jobs(jobs, args, client, settings, initials, partial)
+    if aborted:
+        log.error("중단됨: 완료된 %d건은 %s에 남겼습니다. 계정 문제를 해결한 뒤 다시 실행하세요.", len(records), partial)
+        return 2
     records.sort(key=lambda r: (r["case_id"], r["seed"], runlog.METHODS.index(r["method"])))
     bad = [(r["run_id"], e) for r in records for e in runlog.validate_record(r)]
     if bad:

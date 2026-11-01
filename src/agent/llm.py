@@ -11,6 +11,7 @@ import hashlib
 import http.client
 import json
 import os
+import subprocess
 import time
 import urllib.error
 import urllib.request
@@ -35,6 +36,13 @@ class LLMResponse:
     latency_ms: float
     provider: str
     model: str
+    reasoning_tokens: int = 0
+    cost_usd: float = 0.0          # 업체가 보고한 실제 청구액(OpenRouter usage.cost)
+
+
+class AccountError(Exception):
+    """계정 문제(401·402·403: 키 오류, 크레딧 부족). 모델 판단 실패가 아니므로 FAIL로 기록하지 않고 실행을 멈춘다.
+    LLMError의 하위 클래스가 아니어서 구조화 출력 재시도에 잡히지 않는다."""
 
 
 class LLMClient:
@@ -55,16 +63,29 @@ def gen_config_hash(config: Mapping, model_key: str) -> str:
     return hashlib.sha256(json.dumps(material, sort_keys=True).encode("utf-8")).hexdigest()[:16]
 
 
-def load_api_key(env: Mapping[str, str] = os.environ, dotenv: Path = ROOT / ".env") -> str:
-    """환경변수, 없으면 저장소 루트 .env에서 읽는다. 키 값은 기록하지 않는다."""
-    if env.get(API_KEY_ENV):
-        return env[API_KEY_ENV]
-    if dotenv.exists():
+def read_secret_reference(reference: str) -> str:
+    """1Password 참조(op://...)를 `op read`로 푼다. 키 값은 로그에 남기지 않는다."""
+    try:
+        result = subprocess.run(["op", "read", reference], capture_output=True, text=True, timeout=60, check=False)
+    except (OSError, subprocess.TimeoutExpired) as e:
+        raise LLMError(f"1Password CLI(op)를 실행할 수 없습니다: {type(e).__name__}") from e
+    if result.returncode != 0 or not result.stdout.strip():
+        raise LLMError(f"1Password 참조를 읽지 못했습니다(op 로그인·항목 이름 확인): {result.stderr.strip()[:200]}")
+    return result.stdout.strip()
+
+
+def load_api_key(env: Mapping[str, str] = os.environ, dotenv: Path = ROOT / ".env",
+                 resolve: Callable[[str], str] = read_secret_reference) -> str:
+    """환경변수, 없으면 저장소 루트 .env에서 읽는다. 값이 op:// 참조면 1Password에서 꺼낸다."""
+    value = env.get(API_KEY_ENV, "")
+    if not value and dotenv.exists():
         for line in dotenv.read_text(encoding="utf-8").splitlines():
-            key, _, value = line.partition("=")
-            if key.strip() == API_KEY_ENV and value.strip():
-                return value.strip().strip('"').strip("'")
-    raise LLMError(f"{API_KEY_ENV}가 없습니다. 환경변수나 저장소 루트의 .env에 넣어 주세요.")
+            key, _, raw = line.partition("=")
+            if key.strip() == API_KEY_ENV and raw.strip():
+                value = raw.strip().strip('"').strip("'")
+    if not value:
+        raise LLMError(f"{API_KEY_ENV}가 없습니다. 환경변수나 저장소 루트의 .env에 넣어 주세요.")
+    return resolve(value) if value.startswith("op://") else value
 
 
 def build_request_body(model: Mapping, generation: Mapping, messages: Sequence[Mapping],
@@ -91,9 +112,12 @@ def parse_response(data: Mapping, latency_ms: float) -> LLMResponse:
         raise LLMError(f"응답 형식 오류: {e}") from e
     if content is None:
         raise LLMError("응답 본문이 비어 있음")
+    details = usage.get("completion_tokens_details") or {}
     return LLMResponse(text=content, input_tokens=int(usage.get("prompt_tokens", 0)),
                        output_tokens=int(usage.get("completion_tokens", 0)), latency_ms=latency_ms,
-                       provider=str(data.get("provider", "")), model=str(data.get("model", "")))
+                       provider=str(data.get("provider", "")), model=str(data.get("model", "")),
+                       reasoning_tokens=int(details.get("reasoning_tokens") or 0),
+                       cost_usd=float(usage.get("cost") or 0.0))
 
 
 class TransientError(LLMError):
@@ -101,6 +125,19 @@ class TransientError(LLMError):
 
 
 RETRYABLE_HTTP = (408, 429, 500, 502, 503, 504)
+ACCOUNT_HTTP = (401, 402, 403)
+CREDITS_URL = "https://openrouter.ai/api/v1/credits"
+
+
+def remaining_credits(api_key: str, opener: Callable = urllib.request.urlopen) -> float:
+    """OpenRouter 계정의 남은 크레딧(USD). 조회 실패는 LLMError."""
+    request = urllib.request.Request(CREDITS_URL, headers={"Authorization": f"Bearer {api_key}"})
+    try:
+        with opener(request, timeout=30) as resp:
+            data = json.loads(resp.read().decode("utf-8"))["data"]
+    except (OSError, http.client.HTTPException, ValueError, KeyError) as e:
+        raise LLMError(f"크레딧 조회 실패: {type(e).__name__}") from e
+    return float(data.get("total_credits", 0)) - float(data.get("total_usage", 0))
 
 
 class OpenRouterClient(LLMClient):
@@ -141,6 +178,8 @@ class OpenRouterClient(LLMClient):
                 data = json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
             detail = e.read().decode("utf-8", errors="replace")[:500]
+            if e.code in ACCOUNT_HTTP:
+                raise AccountError(f"HTTP {e.code}: {detail}") from e
             error = TransientError if e.code in RETRYABLE_HTTP else LLMError
             raise error(f"HTTP {e.code}: {detail}") from e
         except ValueError as e:
