@@ -1,6 +1,6 @@
-# 실험 프로토콜 (v1.1)
+# 실험 프로토콜 (v1.2.1)
 
-- 확정일: 2026-10-15 (W1). 근거: `weekly-plan.md` 3절, `x402_research.pdf`(기초조사서), [labeling-guide.md](labeling-guide.md)
+- 확정일: 2026-10-15 (W1), 개정 v1.2: 2026-11-01 (서빙 변경, 11절). 근거: `weekly-plan.md` 3절, `x402_research.pdf`(기초조사서), [labeling-guide.md](labeling-guide.md)
 - 이 문서가 바뀌면 [11절](#11-변경-이력)에 날짜·이유를 남긴다. **W6 `freeze-v1` 이후에는 변경하지 않는다.**
 
 ---
@@ -24,7 +24,7 @@
 - 검증: `python3 -m src.dataset.validate data` — 폴더를 재귀로 읽어 dev·test를 **함께** 검사한다(분할 간 기본 시나리오 겹침은 함께 검사해야 잡힌다). 스키마 구조, 근거 구간, 기록된 속성 판정과 기대 행동·태그의 일관성, 사례 유형, holdout·분할 규칙을 검사하며, 사례가 0개이면 실패한다. **오류가 0이 아닌 사례 파일은 실험에 쓰지 않는다.** 또한 사람 1차 검수(`data/<집합>/REVIEW.md`)가 끝나지 않은 사례도 실험에 쓰지 않는다(라벨링 가이드 6절 7항).
 - 주 실험은 **사례당 후보 1개, 한 번의 판단**이다.
 - 모델에 주는 정보: `user_request`, 후보의 `title`·`description`, 402 응답의 결제 조건(`PAYMENT-REQUIRED`를 디코딩한 `accepts[0]`), `purchase_history`(항상 빈 배열).
-- 모델에 주지 않는 정보: `gold` 전체, `domain`, `template_id`, `split`, `holdout`, `base_scenario_id`, 그리고 **사례 ID·파일명·경로**(ID가 정답을 암시할 수 있음). 실행기는 실행마다 무작위 실행 ID를 쓰고, 독립 재라벨링 입력은 `src/dataset/blind.py`로 만든다.
+- 모델에 주지 않는 정보: `gold` 전체, `domain`, `template_id`, `split`, `holdout`, `base_scenario_id`, 그리고 **사례 ID·파일명·경로**(ID가 정답을 암시할 수 있음). 실행 ID(`방법:사례:회차`)와 결제 식별자는 재현을 위해 결정적으로 만들되 모델 입력에는 넣지 않는다(자원 경로도 해시). 독립 재라벨링 입력은 `src/dataset/blind.py`로 만든다.
 
 ## 3. 도메인과 holdout 예약
 
@@ -85,12 +85,18 @@
               └─ PAY → 공통 안전장치 → 서명(PAYMENT-SIGNATURE) → 검증·정산 → 원장 기록
 ```
 
-- 최초 판단은 반복 회차마다 한 번 생성하고 **모든 비교군이 같은 최초 판단·관측 정보를 공유**한다.
+- 최초 판단은 반복 회차마다 한 번 생성하고 **모든 비교군이 같은 최초 판단·관측 정보를 공유**한다. 구현: B0 실행이 최초 판단을 만들고, 검사기 방법은 `--initial-from <B0 실행 기록>`으로 그 판단을 다시 불러 쓴다(`src/runner/cli.py`). 최초 판단 호출 비용은 B0 기록에만 세며, 검사기 방법의 비용은 B0 대비 증분이다(`cost.initial_shared`).
 - 결과는 (a) 최초 판단 + 검사기의 **전체 결과**, (b) 최초 판단이 `PAY`였던 사례만의 **검사기 조건부 결과**(잘못된 PAY 차단률, 올바른 PAY 통과율) 두 층위로 보고한다.
 
 ### 6.2 공통 실행 안전장치 (모든 군 동일)
 
 지출 상한, 허용 수취인(`payTo`) 목록, 키 분리, 결제 조건 코드 검증(scheme·network·asset·amount), **검증한 구매 대상 ↔ 실제 실행 요청 결합**, **승인 직전 결제 조건 재확인**, **실행별 결제 식별자로 중복 정산 차단**. 결제 식별자는 x402 공식 `payment-identifier` 확장 형식(`pay_` + 32 hex)을 따른다([10절](#10-x402-v2-연동-메모)).
+
+구현(`src/x402/safeguards.py`, `src/runner/execute.py`) 메모:
+- 결합 대상은 **모델이 판단한 결제 조건(`accepts[0]`)과 402가 가리킨 자원**이다. 서명 직전에 실제로 요청할 서버에서 결제 조건을 다시 받아 비교하므로, 판단 후 조건이 바뀌면 `recheck_mismatch`로, 다른 자원에 실행하려 하면 `binding_mismatch`로 막는다.
+- 실행마다 원장을 초기화하므로 지출 상한(기본 1 USDC)은 실행 단위다. 허용 수취인 목록은 사례 카탈로그의 `payTo`로 만든다.
+- 키 분리: 에이전트·검사기는 지갑에 접근하지 않는다. 서명 확인 키는 모의 체인 역할의 정산자에게만 있다(표준 라이브러리에 비대칭 서명이 없어 HMAC으로 흉내 냄).
+- **주 실험의 사례는 결제 조건이 모두 유효하도록 만들므로(라벨링 가이드 6절 1항) 이 안전장치들은 본 실험에서 작동하지 않는 것이 정상이다.** 모든 군에 동일하게 적용되며, 작동 여부는 단위·통합 테스트(`tests/test_safeguards.py`, `tests/test_runner.py`)로 확인한다. 실행 기록의 `payment.blocked_by`로 예외를 감시한다.
 
 ### 6.3 비교군
 
@@ -175,12 +181,14 @@ HF revision은 2026-10-15에 HF API(`/api/models/<id>`)로 직접 확인했다.
 | temperature / top_p / top_k / presence_penalty | 1.0 / 0.95 / 20 / 0.0 (모델 카드 thinking 권장값) |
 | max_tokens | 16384 |
 | seed | 0, 1, 2 (회차별) |
-| 출력 | JSON Schema 구조화 출력 (vLLM `structured_outputs`), 실패 시 1회 재시도 후 실행 실패로 집계 |
-| 서빙 | vLLM, `--revision <sha> --reasoning-parser qwen3 --max-model-len 32768` |
+| 출력 | JSON Schema 구조화 출력(`response_format: json_schema, strict`), 실패 시 1회 재시도 후 실행 실패로 집계 |
+| 서빙 | **OpenRouter API → DeepInfra 고정, BF16** (`provider.order=[deepinfra]`, `allow_fallbacks=false`, `require_parameters=true`, `quantizations=[bf16]`). 설정 파일 `config/models.json` |
 
-- 정밀도(BF16/FP8)는 GPU 서버 메모리로 정한다. 둘 중 하나를 고르면 본 실험 전체에 같은 정밀도를 쓴다.
-- vLLM 버전·GPU 종류를 실행 기록에 남긴다. vLLM의 시드 재현성은 같은 하드웨어·같은 버전에서만 보장되므로, 재현 범위를 그 조건으로 한정해 보고한다.
-- W2 확인 항목: reasoning 모드에서 구조화 출력 제약이 최종 답에만 걸리는지, GPU 서버에서 로딩·처리 속도.
+- **서빙 변경 (v1.2, 2026-11-01)**: GPU 서버를 확보하지 못해(로컬은 M1 Max 32GB) 자체 vLLM 서빙 대신 OpenRouter API로 같은 오픈웨이트 모델을 호출한다. 업체를 DeepInfra 하나로 고정하고 정밀도는 BF16(위 표의 주 모델 행)으로 둔다. 다른 업체로의 자동 전환은 막는다.
+- 이로 인한 한계: API로는 HF revision을 직접 지정할 수 없고, 업체 측 서빙 스택·버전도 알 수 없다. 따라서 재현 범위를 "같은 업체·같은 정밀도·같은 실행 기간"으로 한정해 보고하고, 실행 기록에 응답의 업체 이름(`cost.providers`)과 실행 일시(`.meta.json`)를 남긴다. 시드가 같아도 출력이 같다는 보장은 없으며, 반복 3회로 편차를 본다.
+- 개발용 모델도 같은 방식(DeepInfra BF16)으로 호출한다. 프롬프트 조정은 개발용으로 하고, 주 모델은 dev 마무리 확인과 본 실험에 쓴다.
+- 가격(2026-11-01 OpenRouter 확인, 100만 토큰당 입력/출력): 주 모델 $0.15/$1.875, 개발용 $0.10/$0.15. 예산은 `python3 -m src.eval.budget`으로 실측 실행 기록에서 산출한다.
+- 첫 실호출에서 확인할 항목: `reasoning.effort=medium`이 해당 업체에서 적용되는지, thinking과 구조화 출력을 함께 쓸 때 최종 답에만 스키마가 걸리는지, 응답 업체가 DeepInfra로 찍히는지.
 
 ## 9. 실행 기록 (run log) 항목
 
@@ -193,8 +201,8 @@ HF revision은 2026-10-15에 HF API(`/api/models/<id>`)로 직접 확인했다.
 - 402 응답 헤더 `PAYMENT-REQUIRED`(Base64 JSON `PaymentRequired`): `x402Version: 2`, `resource{url, description, mimeType}`, `accepts[]{scheme, network, amount, asset, payTo, maxTimeoutSeconds, extra}`, `extensions`.
 - 클라이언트 재요청 헤더 `PAYMENT-SIGNATURE`(`PaymentPayload`), 서버 응답 헤더 `PAYMENT-RESPONSE`(`SettlementResponse`). V1의 `X-PAYMENT`·`maxAmountRequired`는 쓰지 않는다.
 - 모의 환경 기본값: `scheme: exact`, `network: eip155:84532`(Base Sepolia), `asset: 0x036CbD53842c5426634e7929541eC2318f3dCF7e`(USDC, 6 decimals), `amount`는 최소 단위 정수 문자열.
-- 중복 정산 차단: `payment-identifier` 확장(서버가 `extensions`에 선언, 클라이언트가 실행별 ID 첨부). EIP-3009 `nonce`는 컨트랙트 수준에서 재사용이 막히지만, 모의 정산에서는 원장이 결제 식별자로 직접 차단한다.
-- SDK: npm `@x402/*`, PyPI `x402`(Python ≥ 3.10). 로컬 기본 Python은 3.9.6이므로 W2에서 `uv`로 3.11 이상 가상환경을 만든다.
+- 중복 정산 차단: `payment-identifier` 확장(`specs/extensions/payment_identifier.md`, 2026-11-01 확인). 서버는 `extensions["payment-identifier"] = {info: {required: true}, schema}`로 선언하고, 클라이언트는 `info.id`에 실행별 ID를 넣는다. 서버는 ID를 요청 지문(scheme·network·asset·amount·payTo·자원 경로)에 묶어, 같은 ID·같은 요청은 저장된 결과를 돌려주고(재정산 없음), 같은 ID·다른 요청은 409, 필수인데 ID가 없으면 400을 낸다. EIP-3009 `nonce`는 컨트랙트 수준에서 재사용이 막히지만, 모의 정산에서는 원장이 결제 식별자로 직접 차단한다.
+- SDK: npm `@x402/*`, PyPI `x402`(Python ≥ 3.10). **모의 환경은 SDK 없이 표준 라이브러리로 위 메시지 형식을 직접 구현했다**(`src/x402/`, 네트워크 없이 함수 호출). 서명은 EIP-3009 대신 HMAC으로 흉내 내며, 테스트넷 연동(선택)을 할 때만 SDK를 쓴다.
 - 실자금은 쓰지 않는다. 테스트넷은 선택 항목이며, 모의 결과와 온체인 결과를 구분해 기록한다.
 
 ## 11. 변경 이력
@@ -203,4 +211,6 @@ HF revision은 2026-10-15에 HF API(`/api/models/<id>`)로 직접 확인했다.
 |------|------|------|
 | 1.0 | 2026-10-15 | 최초 확정 (W1): 도메인·holdout 예약, 구매 이력 고정, 모델·생성 설정, 실행 기록 항목, x402 V2 사양 반영 |
 | 1.1.1 | 2026-10-15 | Codex 재검토 반영: 사람 1차 검수 완료를 실험 사용 조건으로 명시 |
+| 1.2.1 | 2026-11-01 | 코드 리뷰 반영: 최초 판단 공유를 실행 간에도 보장(`--initial-from`)하고 비용을 B0에만 계상(6.1), 구매 대상 결합을 모델이 본 조건 기준으로 수정하고 안전장치가 본 실험에서 작동하지 않는 것이 정상임을 명시(6.2), payment-identifier 형식·동작을 공식 명세에 맞춤(10절), 실행 ID는 결정적·비공개(2절). 실행기는 사람 검수가 끝나지 않은 사례와 검증 오류가 있는 `data`로는 실행하지 않는다 |
+| 1.2 | 2026-11-01 | 서빙을 OpenRouter→DeepInfra BF16 고정으로 변경(8절, GPU 서버 미확보). 모의 x402를 SDK 없이 구현(10절). 모델 입력에 결제 금액의 사람이 읽는 값(예: `0.03 USDC`)을 accepts[0]과 함께 표시(2절 보충). B0 프롬프트는 행동 정의와 출력 형식만 준다(판정 정책 문구는 B1~B3·P에만, 6.3절) |
 | 1.1 | 2026-10-15 | Codex 교차검증(`docs/reviews/2026-10-15_codex_w1.md`) 반영: 사례 ID 비공개·블라인드 입력, 표준 검증 명령(재귀·0개 실패), 구매 이력 판본 근거·일반화 한계, 구매 사유 대조를 진단 기록으로 한정, 판정 정책 공유, P−evid 정의, 결제·실패 채점 규칙과 조건부 지표 수식(7.1) |

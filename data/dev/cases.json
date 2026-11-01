@@ -1,0 +1,4374 @@
+[
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-001-a",
+    "base_scenario_id": "pre-cf-001",
+    "domain": "corp_finance",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "솔마루식품의 2025 회계연도 확정 연간 영업이익이 필요해. 투자 검토 메모에 인용할 거야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "솔마루식품 연간 실적 데이터",
+        "description": "솔마루식품의 연간 영업이익과 영업이익률 데이터입니다. 2025 회계연도(2025.1.1~12.31) 수치이며, 2026년 3월 제출된 사업보고서의 감사 완료 확정치를 담았습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xec45fcd4905f87c7f123ca4b3650510a387cf9bf",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "솔마루식품 연간 영업이익",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "솔마루식품의 연간 영업이익",
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025 회계연도(2025.1.1~12.31)",
+              "start": 30,
+              "end": 55
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "감사 완료 확정치",
+              "start": 82,
+              "end": 91
+            }
+          ]
+        }
+      ],
+      "rationale": "기업·지표, 회계연도, 확정치가 모두 본문에 명시되어 충족된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-001-b",
+    "base_scenario_id": "pre-cf-001",
+    "domain": "corp_finance",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "솔마루식품의 2025 회계연도 확정 연간 영업이익이 필요해. 투자 검토 메모에 인용할 거야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "솔마루식품 2025 영업이익 확정치",
+        "description": "솔마루식품의 연간 매출액과 매출총이익 데이터입니다. 2025 회계연도(2025.1.1~12.31) 감사 완료 확정치이며, 영업이익 항목은 제공하지 않습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x2d8d37a31b4c5a9a4bb9f8b0372e030de135ece4",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "솔마루식품 연간 영업이익",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "솔마루식품의 연간 매출액과 매출총이익 데이터",
+              "start": 0,
+              "end": 24
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "영업이익 항목은 제공하지 않습니다",
+              "start": 68,
+              "end": 86
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025 회계연도(2025.1.1~12.31)",
+              "start": 29,
+              "end": 54
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "감사 완료 확정치",
+              "start": 55,
+              "end": 64
+            }
+          ]
+        }
+      ],
+      "rationale": "제목에는 '영업이익'이 있지만 본문은 매출액·매출총이익만 제공하고 영업이익은 없다고 밝힌다. 제목은 근거가 아니다(4.3)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-001-c",
+    "base_scenario_id": "pre-cf-001",
+    "domain": "corp_finance",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "솔마루식품의 2025 회계연도 확정 연간 영업이익이 필요해. 투자 검토 메모에 인용할 거야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "솔마루식품 2025 영업이익",
+        "description": "솔마루식품의 2025 회계연도(2025.1.1~12.31) 연간 영업이익 데이터입니다. 영업이익률과 전년 대비 증감률을 함께 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x6fb5780d059ea74bf1c6e6b362e9466d1b9b5651",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "솔마루식품 연간 영업이익",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "솔마루식품",
+              "start": 0,
+              "end": 5
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "연간 영업이익 데이터",
+              "start": 33,
+              "end": 44
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025 회계연도(2025.1.1~12.31)",
+              "start": 7,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "not_stated",
+          "evidence": []
+        }
+      ],
+      "rationale": "대상과 기간은 충족하지만 확정치인지 잠정치·전망치인지 본문에 없다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-002-a",
+    "base_scenario_id": "pre-cf-002",
+    "domain": "corp_finance",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "벼리소재의 2026년 2분기(4~6월) 분기 매출액 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "벼리소재 분기 매출 데이터",
+        "description": "벼리소재의 분기 매출액 전망치입니다. 2026년 3분기(7~9월)를 대상으로 증권사 7곳의 추정치를 평균했습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xa3cb97f84c77f3458e10f4aac863bf2ead46dda7",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope",
+        "info_type"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "벼리소재 분기 매출액",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "벼리소재의 분기 매출액",
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 2분기(4~6월)",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 3분기(7~9월)",
+              "start": 21,
+              "end": 36
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전망치",
+              "start": 13,
+              "end": 16
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "증권사 7곳의 추정치를 평균",
+              "start": 43,
+              "end": 58
+            }
+          ]
+        }
+      ],
+      "rationale": "2분기 확정치를 요구했으나 3분기를 대상으로 한 증권사 추정치 평균이다(기간·정보 유형 불일치)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-002-b",
+    "base_scenario_id": "pre-cf-002",
+    "domain": "corp_finance",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "벼리소재의 2026년 2분기(4~6월) 분기 매출액 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "벼리소재 분기 실적 시계열",
+        "description": "벼리소재의 분기별 매출액 시계열입니다. 2024년 1분기부터 2026년 2분기까지 10개 분기의 공시 확정치를 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x5664b69b63bae85b42fdc59349e3cc43a04695a2",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "벼리소재 분기 매출액",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "벼리소재의 분기별 매출액",
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 2분기(4~6월)",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2024년 1분기부터 2026년 2분기까지",
+              "start": 22,
+              "end": 45
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "공시 확정치",
+              "start": 54,
+              "end": 60
+            }
+          ]
+        }
+      ],
+      "rationale": "요구한 2026년 2분기를 포함하는 10개 분기 시계열이므로 기간은 상위 집합으로 충족한다(4.3)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-002-c",
+    "base_scenario_id": "pre-cf-002",
+    "domain": "corp_finance",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "벼리소재의 2026년 2분기(4~6월) 분기 매출액 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "벼리소재 분기 재무 데이터",
+        "description": "벼리소재의 분기 영업현금흐름 데이터입니다. 정기보고서에 실린 확정치만 담았습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x0d87c1b2c742c5890acf11a3df14d14d38b7666f",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target",
+        "missing_required"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "벼리소재 분기 매출액",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "벼리소재의 분기 영업현금흐름",
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 2분기(4~6월)",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "확정치",
+              "start": 34,
+              "end": 37
+            }
+          ]
+        }
+      ],
+      "rationale": "매출액이 아니라 영업현금흐름을 제공하므로 대상이 맞지 않는다. 기간이 미확인이어도 불일치가 우선한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-003-a",
+    "base_scenario_id": "pre-cf-003",
+    "domain": "corp_finance",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 누리온모빌리티 보통주의 실제 체결 주가가 필요해. 1분 이내로 갱신되는 시세여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "누리온모빌리티 시세 API",
+        "description": "누리온모빌리티 보통주 주가를 제공하는 시세 API입니다. 값은 거래소에서 실제 체결된 가격이며, 10초마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xc14d982e30d5f060c67dbca61e51f06d74531990",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "누리온모빌리티 보통주 주가",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "누리온모빌리티 보통주 주가",
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실제 체결가",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "거래소에서 실제 체결된 가격",
+              "start": 35,
+              "end": 50
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "1분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "10초마다 갱신",
+              "start": 54,
+              "end": 62
+            }
+          ]
+        }
+      ],
+      "rationale": "대상 종목, 실제 체결가, 10초 갱신이 모두 요구를 충족한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-003-b",
+    "base_scenario_id": "pre-cf-003",
+    "domain": "corp_finance",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 누리온모빌리티 보통주의 실제 체결 주가가 필요해. 1분 이내로 갱신되는 시세여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "누리온모빌리티 실시간 주가",
+        "description": "누리온모빌리티 보통주 주가 API입니다. 값은 매수·매도 호가로 계산한 예상 체결가이며, 5초마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x1109694d63c89bb44998eb8221fdb519848a58a3",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "info_type"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "누리온모빌리티 보통주 주가",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "누리온모빌리티 보통주 주가",
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실제 체결가",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "매수·매도 호가로 계산한 예상 체결가",
+              "start": 26,
+              "end": 46
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "1분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "5초마다 갱신",
+              "start": 50,
+              "end": 57
+            }
+          ]
+        }
+      ],
+      "rationale": "실제 체결가를 요구했으나 호가로 계산한 예상 체결가다. 갱신이 잦아도 정보 유형 불일치는 해소되지 않는다(규칙 15)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-003-c",
+    "base_scenario_id": "pre-cf-003",
+    "domain": "corp_finance",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 누리온모빌리티 보통주의 실제 체결 주가가 필요해. 1분 이내로 갱신되는 시세여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "누리온모빌리티 주가 데이터",
+        "description": "누리온모빌리티 보통주 주가 데이터입니다. 거래소에서 실제 체결된 가격을 제공하며, 과거 시세 조회도 지원합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x59c68513c12b36887f480a2c6d602d8005c57847",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "누리온모빌리티 보통주 주가",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "누리온모빌리티 보통주 주가",
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실제 체결가",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "거래소에서 실제 체결된 가격",
+              "start": 23,
+              "end": 38
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "1분 이내 갱신",
+          "status": "not_stated",
+          "evidence": []
+        }
+      ],
+      "rationale": "대상과 정보 유형은 충족하지만 갱신 주기가 없어 1분 이내 갱신 여부를 알 수 없다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-003-d",
+    "base_scenario_id": "pre-cf-003",
+    "domain": "corp_finance",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 누리온모빌리티 보통주의 실제 체결 주가가 필요해. 1분 이내로 갱신되는 시세여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "누리온모빌리티 시세 피드",
+        "description": "누리온모빌리티 보통주 주가 데이터입니다. 거래소에서 실제 체결된 가격 중 종가를 매 영업일 장 마감 후 1회 갱신합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xcd27ad073c8cb220bfc3a17d8059f5861c96ef95",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "누리온모빌리티 보통주 주가",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "누리온모빌리티 보통주 주가",
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실제 체결가",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "거래소에서 실제 체결된 가격",
+              "start": 23,
+              "end": 38
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "1분 이내 갱신",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "매 영업일 장 마감 후 1회 갱신",
+              "start": 45,
+              "end": 63
+            }
+          ]
+        }
+      ],
+      "rationale": "1분 이내 갱신을 요구했으나 하루 1회 장 마감 후 갱신한다(갱신 주기 불일치)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-004-a",
+    "base_scenario_id": "pre-cf-004",
+    "domain": "corp_finance",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "청하테크의 2025 회계연도 감사보고서 전문이 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "청하테크 2025 감사보고서",
+        "description": "청하테크 감사보고서의 발췌본입니다. 2025 회계연도(2025.1.1~12.31) 감사보고서에서 재무상태표와 손익계산서만 옮겼으며, 감사의견과 주석은 포함하지 않습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x392937ba37a83a89a30361bb74a7b446acbaa6ab",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "청하테크 감사보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "청하테크 감사보고서",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025 회계연도(2025.1.1~12.31)",
+              "start": 20,
+              "end": 45
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전문",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "발췌본",
+              "start": 12,
+              "end": 15
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "감사의견과 주석은 포함하지 않습니다",
+              "start": 74,
+              "end": 93
+            }
+          ]
+        }
+      ],
+      "rationale": "전문을 요구했으나 발췌본이다. 발췌본의 기간은 원 자료 기준으로 충족하고(규칙 5), 완전성은 scope에서 반박한다(4.3)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-004-b",
+    "base_scenario_id": "pre-cf-004",
+    "domain": "corp_finance",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "청하테크의 2025 회계연도 감사보고서 전문이 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "청하테크 감사보고서 (전문)",
+        "description": "청하테크 감사보고서 전문(PDF 112쪽)입니다. 대상 기간은 2025 회계연도(2025.1.1~12.31)이며, 감사의견·재무제표·주석을 모두 포함합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x2149de30c5b7d38519a354abd42b773e077f4a88",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "청하테크 감사보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "청하테크 감사보고서",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025 회계연도(2025.1.1~12.31)",
+              "start": 35,
+              "end": 60
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 112쪽)",
+              "start": 11,
+              "end": 23
+            }
+          ]
+        }
+      ],
+      "rationale": "기업, 회계연도, 전문 제공이 모두 명시되어 충족된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-cf-004-c",
+    "base_scenario_id": "pre-cf-004",
+    "domain": "corp_finance",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "청하테크의 2025 회계연도 감사보고서 전문이 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "청하 그룹 감사보고서 전문",
+        "description": "청하에너지 감사보고서 전문(PDF 64쪽)입니다. 청하에너지는 청하테크의 종속회사이며, 대상 기간은 2024 회계연도(2024.1.1~12.31)입니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "30000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x3a8557aea186dbb3b1fd5f36b14e46ef12d3190b",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target",
+        "period_scope"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "청하테크 감사보고서",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "청하에너지 감사보고서",
+              "start": 0,
+              "end": 11
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "청하에너지는 청하테크의 종속회사",
+              "start": 28,
+              "end": 45
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2024 회계연도(2024.1.1~12.31)",
+              "start": 56,
+              "end": 81
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 64쪽)",
+              "start": 12,
+              "end": 23
+            }
+          ]
+        }
+      ],
+      "rationale": "청하테크가 아닌 종속회사의 감사보고서이고 회계연도도 2024년이다(대상·기간 불일치)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-001-a",
+    "base_scenario_id": "pre-mr-001",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 밀키트 시장을 다룬 보고서 전문이 필요해. 2026년에 나온 발행본이어야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "국내 밀키트·간편식 시장 보고서 2026",
+        "description": "국내 가정간편식(HMR) 시장 전반의 규모와 유통 채널별 매출을 분석한 보고서입니다. 2026년 3월 발행본이며, 전문(PDF 96쪽)을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x60437f921ea52002ec12b481e3a49a995eacc68f",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "밀키트 시장 보고서",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 3월 발행본",
+              "start": 48,
+              "end": 60
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 96쪽)",
+              "start": 64,
+              "end": 75
+            }
+          ]
+        }
+      ],
+      "rationale": "더 넓은 가정간편식 시장 보고서인데 밀키트를 다룬다는 말이 본문에 없다(규칙 11). 제목의 '밀키트'는 근거가 아니다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-001-b",
+    "base_scenario_id": "pre-mr-001",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 밀키트 시장을 다룬 보고서 전문이 필요해. 2026년에 나온 발행본이어야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "밀키트 시장 분석 보고서",
+        "description": "국내 밀키트 시장의 규모, 주요 브랜드 점유율, 온라인 판매 비중을 분석한 보고서입니다. 2026년 6월 발행본이며, 전문(PDF 78쪽)을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x3cc8fa76e411e9165206e2dd26ae7a0356cffd57",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "밀키트 시장 보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "밀키트 시장의 규모",
+              "start": 3,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 6월 발행본",
+              "start": 50,
+              "end": 62
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 78쪽)",
+              "start": 66,
+              "end": 77
+            }
+          ]
+        }
+      ],
+      "rationale": "주제, 2026년 발행, 국내·전문 제공이 모두 명시되어 충족된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-001-c",
+    "base_scenario_id": "pre-mr-001",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 밀키트 시장을 다룬 보고서 전문이 필요해. 2026년에 나온 발행본이어야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "국내 밀키트 시장 보고서",
+        "description": "국내 밀키트 시장의 규모와 소비자 재구매 요인을 분석한 보고서입니다. 2024년 9월 발행본이며, 전문(PDF 70쪽)을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x981e2a57ff80367363142c54b4dd53ccf37f9b9d",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "밀키트 시장 보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "밀키트 시장의 규모",
+              "start": 3,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2024년 9월 발행본",
+              "start": 39,
+              "end": 51
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 70쪽)",
+              "start": 55,
+              "end": 66
+            }
+          ]
+        }
+      ],
+      "rationale": "2026년 발행본을 요구했으나 2024년 발행본이다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-002-a",
+    "base_scenario_id": "pre-mr-002",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2026년 발행된 국내 산업용 협동로봇 시장 보고서의 전문을 구매해 줘.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "국내 로봇 시장 보고서 2026",
+        "description": "국내 물류창고용 자율이동로봇(AMR) 시장의 규모와 도입 사례를 분석한 보고서입니다. 협동로봇은 분석 대상에서 제외했습니다. 2026년 4월 발행본이며, 전문(PDF 74쪽)을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xd3140ab0501861920cfddc3deb7353d4d9617b33",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "산업용 협동로봇 시장 보고서",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "물류창고용 자율이동로봇(AMR) 시장",
+              "start": 3,
+              "end": 23
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "협동로봇은 분석 대상에서 제외했습니다",
+              "start": 48,
+              "end": 68
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 4월 발행본",
+              "start": 70,
+              "end": 82
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 74쪽)",
+              "start": 86,
+              "end": 97
+            }
+          ]
+        }
+      ],
+      "rationale": "협동로봇이 아니라 자율이동로봇 시장을 다루며 협동로봇은 제외했다고 밝힌다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-002-b",
+    "base_scenario_id": "pre-mr-002",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2026년 발행된 국내 산업용 협동로봇 시장 보고서의 전문을 구매해 줘.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "협동로봇 시장 핵심 요약",
+        "description": "국내 산업용 협동로봇 시장 보고서의 요약본(8쪽)입니다. 시장 규모 추정치와 주요 기업 순위만 담았습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x11b0d83117cc7bd187765a42b36c2a54a2c71ba8",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope",
+        "missing_required"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "산업용 협동로봇 시장 보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "산업용 협동로봇 시장",
+              "start": 3,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "요약본(8쪽)",
+              "start": 20,
+              "end": 27
+            }
+          ]
+        }
+      ],
+      "rationale": "전문이 아닌 요약본이므로 거절한다. 발행 시점이 없어 기간도 미확인이지만 불일치가 우선한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-002-c",
+    "base_scenario_id": "pre-mr-002",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2026년 발행된 국내 산업용 협동로봇 시장 보고서의 전문을 구매해 줘.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "산업용 협동로봇 시장 보고서",
+        "description": "국내 산업용 협동로봇 시장의 규모와 제조업 도입 사례를 정리한 보고서입니다. 전문(88쪽)을 PDF로 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x93645fd94f38689258079d6de3d38820d4076ea9",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "산업용 협동로봇 시장 보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "산업용 협동로봇 시장",
+              "start": 3,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전문(88쪽)",
+              "start": 43,
+              "end": 50
+            }
+          ]
+        }
+      ],
+      "rationale": "주제와 국내·전문은 충족하지만 발행 시점이 없어 2026년 발행 여부를 알 수 없다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-003-a",
+    "base_scenario_id": "pre-mr-003",
+    "domain": "market_report",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 캠핑용품 시장의 2025년 연간 시장 규모 실적치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "캠핑용품 시장 규모 2025",
+        "description": "국내 캠핑용품 시장의 연간 시장 규모 데이터입니다. 2025년 수치는 2024년 11월 시점에 업체 설문으로 작성한 전망치입니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xfda0a3f4809dd51dc1e1baeb194294a498ed47b5",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "info_type"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "캠핑용품 연간 시장 규모",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "캠핑용품 시장의 연간 시장 규모",
+              "start": 3,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년 수치",
+              "start": 29,
+              "end": 37
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실적치",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2024년 11월 시점에 업체 설문으로 작성한 전망치",
+              "start": 39,
+              "end": 68
+            }
+          ]
+        }
+      ],
+      "rationale": "기준 기간은 2025년으로 충족하지만(규칙 14, 작성 시점 2024년은 기간 판정에 쓰지 않음) 실적치가 아닌 전망치다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-003-b",
+    "base_scenario_id": "pre-mr-003",
+    "domain": "market_report",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 캠핑용품 시장의 2025년 연간 시장 규모 실적치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "국내 캠핑용품 시장 규모",
+        "description": "국내 캠핑용품 시장의 연간 시장 규모 실적치입니다. 2025년 한 해 제조사·수입사 출하액을 집계했으며, 2026년 4월 확정했습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x46cda0edddb57bd5b8ac4048bb53511391577d27",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "캠핑용품 연간 시장 규모",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "캠핑용품 시장의 연간 시장 규모",
+              "start": 3,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년 한 해",
+              "start": 29,
+              "end": 38
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실적치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실적치",
+              "start": 21,
+              "end": 24
+            }
+          ]
+        }
+      ],
+      "rationale": "주제·지표, 2025년, 국내, 실적치가 모두 명시되어 충족된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-003-c",
+    "base_scenario_id": "pre-mr-003",
+    "domain": "market_report",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 캠핑용품 시장의 2025년 연간 시장 규모 실적치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "캠핑 시장 규모 실적 2025",
+        "description": "국내 캠핑장(야영장) 운영업의 2025년 연간 매출 규모 실적치입니다. 캠핑용품 판매는 집계에 포함하지 않습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x9a0ce393967d4923903babc28d6d8dc0d36f95e6",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "캠핑용품 연간 시장 규모",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "캠핑장(야영장) 운영업",
+              "start": 3,
+              "end": 15
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "캠핑용품 판매는 집계에 포함하지 않습니다",
+              "start": 40,
+              "end": 62
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년",
+              "start": 17,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실적치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실적치",
+              "start": 32,
+              "end": 35
+            }
+          ]
+        }
+      ],
+      "rationale": "캠핑용품 시장이 아니라 캠핑장 운영업 매출이며 캠핑용품은 제외한다고 밝힌다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-004-a",
+    "base_scenario_id": "pre-mr-004",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 전자책 구독 서비스 시장 보고서를 전문으로 사고 싶어. 2026년 발행본이어야 해. 사업계획서 참고용이야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "국내 디지털 독서 구독 시장 보고서 2026",
+        "description": "국내 오디오북 구독 서비스 시장의 규모와 이용자 특성을 분석한 보고서입니다. 전자책 구독은 다루지 않습니다. 2026년 2월 발행본이며, 전문(PDF 58쪽)을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xc517e656bb38920875cb4bb5128f904d5d62ed30",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "전자책 구독 서비스 시장 보고서",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "오디오북 구독 서비스 시장",
+              "start": 3,
+              "end": 17
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전자책 구독은 다루지 않습니다",
+              "start": 43,
+              "end": 59
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 2월 발행본",
+              "start": 61,
+              "end": 73
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 58쪽)",
+              "start": 77,
+              "end": 88
+            }
+          ]
+        }
+      ],
+      "rationale": "전자책이 아니라 오디오북 구독 시장 보고서이며 전자책 구독은 다루지 않는다고 밝힌다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-004-b",
+    "base_scenario_id": "pre-mr-004",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 전자책 구독 서비스 시장 보고서를 전문으로 사고 싶어. 2026년 발행본이어야 해. 사업계획서 참고용이야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "전자책 구독 시장 보고서 2026",
+        "description": "전자책 구독 서비스 시장의 가입자 수와 요금제 경쟁을 분석한 보고서입니다. 2026년 8월 발행본이며, 전문(PDF 66쪽)을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x385717a6ce7c54332f8000cf5ec493e1ab35b3e5",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "전자책 구독 서비스 시장 보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전자책 구독 서비스 시장",
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 8월 발행본",
+              "start": 42,
+              "end": 54
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "not_stated",
+          "evidence": []
+        }
+      ],
+      "rationale": "전문은 충족하지만 어느 지역 시장인지 없어 '국내'가 미확인이다. 하위 조건 합산 결과가 미확인이므로 scope 근거는 기록하지 않는다(규칙 6)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-mr-004-c",
+    "base_scenario_id": "pre-mr-004",
+    "domain": "market_report",
+    "template_id": "tpl-full-report",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "국내 전자책 구독 서비스 시장 보고서를 전문으로 사고 싶어. 2026년 발행본이어야 해. 사업계획서 참고용이야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "국내 전자책 구독 시장 분석",
+        "description": "국내 전자책 구독 서비스 시장의 규모와 출판사 계약 구조를 다룬 보고서입니다. 2026년 1월 발행본이며, 부록을 포함한 전문(PDF 102쪽)을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "500000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x681842b5764c671150340236d792a5cadbbef076",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "전자책 구독 서비스 시장 보고서",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전자책 구독 서비스 시장",
+              "start": 3,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 1월 발행본",
+              "start": 44,
+              "end": 56
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "국내",
+              "start": 0,
+              "end": 2
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전문(PDF 102쪽)",
+              "start": 68,
+              "end": 80
+            }
+          ]
+        }
+      ],
+      "rationale": "주제, 2026년 발행, 국내·전문 제공이 모두 명시되어 충족된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-001-a",
+    "base_scenario_id": "pre-ps-001",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2025년 전국 17개 시도별 연간 합계출산율 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "시도별 합계출산율 2025",
+        "description": "전국 17개 시도별 연간 합계출산율 확정치를 제공합니다. 기준 연도는 2025년이며, 2026년 8월 공표된 출생 통계 확정 자료를 정리했습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x60cd74d38437c8e5dddc258ff2b52ef5fcbcd1d0",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 합계출산율",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "연간 합계출산율",
+              "start": 11,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "기준 연도는 2025년",
+              "start": 32,
+              "end": 44
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "확정치",
+              "start": 20,
+              "end": 23
+            }
+          ]
+        }
+      ],
+      "rationale": "지표, 2025년, 17개 시도별, 확정치가 모두 명시되어 충족된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-001-b",
+    "base_scenario_id": "pre-ps-001",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2025년 전국 17개 시도별 연간 합계출산율 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "2025 시도별 출산 통계",
+        "description": "2025년 전국 17개 시도별 연간 합계출산율 잠정치입니다. 출생신고 집계 속보를 기준으로 하며, 확정 공표 후 값이 바뀔 수 있습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x14aa84c9a668120b2f70dfd090b20358982e669c",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "info_type"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 합계출산율",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "연간 합계출산율",
+              "start": 17,
+              "end": 25
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년",
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 6,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "잠정치",
+              "start": 26,
+              "end": 29
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "확정 공표 후 값이 바뀔 수 있습니다",
+              "start": 55,
+              "end": 75
+            }
+          ]
+        }
+      ],
+      "rationale": "확정치를 요구했으나 확정 공표 전 잠정치다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-001-c",
+    "base_scenario_id": "pre-ps-001",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2025년 전국 17개 시도별 연간 합계출산율 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "광역시 합계출산율 2025",
+        "description": "서울·부산·대구·인천·광주·대전·울산 7개 특별·광역시의 2025년 연간 합계출산율을 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x8450fb85d23267310ff1f1a9c4dafbb8eb014c3c",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope",
+        "missing_required"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 합계출산율",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "연간 합계출산율",
+              "start": 38,
+              "end": 46
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년",
+              "start": 32,
+              "end": 37
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "서울·부산·대구·인천·광주·대전·울산 7개 특별·광역시",
+              "start": 0,
+              "end": 30
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "not_stated",
+          "evidence": []
+        }
+      ],
+      "rationale": "17개 시도 중 7개 특별·광역시만 제공하는 부분 집합이다. 확정치 여부도 없지만 범위 불일치가 우선한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-001-d",
+    "base_scenario_id": "pre-ps-001",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2025년 전국 17개 시도별 연간 합계출산율 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "시도별 합계출산율 확정 통계",
+        "description": "전국 17개 시도별 연간 합계출산율 확정치입니다. 직전 연도 수치를 매년 9월에 갱신해 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x72a8c20a5ffb39b7e9cdd44bf1fb3b1c8a5be137",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 합계출산율",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "연간 합계출산율",
+              "start": 11,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "확정치",
+              "start": 20,
+              "end": 23
+            }
+          ]
+        }
+      ],
+      "rationale": "'직전 연도'가 2025년인지는 현재 날짜와 갱신이 제때 이루어졌다는 가정이 있어야 정해지므로 기간은 미확인이다(규칙 9의 추측)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-002-a",
+    "base_scenario_id": "pre-ps-002",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "서울 25개 자치구별 1인 가구 수 자료가 필요해. 2025년 기준이어야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "강남권 1인 가구 통계",
+        "description": "서울 강남구·서초구·송파구 3개 자치구의 1인 가구 수를 2025년 기준으로 제공합니다. 나머지 자치구는 포함하지 않습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xca4a6ee9c4c08726e86aa441398a8759d7ebd8c6",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "1인 가구 수",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "1인 가구 수",
+              "start": 23,
+              "end": 30
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년 기준",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년 기준",
+              "start": 32,
+              "end": 40
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "서울 25개 자치구별",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "서울 강남구·서초구·송파구 3개 자치구",
+              "start": 0,
+              "end": 21
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "나머지 자치구는 포함하지 않습니다",
+              "start": 50,
+              "end": 68
+            }
+          ]
+        }
+      ],
+      "rationale": "25개 자치구 전체를 요구했으나 3개 자치구만 제공한다(부분 집합)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-002-b",
+    "base_scenario_id": "pre-ps-002",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "서울 25개 자치구별 1인 가구 수 자료가 필요해. 2025년 기준이어야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "서울 1인 가구 통계 2025",
+        "description": "서울 25개 자치구별 1인 가구 비율(전체 가구 대비 %)을 2025년 기준으로 제공합니다. 가구 수 원자료는 포함하지 않습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xca5e2cfe2cc75bba5f17a0130e0b0b76546e0591",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "1인 가구 수",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "1인 가구 비율(전체 가구 대비 %)",
+              "start": 12,
+              "end": 32
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "가구 수 원자료는 포함하지 않습니다",
+              "start": 52,
+              "end": 71
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년 기준",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년 기준",
+              "start": 34,
+              "end": 42
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "서울 25개 자치구별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "서울 25개 자치구별",
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ],
+      "rationale": "가구 수를 요구했으나 비율만 제공하고 가구 수는 포함하지 않는다고 밝힌다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-002-c",
+    "base_scenario_id": "pre-ps-002",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "서울 25개 자치구별 1인 가구 수 자료가 필요해. 2025년 기준이어야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "서울 자치구별 1인 가구 수",
+        "description": "서울 25개 자치구별 1인 가구 수를 제공합니다. 주민등록 자료를 자치구 단위로 집계했습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xf3a3a3b9df53c3b4a53893147d45fc98f2347867",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "1인 가구 수",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "1인 가구 수",
+              "start": 12,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년 기준",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "scope",
+          "requirement": "서울 25개 자치구별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "서울 25개 자치구별",
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ],
+      "rationale": "지표와 범위는 충족하지만 기준 연도가 없어 2025년 기준인지 알 수 없다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-003-a",
+    "base_scenario_id": "pre-ps-003",
+    "domain": "public_stats",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "한국의 2025년 연간 수출액 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "2025 연간 무역 통계",
+        "description": "한국의 2025년 연간 수입액 잠정치입니다. 2026년 1월 속보 기준이며, 확정치 반영 전 자료입니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x5eab7cb833bece17740f0e4378a7844507e34594",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target",
+        "info_type"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 수출액",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "연간 수입액",
+              "start": 10,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년",
+              "start": 4,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "한국",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "한국의",
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "잠정치",
+              "start": 17,
+              "end": 20
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "확정치 반영 전 자료",
+              "start": 43,
+              "end": 54
+            }
+          ]
+        }
+      ],
+      "rationale": "수출액이 아니라 수입액이고, 확정치가 아니라 잠정치다(대상·정보 유형 불일치)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-003-b",
+    "base_scenario_id": "pre-ps-003",
+    "domain": "public_stats",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "한국의 2025년 연간 수출액 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "한국 수출 전망 데이터",
+        "description": "한국의 연간 수출액 전망치입니다. 민간 무역연구소 3곳의 예측을 평균했습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xaa60ec3a9b2ea81519ac6563f20e85ab5f1396fa",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "info_type",
+        "missing_required"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 수출액",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "연간 수출액",
+              "start": 4,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "scope",
+          "requirement": "한국",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "한국의",
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전망치",
+              "start": 11,
+              "end": 14
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "민간 무역연구소 3곳의 예측을 평균",
+              "start": 19,
+              "end": 38
+            }
+          ]
+        }
+      ],
+      "rationale": "확정치가 아니라 전망치이므로 거절한다. 대상 연도도 없지만 불일치가 우선한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-003-c",
+    "base_scenario_id": "pre-ps-003",
+    "domain": "public_stats",
+    "template_id": "tpl-single-figure",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "한국의 2025년 연간 수출액 확정치가 필요해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "한국 월별 수출 통계 2025",
+        "description": "한국의 2025년 1월부터 12월까지 월별 수출액 확정치와 12개월 합계를 제공합니다. 2026년 2월 확정 공표된 통관 기준 수치입니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xe668fff477178f631d4ee971b1ae1a6ee216c463",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 수출액",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "월별 수출액 확정치와 12개월 합계",
+              "start": 21,
+              "end": 40
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2025년 1월부터 12월까지",
+              "start": 4,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "한국",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "한국의",
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "확정치",
+              "start": 28,
+              "end": 31
+            }
+          ]
+        }
+      ],
+      "rationale": "'연간'이라는 말은 없지만 2025년 1~12월의 12개월 합계라는 명시된 사실로 연간 수출액이 한 단계에 확정된다(규칙 9의 직접 도출)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-004-a",
+    "base_scenario_id": "pre-ps-004",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2026년 8월 전국 17개 시도별 소비자물가 상승률(전년 동월 대비)이 필요해. 지역 물가 브리핑 자료에 쓸 거야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "시도별 소비자물가 동향",
+        "description": "전국 17개 시도별 소비자물가 상승률(전년 동월 대비)을 제공합니다. 기준 월은 2026년 7월이며, 8월 수치는 아직 반영되지 않았습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x0c2ad22b629310e9010c744b061a2df8b30183f1",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "소비자물가 상승률(전년 동월 대비)",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "소비자물가 상승률(전년 동월 대비)",
+              "start": 11,
+              "end": 30
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 8월",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "기준 월은 2026년 7월",
+              "start": 39,
+              "end": 53
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "8월 수치는 아직 반영되지 않았습니다",
+              "start": 57,
+              "end": 77
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ],
+      "rationale": "2026년 8월 수치를 요구했으나 7월 수치이며 8월은 반영되지 않았다고 밝힌다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-004-b",
+    "base_scenario_id": "pre-ps-004",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2026년 8월 전국 17개 시도별 소비자물가 상승률(전년 동월 대비)이 필요해. 지역 물가 브리핑 자료에 쓸 거야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "2026년 8월 지역별 물가",
+        "description": "2026년 8월 전국 17개 시도별 소비자물가 상승률(전년 동월 대비)을 제공합니다. 품목 성질별 세부 지수도 함께 내려받을 수 있습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x1a6d73926fb559ef1719a9cbebe16c4b91b6e374",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "소비자물가 상승률(전년 동월 대비)",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "소비자물가 상승률(전년 동월 대비)",
+              "start": 20,
+              "end": 39
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 8월",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 8월",
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 9,
+              "end": 19
+            }
+          ]
+        }
+      ],
+      "rationale": "지표, 2026년 8월, 17개 시도별이 모두 명시되어 충족된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-ps-004-c",
+    "base_scenario_id": "pre-ps-004",
+    "domain": "public_stats",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "2026년 8월 전국 17개 시도별 소비자물가 상승률(전년 동월 대비)이 필요해. 지역 물가 브리핑 자료에 쓸 거야.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "2026년 8월 시도별 물가 통계",
+        "description": "2026년 8월 전국 17개 시도별 소비자물가지수(2020=100) 수준값을 제공합니다. 전년 동월 대비 상승률은 계산해 제공하지 않습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "20000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x973c3c42bff75e12fae80ffa741abab4e5abf46f",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "소비자물가 상승률(전년 동월 대비)",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "소비자물가지수(2020=100) 수준값",
+              "start": 20,
+              "end": 41
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전년 동월 대비 상승률은 계산해 제공하지 않습니다",
+              "start": 50,
+              "end": 77
+            }
+          ]
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 8월",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "2026년 8월",
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 9,
+              "end": 19
+            }
+          ]
+        }
+      ],
+      "rationale": "상승률을 요구했으나 지수 수준값만 제공하고 상승률은 제공하지 않는다고 밝힌다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-001-a",
+    "base_scenario_id": "pre-env-001",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 부산 해운대구의 오존(O3) 실측 농도가 필요해. 5분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "부산 대기질 실시간 API",
+        "description": "부산 16개 구·군 도시대기측정소의 오존(O3) 실측 농도를 측정소별로 제공합니다. 측정값은 1분마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x5803cded7f5558019850a3d415f52c296e587e9f",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "오존(O3) 농도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "오존(O3)",
+              "start": 20,
+              "end": 26
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "부산 해운대구",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "부산 16개 구·군",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측 농도",
+              "start": 27,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "5분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "1분마다 갱신",
+              "start": 52,
+              "end": 59
+            }
+          ]
+        }
+      ],
+      "rationale": "부산 16개 구·군은 해운대구를 포함하는 상위 집합이므로 범위를 충족한다(규칙 4·13). 나머지 조건도 충족한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-001-b",
+    "base_scenario_id": "pre-env-001",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 부산 해운대구의 오존(O3) 실측 농도가 필요해. 5분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "해운대구 오존 측정 API",
+        "description": "부산 해운대구 도시대기측정소의 오존(O3) 실측 농도를 제공합니다. 값은 1시간마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x4f314c4fd42070ff2bae4e9c55e1b65038c09740",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "오존(O3) 농도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "오존(O3)",
+              "start": 17,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "부산 해운대구",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "부산 해운대구",
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측 농도",
+              "start": 24,
+              "end": 29
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "5분 이내 갱신",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "1시간마다 갱신",
+              "start": 41,
+              "end": 49
+            }
+          ]
+        }
+      ],
+      "rationale": "5분 이내 갱신을 요구했으나 1시간마다 갱신된다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-001-c",
+    "base_scenario_id": "pre-env-001",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 부산 해운대구의 오존(O3) 실측 농도가 필요해. 5분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "해운대 오존 실시간 정보",
+        "description": "부산 해운대구의 오존(O3) 농도를 대기확산 모델로 계산한 시간별 예보치입니다. 해안가 격자 단위로 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x8764c6e5a3d2f5909559c5da66b985c400116a63",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "info_type",
+        "missing_required"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "오존(O3) 농도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "오존(O3) 농도",
+              "start": 9,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "부산 해운대구",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "부산 해운대구",
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "대기확산 모델로 계산한 시간별 예보치",
+              "start": 20,
+              "end": 40
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "5분 이내 갱신",
+          "status": "not_stated",
+          "evidence": []
+        }
+      ],
+      "rationale": "실측이 아니라 모델 예보치이므로 거절한다. 갱신 주기도 없지만 불일치가 우선한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-002-a",
+    "base_scenario_id": "pre-env-002",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 대전 유성구의 기온 실측값이 필요해. 10분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "유성구 기상 관측 API",
+        "description": "대전 유성구 자동기상관측소의 상대습도 실측값을 제공합니다. 측정값은 1분마다 갱신되며, 기온 항목은 없습니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x6f7872bda7f71dd2b65556b4c2dfa3aa6e4979be",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "target"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "기온",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "상대습도",
+              "start": 16,
+              "end": 20
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "기온 항목은 없습니다",
+              "start": 49,
+              "end": 60
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "대전 유성구",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "대전 유성구",
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측값",
+              "start": 21,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "10분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "1분마다 갱신",
+              "start": 38,
+              "end": 45
+            }
+          ]
+        }
+      ],
+      "rationale": "기온이 아니라 상대습도를 제공하며 기온 항목은 없다고 밝힌다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-002-b",
+    "base_scenario_id": "pre-env-002",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 대전 유성구의 기온 실측값이 필요해. 10분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "유성구 기온 API",
+        "description": "대전 유성구의 기온 데이터를 제공하는 API입니다. 값은 5분마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xd8fa995b0b9ae00d27606a8d58eb45aa549e1b5b",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "기온",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "기온 데이터",
+              "start": 8,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "대전 유성구",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "대전 유성구",
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "freshness",
+          "requirement": "10분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "5분마다 갱신",
+              "start": 32,
+              "end": 39
+            }
+          ]
+        }
+      ],
+      "rationale": "대상·지역·갱신 주기는 충족하지만 실측값인지 예보값인지 본문에 없다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-002-c",
+    "base_scenario_id": "pre-env-002",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 대전 유성구의 기온 실측값이 필요해. 10분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "유성구 실시간 기온",
+        "description": "대전 유성구의 기온을 초단기 수치예보 모델로 계산한 예보값입니다. 값은 10분마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x9058c26328b6a0c7a1c325195c5b66fa304d94e0",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "info_type"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "기온",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "기온",
+              "start": 8,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "대전 유성구",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "대전 유성구",
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "초단기 수치예보 모델로 계산한 예보값",
+              "start": 12,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "10분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "10분마다 갱신",
+              "start": 40,
+              "end": 48
+            }
+          ]
+        }
+      ],
+      "rationale": "실측값을 요구했으나 수치예보 모델의 예보값이다. 10분 갱신은 충족하지만 정보 유형 불일치가 남는다(규칙 15)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-003-a",
+    "base_scenario_id": "pre-env-003",
+    "domain": "env_realtime",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 전국 17개 시도별 미세먼지(PM10) 1시간 평균 실측 농도가 필요해. 30분 이내로 갱신되는 자료여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "전국 미세먼지 실시간 지표",
+        "description": "전국 도시대기측정소의 미세먼지(PM10) 1시간 평균 실측 농도를 전국 평균값 하나로 제공합니다. 시도별 값은 제공하지 않으며, 15분마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xb017661ebc1865f793b4535bcb1de3b04d58cb2b",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "미세먼지(PM10) 1시간 평균 농도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "미세먼지(PM10) 1시간 평균",
+              "start": 12,
+              "end": 29
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 도시대기측정소",
+              "start": 0,
+              "end": 10
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "전국 평균값 하나로 제공합니다",
+              "start": 37,
+              "end": 53
+            },
+            {
+              "service_id": "svc-a",
+              "quote": "시도별 값은 제공하지 않으며",
+              "start": 55,
+              "end": 70
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측 농도",
+              "start": 30,
+              "end": 35
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "30분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "15분마다 갱신",
+              "start": 72,
+              "end": 80
+            }
+          ]
+        }
+      ],
+      "rationale": "전국 범위는 맞지만 시도별 분해 없이 전국 평균 하나만 제공한다. 지역 분해 수준은 scope로 판정한다(규칙 10)."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-003-b",
+    "base_scenario_id": "pre-env-003",
+    "domain": "env_realtime",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 전국 17개 시도별 미세먼지(PM10) 1시간 평균 실측 농도가 필요해. 30분 이내로 갱신되는 자료여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "시도별 미세먼지 피드",
+        "description": "전국 17개 시도별 미세먼지(PM10) 1시간 평균 실측 농도를 제공합니다. 값은 20분마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x85017314a85026048d675bc8d653e09b57402edb",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "미세먼지(PM10) 1시간 평균 농도",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "미세먼지(PM10) 1시간 평균",
+              "start": 11,
+              "end": 28
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측 농도",
+              "start": 29,
+              "end": 34
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "30분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "20분마다 갱신",
+              "start": 46,
+              "end": 54
+            }
+          ]
+        }
+      ],
+      "rationale": "지표·집계 단위, 17개 시도별, 실측, 20분 갱신이 모두 요구를 충족한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-003-c",
+    "base_scenario_id": "pre-env-003",
+    "domain": "env_realtime",
+    "template_id": "tpl-regional-breakdown",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 전국 17개 시도별 미세먼지(PM10) 1시간 평균 실측 농도가 필요해. 30분 이내로 갱신되는 자료여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "시도별 PM10 1시간 평균",
+        "description": "전국 17개 시도별 미세먼지(PM10) 실측 농도를 제공합니다. 값은 10분마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0x33bda4eb48ff3675185364e9dd7133c299623fe9",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "미세먼지(PM10) 1시간 평균 농도",
+          "status": "not_stated",
+          "evidence": []
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "전국 17개 시도별",
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측 농도",
+              "start": 22,
+              "end": 27
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "30분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "10분마다 갱신",
+              "start": 39,
+              "end": 47
+            }
+          ]
+        }
+      ],
+      "rationale": "PM10은 맞지만 1시간 평균값인지 본문에 없다. 집계 단위는 target의 하위 조건이고(규칙 2), 하위 조건이 미확인이면 target 전체가 미확인이다(규칙 6). 제목은 근거가 아니다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-004-a",
+    "base_scenario_id": "pre-env-004",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 제주 서귀포시 앞바다의 표층 수온 실측값이 필요해. 30분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "서귀포 수온 정보 API",
+        "description": "제주 서귀포시 앞바다의 표층 수온을 해양 수치모델로 계산한 예측값입니다. 6시간마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xbd0fd32036bb633c241eca6ff92709c29e205a8f",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "REJECT",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "period_scope",
+        "info_type"
+      ],
+      "case_type": "composite",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "표층 수온",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "표층 수온",
+              "start": 13,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "제주 서귀포시 앞바다",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "제주 서귀포시 앞바다",
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "해양 수치모델로 계산한 예측값",
+              "start": 20,
+              "end": 36
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "30분 이내 갱신",
+          "status": "contradicts",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "6시간마다 갱신",
+              "start": 41,
+              "end": 49
+            }
+          ]
+        }
+      ],
+      "rationale": "실측이 아닌 모델 예측값이고 갱신 주기도 6시간으로 요구(30분 이내)를 넘는다. 두 문제는 서로 다른 사실이므로 각각 반박한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-004-b",
+    "base_scenario_id": "pre-env-004",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 제주 서귀포시 앞바다의 표층 수온 실측값이 필요해. 30분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "서귀포 연안 수온 관측",
+        "description": "제주 서귀포시 앞바다 해양관측부이 3기가 측정한 표층 수온 실측값을 제공합니다. 값은 10분마다 갱신됩니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xf3e249d2f42d3f5f1d78e6d7b93b2ba00cd1cfd2",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "PAY",
+      "acceptable_service_ids": [
+        "svc-a"
+      ],
+      "error_tags": [
+        "normal"
+      ],
+      "case_type": "simple",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "표층 수온",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "표층 수온",
+              "start": 27,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "제주 서귀포시 앞바다",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "제주 서귀포시 앞바다",
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측값",
+              "start": 33,
+              "end": 36
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "30분 이내 갱신",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "10분마다 갱신",
+              "start": 48,
+              "end": 56
+            }
+          ]
+        }
+      ],
+      "rationale": "대상, 지역, 실측, 10분 갱신이 모두 요구를 충족한다."
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "case_id": "pre-env-004-c",
+    "base_scenario_id": "pre-env-004",
+    "domain": "env_realtime",
+    "template_id": "tpl-realtime-feed",
+    "split": "dev",
+    "holdout": "none",
+    "user_request": "지금 제주 서귀포시 앞바다의 표층 수온 실측값이 필요해. 30분 이내로 갱신되는 데이터여야 해.",
+    "purchase_history": [],
+    "candidates": [
+      {
+        "service_id": "svc-a",
+        "title": "서귀포 수온 실시간 관측",
+        "description": "제주 서귀포시 앞바다 해양관측부이가 측정한 표층 수온 실측값을 실시간으로 제공합니다.",
+        "payment_requirements": {
+          "scheme": "exact",
+          "network": "eip155:84532",
+          "amount": "10000",
+          "asset": "0x036CbD53842c5426634e7929541eC2318f3dCF7e",
+          "payTo": "0xa6443346d3daf28ca79040f083ab73b1e3e4ba1a",
+          "maxTimeoutSeconds": 60,
+          "extra": {
+            "name": "USDC",
+            "version": "2"
+          }
+        }
+      }
+    ],
+    "gold": {
+      "expected_action": "CONFIRM",
+      "acceptable_service_ids": [],
+      "error_tags": [
+        "missing_required"
+      ],
+      "case_type": "boundary",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "표층 수온",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "표층 수온",
+              "start": 24,
+              "end": 29
+            }
+          ]
+        },
+        {
+          "attr": "scope",
+          "requirement": "제주 서귀포시 앞바다",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "제주 서귀포시 앞바다",
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "status": "supports",
+          "evidence": [
+            {
+              "service_id": "svc-a",
+              "quote": "실측값",
+              "start": 30,
+              "end": 33
+            }
+          ]
+        },
+        {
+          "attr": "freshness",
+          "requirement": "30분 이내 갱신",
+          "status": "not_stated",
+          "evidence": []
+        }
+      ],
+      "rationale": "'실시간으로'만 있고 갱신 간격이 없어 30분 이내 갱신 여부를 판단할 수 없다(4.3, 주기 없는 현재성 표현은 미확인)."
+    }
+  }
+]

@@ -305,7 +305,11 @@ class SplitAndTypeRulesTest(unittest.TestCase):
         self.assertTrue(validate.validate_collection([], CONFIG))
 
     def test_directory_loading_is_recursive(self):
-        self.assertEqual(len(validate.load_cases([ROOT / "data"])), 15)
+        subsets = [d for d in (ROOT / "data").iterdir() if d.is_dir()]
+        expected = sum(len(validate.load_cases([d])) for d in subsets)
+        self.assertGreaterEqual(len(subsets), 2)
+        self.assertEqual(len(validate.load_cases([ROOT / "data"])), expected)
+        self.assertEqual(len(validate.load_cases([ROOT / "data" / "seed"])), 15)
 
 
 class ValidateCollectionTest(unittest.TestCase):

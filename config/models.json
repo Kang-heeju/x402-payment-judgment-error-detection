@@ -1,0 +1,20 @@
+{
+  "note": "모델·서빙·생성 설정 (docs/protocol.md 8절). 바꾸면 protocol.md 11절에 기록한다. 가격은 OpenRouter 엔드포인트 목록에서 2026-11-01에 확인했다.",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "models": {
+    "main": {"id": "qwen/qwen3.8-27b", "hf_id": "Qwen/Qwen3.8-27B", "provider": "deepinfra", "quantization": "bf16",
+             "price_usd_per_mtok": {"input": 0.15, "output": 1.875}},
+    "dev": {"id": "qwen/qwen3.5-9b", "hf_id": "Qwen/Qwen3.5-9B", "provider": "deepinfra", "quantization": "bf16",
+            "price_usd_per_mtok": {"input": 0.10, "output": 0.15}}
+  },
+  "generation": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 0.0,
+    "max_tokens": 16384,
+    "reasoning": {"effort": "medium"}
+  },
+  "structured_output_retries": 1,
+  "request_timeout_seconds": 300
+}
