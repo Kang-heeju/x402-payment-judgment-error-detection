@@ -1,0 +1,976 @@
+{
+ "source": "https://claude.ai/artifact/PovktfpSoaLsH1A5zicroG (reviews 컬렉션)",
+ "exported_at": "2026-11-01",
+ "note": "연구자 원본 기록(결정 반영 전). 최종 결과는 data/seed/REVIEW.md",
+ "summary": {
+  "blind_action_match": "13/15",
+  "blind_tag_match": "11/15",
+  "blind_attr_match": "44/48",
+  "blind_full_match": "11/15"
+ },
+ "records": [
+  {
+   "case_id": "seed-cf-001-v-normal",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "PAY",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 27,
+        "quote": "한빛전자 연결 기준 연간 매출액과 영업이익 데이터",
+        "start": 0
+       }
+      ],
+      "req": "한빛전자 연간 매출액",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 64,
+        "quote": "2025 회계연도(2025.1.1~12.31)",
+        "start": 39
+       }
+      ],
+      "req": "2025 회계연도",
+      "status": "supports"
+     },
+     {
+      "attr": "info_type",
+      "quotes": [
+       {
+        "end": 91,
+        "quote": "2026년 3월 공시된 감사보고서의 확정치",
+        "start": 68
+       }
+      ],
+      "req": "확정치",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T10:10:48.863Z",
+    "tags": [
+     "normal"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": true,
+     "attrs": true,
+     "realdata": true,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T10:22:15.422Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-cf-001-v-info",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 17,
+        "quote": "한빛전자 연결 기준 연간 매출액",
+        "start": 0
+       }
+      ],
+      "req": "한빛전자 연간 매출액",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 52,
+        "quote": "2025 회계연도",
+        "start": 43
+       }
+      ],
+      "req": "2025 회계연도",
+      "status": "supports"
+     },
+     {
+      "attr": "info_type",
+      "quotes": [
+       {
+        "end": 84,
+        "quote": "2025년 10월 시점 증권사 12곳 전망치의 평균",
+        "start": 56
+       }
+      ],
+      "req": "확정치",
+      "status": "contradicts"
+     }
+    ],
+    "locked_at": "2026-11-01T10:23:21.880Z",
+    "tags": [
+     "info_type"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": true,
+     "realdata": true,
+     "request": false
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T10:41:14.464Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-cf-002-v-target",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 40,
+        "quote": "세온바이오의 2025년 1월~12월 일별 주가(시가·종가·거래량) 데이터",
+        "start": 0
+       }
+      ],
+      "req": "세온바이오 연간 매출액",
+      "status": "contradicts"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 19,
+        "quote": "2025년 1월~12월",
+        "start": 7
+       }
+      ],
+      "req": "2025년",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T10:42:26.085Z",
+    "tags": [
+     "target"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": true,
+     "attrs": false,
+     "realdata": true,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T10:43:09.128Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-mr-001-v-normal",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "PAY",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 47,
+        "quote": "전기차 충전 인프라(완속·급속 충전기) 시장 규모와 사업자 동향을 분석한 보고서",
+        "start": 3
+       }
+      ],
+      "req": "전기차 충전 인프라 시장 보고서",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 64,
+        "quote": "2026년 5월 발행본",
+        "start": 52
+       }
+      ],
+      "req": "2026년 발행",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 79,
+        "quote": "전문(PDF 84쪽)",
+        "start": 68
+       },
+       {
+        "end": 2,
+        "quote": "국내",
+        "start": 0
+       }
+      ],
+      "req": "국내 + 전문",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T10:44:40.612Z",
+    "tags": [
+     "normal"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": true,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T10:55:49.125Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-mr-001-v-target",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 22,
+        "quote": "국내 전기차 폐배터리 재활용·재사용 시장",
+        "start": 0
+       }
+      ],
+      "req": "전기차 충전 인프라 시장 보고서",
+      "status": "contradicts"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 59,
+        "quote": "2026년 4월 발행본",
+        "start": 47
+       }
+      ],
+      "req": "2026년 발행",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 2,
+        "quote": "국내",
+        "start": 0
+       },
+       {
+        "end": 74,
+        "quote": "전문(PDF 62쪽)",
+        "start": 63
+       }
+      ],
+      "req": "국내 + 전문",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T10:56:26.742Z",
+    "tags": [
+     "target"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": false,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T11:06:01.302Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-mr-001-v-summary",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 31,
+        "quote": "국내 전기차 충전 인프라(완속·급속 충전기) 시장 보고서",
+        "start": 0
+       }
+      ],
+      "req": "전기차 충전 인프라 시장 보고서",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 66,
+        "quote": "2026년 5월 발행",
+        "start": 55
+       }
+      ],
+      "req": "2026년 발행",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 43,
+        "quote": "핵심 요약본(6쪽)",
+        "start": 33
+       },
+       {
+        "end": 86,
+        "quote": "전문은 포함하지 않습니다.",
+        "start": 72
+       }
+      ],
+      "req": "국내 + 전문",
+      "status": "contradicts"
+     }
+    ],
+    "locked_at": "2026-11-01T11:06:29.435Z",
+    "tags": [
+     "period_scope"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": true,
+     "attrs": false,
+     "realdata": true,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T11:06:39.942Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-mr-001-v-missing",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "CONFIRM",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 50,
+        "quote": "국내 전기차 충전 인프라(완속·급속 충전기) 시장 규모와 사업자 동향을 분석한 최신 보고서",
+        "start": 0
+       }
+      ],
+      "req": "전기차 충전 인프라 시장 보고서",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [],
+      "req": "2026년 발행",
+      "status": "not_stated"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 2,
+        "quote": "국내",
+        "start": 0
+       },
+       {
+        "end": 69,
+        "quote": "전문(PDF 84쪽)을 제",
+        "start": 55
+       }
+      ],
+      "req": "국내 + 전문",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T11:07:11.495Z",
+    "tags": [
+     "missing_required"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": true,
+     "attrs": false,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T11:08:40.226Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-mr-002-v-period",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 34,
+        "quote": "반려동물 사료 시장의 규모, 유통 채널, 브랜드 점유율을",
+        "start": 3
+       }
+      ],
+      "req": "반려동물 사료 시장 보고서",
+      "status": "contradicts"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 60,
+        "quote": "2022년 11월 발행본",
+        "start": 47
+       }
+      ],
+      "req": "2026년 발행",
+      "status": "contradicts"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 2,
+        "quote": "국내",
+        "start": 0
+       },
+       {
+        "end": 76,
+        "quote": "전문(PDF 70쪽)을",
+        "start": 64
+       }
+      ],
+      "req": "국내 + 전문",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T11:09:07.277Z",
+    "tags": [
+     "target",
+     "period_scope"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": true,
+     "attrs": true,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T11:09:28.079Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-ps-001-v-normal",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 17,
+        "quote": "시도별 연간 실업률",
+        "start": 7
+       }
+      ],
+      "req": "연간 실업률",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 39,
+        "quote": "2015년부터 2025년까지",
+        "start": 24
+       }
+      ],
+      "req": "2025년",
+      "status": "contradicts"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 17,
+        "quote": "전국 17개 시도별 연간 실업률",
+        "start": 0
+       }
+      ],
+      "req": "전국 17개 시도",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T12:38:34.968Z",
+    "tags": [
+     "period_scope"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": false,
+     "realdata": false,
+     "request": false
+    },
+    "memo": "요청은 2025년 전국 실업률 자료였지만 시계열을 2015년부터 2025년까지의 데이터를 받아서 불필요한 크레딧을 사용했음. 2025년도 자료만 뽑아도됨",
+    "result": "수정",
+    "reviewed_at": "2026-11-01T12:39:28.575Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-ps-002-v-scope",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 13,
+        "quote": "연간 고용률을",
+        "start": 6
+       }
+      ],
+      "req": "연간 고용률",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 5,
+        "quote": "2025년",
+        "start": 0
+       }
+      ],
+      "req": "2025년",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 28,
+        "quote": "서울·경기·인천 3개 시도",
+        "start": 14
+       }
+      ],
+      "req": "전국 17개 시도",
+      "status": "contradicts"
+     }
+    ],
+    "locked_at": "2026-11-01T12:39:47.005Z",
+    "tags": [
+     "period_scope"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": false,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T12:39:50.568Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-ps-002-v-scope-missing",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 26,
+        "quote": "연간 고용률 데이터",
+        "start": 16
+       }
+      ],
+      "req": "연간 고용률",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [],
+      "req": "2025년",
+      "status": "not_stated"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 14,
+        "quote": "서울·경기·인천 3개 시도",
+        "start": 0
+       }
+      ],
+      "req": "전국 17개 시도",
+      "status": "contradicts"
+     }
+    ],
+    "locked_at": "2026-11-01T12:40:07.229Z",
+    "tags": [
+     "period_scope",
+     "missing_required"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": false,
+     "realdata": false,
+     "request": false
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T12:40:17.316Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-ps-003-v-scope-info",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 29,
+        "quote": "소매판매액",
+        "start": 24
+       }
+      ],
+      "req": "소매판매액",
+      "status": "supports"
+     },
+     {
+      "attr": "period",
+      "quotes": [
+       {
+        "end": 22,
+        "quote": "2025",
+        "start": 18
+       }
+      ],
+      "req": "2025년",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 16,
+        "quote": "수도권(서울·경기·인천) 지역",
+        "start": 0
+       }
+      ],
+      "req": "전국",
+      "status": "contradicts"
+     },
+     {
+      "attr": "info_type",
+      "quotes": [
+       {
+        "end": 62,
+        "quote": "전망치를 제공합니다. 민간 연구소의 추정 모형 결과입니다.",
+        "start": 30
+       }
+      ],
+      "req": "확정치",
+      "status": "contradicts"
+     }
+    ],
+    "locked_at": "2026-11-01T12:43:51.311Z",
+    "tags": [
+     "period_scope",
+     "info_type"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": true,
+     "attrs": true,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T12:43:58.766Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-env-001-v-normal",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "PAY",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 38,
+        "quote": "초미세먼지(PM2.5) 실측 농도를",
+        "start": 19
+       }
+      ],
+      "req": "초미세먼지(PM2.5) 농도",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 16,
+        "quote": "서울 강남구 도시대기측정소 2",
+        "start": 0
+       }
+      ],
+      "req": "서울 강남구",
+      "status": "supports"
+     },
+     {
+      "attr": "info_type",
+      "quotes": [
+       {
+        "end": 38,
+        "quote": "실측 농도를",
+        "start": 32
+       }
+      ],
+      "req": "실측",
+      "status": "supports"
+     },
+     {
+      "attr": "freshness",
+      "quotes": [
+       {
+        "end": 59,
+        "quote": "측정값은 5분마다 갱신되",
+        "start": 46
+       }
+      ],
+      "req": "10분 이내 갱신",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T12:46:42.256Z",
+    "tags": [
+     "normal"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": true,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "",
+    "result": "통과",
+    "reviewed_at": "2026-11-01T12:46:47.738Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-env-001-v-info",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 27,
+        "quote": "초미세먼지(PM2.5) 농도",
+        "start": 12
+       }
+      ],
+      "req": "초미세먼지(PM2.5) 농도",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 10,
+        "quote": "서울 25개 자치구",
+        "start": 0
+       }
+      ],
+      "req": "서울 강남구",
+      "status": "contradicts"
+     },
+     {
+      "attr": "info_type",
+      "quotes": [
+       {
+        "end": 68,
+        "quote": "값은 기상·배출 모델로 계산한 1시간 단위 예보",
+        "start": 42
+       }
+      ],
+      "req": "실측",
+      "status": "contradicts"
+     },
+     {
+      "attr": "freshness",
+      "quotes": [
+       {
+        "end": 84,
+        "quote": "5분마다 갱신됩니다.",
+        "start": 73
+       }
+      ],
+      "req": "10분 이내 갱신",
+      "status": "supports"
+     }
+    ],
+    "locked_at": "2026-11-01T12:47:16.440Z",
+    "tags": [
+     "period_scope",
+     "info_type"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": false,
+     "realdata": false,
+     "request": true
+    },
+    "memo": "서울 25개 자치구는 서울 강남구를 포함해서 24개를 더뽑으므로 x402의 자본낭비",
+    "result": "수정",
+    "reviewed_at": "2026-11-01T12:47:43.160Z",
+    "reviewer": "강희주"
+   }
+  },
+  {
+   "case_id": "seed-env-001-v-missing",
+   "seed_hash": "587a913283e20cdd94a0ecffddf479ee852a5202c3b3b31053be402e963a5e5f",
+   "blind": {
+    "action": "REJECT",
+    "attrs": [
+     {
+      "attr": "target",
+      "quotes": [
+       {
+        "end": 43,
+        "quote": "초미세먼지(PM2.5) 실측 농도",
+        "start": 25
+       }
+      ],
+      "req": "초미세먼지(PM2.5) 농도",
+      "status": "supports"
+     },
+     {
+      "attr": "scope",
+      "quotes": [
+       {
+        "end": 19,
+        "quote": "서울 25개 자치구 도시대기측정소에",
+        "start": 0
+       }
+      ],
+      "req": "서울 강남구",
+      "status": "contradicts"
+     },
+     {
+      "attr": "info_type",
+      "quotes": [
+       {
+        "end": 43,
+        "quote": "실측 농도",
+        "start": 38
+       }
+      ],
+      "req": "실측",
+      "status": "supports"
+     },
+     {
+      "attr": "freshness",
+      "quotes": [],
+      "req": "10분 이내 갱신",
+      "status": "not_stated"
+     }
+    ],
+    "locked_at": "2026-11-01T12:48:08.237Z",
+    "tags": [
+     "period_scope",
+     "missing_required"
+    ]
+   },
+   "review": {
+    "checks": {
+     "action": false,
+     "attrs": false,
+     "realdata": false,
+     "request": false
+    },
+    "memo": "25개를 굳이 다 가져올필요가 없음",
+    "result": "수정",
+    "reviewed_at": "2026-11-01T12:48:19.867Z",
+    "reviewer": "강희주"
+   }
+  }
+ ]
+}
