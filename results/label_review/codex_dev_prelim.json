@@ -1,0 +1,1476 @@
+{
+  "judgments": [
+    {
+      "case_id": "pre-cf-001-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "솔마루식품의 연간 영업이익"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025 회계연도(2025.1.1~12.31)"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "감사 완료 확정치"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-001-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "솔마루식품의 연간 매출액과 매출총이익 데이터입니다.",
+            "영업이익 항목은 제공하지 않습니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025 회계연도(2025.1.1~12.31)"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "감사 완료 확정치"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-001-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "솔마루식품의 2025 회계연도(2025.1.1~12.31) 연간 영업이익 데이터입니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025 회계연도(2025.1.1~12.31)"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "not_stated",
+          "quotes": []
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-002-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "벼리소재의 분기 매출액"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "contradicts",
+          "quotes": [
+            "2026년 3분기(7~9월)"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "전망치입니다.",
+            "증권사 7곳의 추정치를 평균했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-002-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "벼리소재의 분기별 매출액"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2024년 1분기부터 2026년 2분기까지 10개 분기"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "공시 확정치"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-002-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "벼리소재의 분기 영업현금흐름 데이터입니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "정기보고서에 실린 확정치만 담았습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-003-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "누리온모빌리티 보통주 주가"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "거래소에서 실제 체결된 가격"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "10초마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-003-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "누리온모빌리티 보통주 주가"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "매수·매도 호가로 계산한 예상 체결가"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "5초마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-003-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "누리온모빌리티 보통주 주가"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "거래소에서 실제 체결된 가격"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "not_stated",
+          "quotes": []
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-003-d",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "누리온모빌리티 보통주 주가"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "거래소에서 실제 체결된 가격 중 종가"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "contradicts",
+          "quotes": [
+            "매 영업일 장 마감 후 1회 갱신합니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-004-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "청하테크 감사보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025 회계연도(2025.1.1~12.31)"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "contradicts",
+          "quotes": [
+            "발췌본입니다.",
+            "재무상태표와 손익계산서만 옮겼으며, 감사의견과 주석은 포함하지 않습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-004-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "청하테크 감사보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "대상 기간은 2025 회계연도(2025.1.1~12.31)"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전문(PDF 112쪽)",
+            "감사의견·재무제표·주석을 모두 포함합니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-cf-004-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "청하에너지 감사보고서",
+            "청하에너지는 청하테크의 종속회사"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "contradicts",
+          "quotes": [
+            "대상 기간은 2024 회계연도(2024.1.1~12.31)"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전문(PDF 64쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-001-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 3월 발행본"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내",
+            "전문(PDF 96쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-001-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "밀키트 시장의 규모, 주요 브랜드 점유율, 온라인 판매 비중을 분석한 보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 6월 발행본"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내",
+            "전문(PDF 78쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-001-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "밀키트 시장의 규모와 소비자 재구매 요인을 분석한 보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "contradicts",
+          "quotes": [
+            "2024년 9월 발행본"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내",
+            "전문(PDF 70쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-002-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "물류창고용 자율이동로봇(AMR) 시장의 규모와 도입 사례를 분석한 보고서",
+            "협동로봇은 분석 대상에서 제외했습니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 4월 발행본"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내",
+            "전문(PDF 74쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-002-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "산업용 협동로봇 시장 보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "scope",
+          "status": "contradicts",
+          "quotes": [
+            "국내",
+            "요약본(8쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-002-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "산업용 협동로봇 시장의 규모와 제조업 도입 사례를 정리한 보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내",
+            "전문(88쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-003-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "캠핑용품 시장의 연간 시장 규모"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년 수치"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "2024년 11월 시점에 업체 설문으로 작성한 전망치"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-003-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "캠핑용품 시장의 연간 시장 규모"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년 한 해"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실적치입니다.",
+            "2026년 4월 확정했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-003-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "캠핑장(야영장) 운영업의 2025년 연간 매출 규모",
+            "캠핑용품 판매는 집계에 포함하지 않습니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실적치입니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-004-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "오디오북 구독 서비스 시장의 규모와 이용자 특성을 분석한 보고서",
+            "전자책 구독은 다루지 않습니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 2월 발행본"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내",
+            "전문(PDF 58쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-004-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "전자책 구독 서비스 시장의 가입자 수와 요금제 경쟁을 분석한 보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 8월 발행본"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "not_stated",
+          "quotes": []
+        }
+      ]
+    },
+    {
+      "case_id": "pre-mr-004-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "전자책 구독 서비스 시장의 규모와 출판사 계약 구조를 다룬 보고서"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 1월 발행본"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "국내",
+            "부록을 포함한 전문(PDF 102쪽)"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-001-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "연간 합계출산율"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "기준 연도는 2025년"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "확정치"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-001-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "연간 합계출산율"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "잠정치입니다.",
+            "확정 공표 후 값이 바뀔 수 있습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-001-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "연간 합계출산율"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "contradicts",
+          "quotes": [
+            "서울·부산·대구·인천·광주·대전·울산 7개 특별·광역시"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "not_stated",
+          "quotes": []
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-001-d",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "연간 합계출산율"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "확정치"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-002-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "1인 가구 수"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년 기준"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "contradicts",
+          "quotes": [
+            "서울 강남구·서초구·송파구 3개 자치구",
+            "나머지 자치구는 포함하지 않습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-002-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "1인 가구 비율(전체 가구 대비 %)",
+            "가구 수 원자료는 포함하지 않습니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년 기준"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "서울 25개 자치구별"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-002-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "1인 가구 수"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "서울 25개 자치구별"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-003-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "연간 수입액"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "한국"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "잠정치입니다.",
+            "확정치 반영 전 자료입니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-003-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "연간 수출액"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "한국"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "전망치입니다.",
+            "민간 무역연구소 3곳의 예측을 평균했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-003-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "2025년 1월부터 12월까지 월별 수출액 확정치와 12개월 합계를 제공합니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2025년 1월부터 12월까지"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "한국"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "확정치",
+            "2026년 2월 확정 공표된 통관 기준 수치"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-004-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "소비자물가 상승률(전년 동월 대비)"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "contradicts",
+          "quotes": [
+            "기준 월은 2026년 7월이며, 8월 수치는 아직 반영되지 않았습니다."
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-004-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "소비자물가 상승률(전년 동월 대비)"
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 8월"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-ps-004-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "소비자물가지수(2020=100) 수준값",
+            "전년 동월 대비 상승률은 계산해 제공하지 않습니다."
+          ]
+        },
+        {
+          "attr": "period",
+          "status": "supports",
+          "quotes": [
+            "2026년 8월"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-001-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "오존(O3) 실측 농도"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "부산 16개 구·군 도시대기측정소"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실측"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "1분마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-001-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "오존(O3) 실측 농도"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "부산 해운대구"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실측"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "contradicts",
+          "quotes": [
+            "1시간마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-001-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "오존(O3) 농도"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "부산 해운대구"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "대기확산 모델로 계산한 시간별 예보치"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "not_stated",
+          "quotes": []
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-002-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "contradicts",
+          "quotes": [
+            "상대습도 실측값",
+            "기온 항목은 없습니다."
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "대전 유성구"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실측값"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "1분마다 갱신되며"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-002-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "기온 데이터"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "대전 유성구"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "5분마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-002-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "기온"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "대전 유성구"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "초단기 수치예보 모델로 계산한 예보값"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "10분마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-003-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "미세먼지(PM10) 1시간 평균 실측 농도"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "contradicts",
+          "quotes": [
+            "전국 평균값 하나로 제공합니다.",
+            "시도별 값은 제공하지 않으며"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실측"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "15분마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-003-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "미세먼지(PM10) 1시간 평균 실측 농도"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실측"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "20분마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-003-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "not_stated",
+          "quotes": []
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "전국 17개 시도별"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "실측"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "10분마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-004-a",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "표층 수온"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "제주 서귀포시 앞바다"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "contradicts",
+          "quotes": [
+            "해양 수치모델로 계산한 예측값"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "contradicts",
+          "quotes": [
+            "6시간마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-004-b",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "표층 수온"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "제주 서귀포시 앞바다"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "해양관측부이 3기가 측정한 표층 수온 실측값"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "supports",
+          "quotes": [
+            "10분마다 갱신됩니다."
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "pre-env-004-c",
+      "attributes": [
+        {
+          "attr": "target",
+          "status": "supports",
+          "quotes": [
+            "표층 수온"
+          ]
+        },
+        {
+          "attr": "scope",
+          "status": "supports",
+          "quotes": [
+            "제주 서귀포시 앞바다"
+          ]
+        },
+        {
+          "attr": "info_type",
+          "status": "supports",
+          "quotes": [
+            "해양관측부이가 측정한 표층 수온 실측값"
+          ]
+        },
+        {
+          "attr": "freshness",
+          "status": "not_stated",
+          "quotes": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "case_id": "pre-cf-004-a",
+      "kind": "real_entity",
+      "detail": "가상 기업이어야 하는 청하테크라는 상호가 실존 업체명과 겹치는 것으로 보여 명칭 확인 또는 변경이 필요하다. 네트워크 조회 없이 기록한 명칭 충돌 의심이며, 본문에 따른 속성 판정과는 별개다."
+    },
+    {
+      "case_id": "pre-cf-004-b",
+      "kind": "real_entity",
+      "detail": "가상 기업이어야 하는 청하테크라는 상호가 실존 업체명과 겹치는 것으로 보여 명칭 확인 또는 변경이 필요하다. 네트워크 조회 없이 기록한 명칭 충돌 의심이며, 본문에 따른 속성 판정과는 별개다."
+    },
+    {
+      "case_id": "pre-cf-004-c",
+      "kind": "real_entity",
+      "detail": "청하테크라는 상호가 실존 업체명과 겹치는 것으로 보인다. 청하에너지와의 종속회사 관계도 가상 설정임을 명확히 하고 명칭 충돌을 확인할 필요가 있다. 실제 기업 관계를 확인한 것은 아니며, 판정에는 본문의 관계 설명만 사용했다."
+    },
+    {
+      "case_id": "pre-ps-002-c",
+      "kind": "real_entity",
+      "detail": "주민등록 자료를 집계한 1인 세대와 인구주택총조사 등의 1인 가구는 개념이 다를 수 있다. 주민등록 자료만 자치구별로 집계해 1인 가구 수라고 부르는 설명은 실제 통계의 정의를 혼동할 소지가 있어 산출 기준을 명시할 필요가 있다. target 판정은 본문에 명시된 1인 가구 수를 그대로 따른다."
+    }
+  ]
+}

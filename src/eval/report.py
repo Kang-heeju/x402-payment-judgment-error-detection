@@ -41,6 +41,8 @@ def _parse_args(argv: Optional[Sequence[str]]) -> argparse.Namespace:
     parser.add_argument("--seed", type=int, default=0, help="부트스트랩 RNG 시드")
     parser.add_argument("--pair", nargs=2, action="append", metavar=("A", "B"),
                         help="짝 차이 A−B (여러 번 지정 가능)")
+    parser.add_argument("--allow-partial", action="store_true",
+                        help="실행 격자 누락·최초 판단 불일치·설정 혼합이 있어도 채점한다 (중간 결과용, 결과에 표시됨)")
     args = parser.parse_args(argv)
     if args.bootstrap < 0:
         parser.error("--bootstrap은 0 이상")
@@ -64,6 +66,10 @@ def _load(args: argparse.Namespace) -> tuple:
         return [], 0, 0, list(exc.errors)
     except (KeyError, TypeError) as exc:
         return [], 0, 0, [f"사례 형식 오류 (case_id·base_scenario_id·gold.expected_action·gold.error_tags 필요): {exc}"]
+    problems = metrics.grid_problems(joined, [case["case_id"] for case in cases])
+    if problems and not args.allow_partial:
+        return [], 0, 0, problems + ["완전하지 않은 실행 기록입니다. 중간 결과로 보려면 --allow-partial"]
+    args.grid_problems = problems
     return joined, len({run["case_id"] for run in joined}), len(records), []
 
 
@@ -77,7 +83,7 @@ def _run_bootstrap(joined: Sequence, args: argparse.Namespace) -> Optional[dict]
 
 
 def build_result(joined: Sequence, args: argparse.Namespace, n_cases: int, n_runs: int) -> dict:
-    warnings = metrics.seed_coverage(joined)
+    warnings = [f"[중간 결과] {p}" for p in getattr(args, "grid_problems", [])] + metrics.seed_coverage(joined)
     evaluated = metrics.evaluate(joined)
     return {
         "inputs": {"cases": [str(p) for p in args.cases], "runs": [str(p) for p in args.runs],

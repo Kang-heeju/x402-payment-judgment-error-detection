@@ -1,0 +1,45 @@
+{
+ "date": "2026-11-29",
+ "note": "사람 검수 없음. 정답을 가린 사례와 라벨링 가이드만 주고 두 계열의 언어모델이 독립적으로 다시 판정했다.",
+ "reviewers": {
+  "claude": "Claude Fable 5.2 서브에이전트 4개(test), 주 세션(dev 예비, 완전한 블라인드 아님)",
+  "codex": "codex-cli 0.167.0"
+ },
+ "test": {
+  "cases": 152,
+  "attributes": 552,
+  "draft_vs_claude": 552,
+  "draft_vs_codex": 549,
+  "claude_vs_codex": 549,
+  "action_claude": 152,
+  "action_codex": 151,
+  "disagreements": [
+   "t-re-208-a period",
+   "t-re-208-c period",
+   "t-re-208-d period"
+  ],
+  "spec_fixes": [
+   "t-re-208",
+   "t-re-206",
+   "t-cf-201",
+   "t-ps-002",
+   "t-cf-102",
+   "t-cf-103",
+   "t-mr-101"
+  ],
+  "cases_changed": 23,
+  "recheck_codex": {
+   "cases": 23,
+   "attributes": 80,
+   "match": 80
+  },
+  "cases_sha256_before": "67f35172",
+  "cases_sha256_after": "9158473a44df65478e7e142f2a133fa8830541e28b66a96aac4d04e880e018fb"
+ },
+ "dev_prelim": {
+  "cases": 50,
+  "attributes": 172,
+  "draft_vs_claude": 172,
+  "draft_vs_codex": 172
+ }
+}

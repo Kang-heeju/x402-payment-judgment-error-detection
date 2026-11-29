@@ -46,12 +46,12 @@ class RequestBodyTest(unittest.TestCase):
         self.assertEqual((body["temperature"], body["top_p"], body["top_k"]), (1.0, 0.95, 20))
         self.assertEqual(body["reasoning"], {"effort": "medium"})
         self.assertEqual(body["provider"], {"order": ["deepinfra"], "allow_fallbacks": False,
-                                            "require_parameters": True, "quantizations": ["bf16"]})
+                                            "require_parameters": True, "quantizations": ["fp8"]})
         self.assertEqual(body["response_format"]["json_schema"]["schema"], prompts.DECISION_SCHEMA)
         self.assertEqual(seen[0]["headers"]["Authorization"], "Bearer sk-test")
         self.assertEqual((response.input_tokens, response.output_tokens, response.provider),
                          (812, 1534, "DeepInfra"))
-        self.assertEqual(client.model_record["quantization"], "bf16")
+        self.assertEqual(client.model_record["quantization"], "fp8")
         self.assertEqual((response.reasoning_tokens, response.cost_usd), (1400, 0.0029))
 
     def test_api_error_payload(self):

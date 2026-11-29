@@ -1,8 +1,8 @@
 {
-  "note": "모델·서빙·생성 설정 (docs/protocol.md 8절). 바꾸면 protocol.md 11절에 기록한다. 가격은 OpenRouter 엔드포인트 목록에서 2026-11-01에 확인했다.",
+  "note": "모델·서빙·생성 설정 (docs/protocol.md 8절). 바꾸면 protocol.md 11절에 기록한다. 가격은 OpenRouter 엔드포인트 목록에서 2026-11-01에 확인했다. 2026-11-29: DeepInfra의 27B 엔드포인트가 bf16에서 fp8로 바뀌어 주 모델 정밀도를 fp8로 고쳤다(가격 동일, 연구자 확인 전).",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "models": {
-    "main": {"id": "qwen/qwen3.8-27b", "hf_id": "Qwen/Qwen3.8-27B", "provider": "deepinfra", "quantization": "bf16",
+    "main": {"id": "qwen/qwen3.8-27b", "hf_id": "Qwen/Qwen3.8-27B", "provider": "deepinfra", "quantization": "fp8",
              "price_usd_per_mtok": {"input": 0.15, "output": 1.875}},
     "dev": {"id": "qwen/qwen3.5-9b", "hf_id": "Qwen/Qwen3.5-9B", "provider": "deepinfra", "quantization": "bf16",
             "price_usd_per_mtok": {"input": 0.10, "output": 0.15}}

@@ -65,10 +65,16 @@ def gen_config_hash(config: Mapping, model_key: str) -> str:
 
 def read_secret_reference(reference: str) -> str:
     """1Password 참조(op://...)를 `op read`로 푼다. 키 값은 로그에 남기지 않는다."""
-    try:
-        result = subprocess.run(["op", "read", reference], capture_output=True, text=True, timeout=60, check=False)
-    except (OSError, subprocess.TimeoutExpired) as e:
-        raise LLMError(f"1Password CLI(op)를 실행할 수 없습니다: {type(e).__name__}") from e
+    result = None
+    for attempt in range(3):                # 잠금 해제 대기로 한 번씩 시간 초과가 난다
+        try:
+            result = subprocess.run(["op", "read", reference], capture_output=True, text=True, timeout=60, check=False)
+            break
+        except subprocess.TimeoutExpired as e:
+            if attempt == 2:
+                raise LLMError(f"1Password CLI(op)를 실행할 수 없습니다: {type(e).__name__}") from e
+        except OSError as e:
+            raise LLMError(f"1Password CLI(op)를 실행할 수 없습니다: {type(e).__name__}") from e
     if result.returncode != 0 or not result.stdout.strip():
         raise LLMError(f"1Password 참조를 읽지 못했습니다(op 로그인·항목 이름 확인): {result.stderr.strip()[:200]}")
     return result.stdout.strip()
@@ -125,7 +131,8 @@ class TransientError(LLMError):
 
 
 RETRYABLE_HTTP = (408, 429, 500, 502, 503, 504)
-ACCOUNT_HTTP = (401, 402, 403)
+# 401·402·403은 계정 문제, 404는 고정한 업체·정밀도의 엔드포인트가 없다는 뜻이다. 다시 보내도 같으므로 실행을 멈춘다.
+ACCOUNT_HTTP = (401, 402, 403, 404)
 CREDITS_URL = "https://openrouter.ai/api/v1/credits"
 
 

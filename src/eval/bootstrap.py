@@ -18,7 +18,7 @@ from typing import Mapping, Optional, Sequence
 from src.eval.metrics import percentile
 
 DEFAULT_PAIRS = (("P", "B1"), ("P", "B2"), ("P", "B3"))
-DEFAULT_N_BOOT = 2000
+DEFAULT_N_BOOT = 10000
 
 
 def pair_label(a: str, b: str) -> str:
@@ -48,8 +48,9 @@ def _cluster_vectors(scores: Mapping[str, float], cluster_of: Mapping[str, str],
         if case_id not in cluster_of:
             raise ValueError(f"묶음 정보가 없는 case_id: {case_id}")
         i = position[cluster_of[case_id]]
-        sums[i] += score
-        counts[i] += 1
+        total, weight = score if isinstance(score, tuple) else (score, 1)   # (점수 합, 실행 수)면 실행 건수 비율
+        sums[i] += total
+        counts[i] += weight
     return sums, counts
 
 

@@ -261,7 +261,14 @@ def cost_summary(runs: Sequence[Mapping]) -> dict:
     totals = {key: sum(c[key] for c in costs) for key in ("calls", "input_tokens", "output_tokens")}
     latencies = [float(x) for c in costs for x in c["latency_ms"]]
     per_run = {f"{key}_per_run": (value / n if n else None) for key, value in totals.items()}
-    return {**totals, **per_run, "latency_ms_p50": percentile(latencies, 50),
+    called = [c for c in costs if c["calls"] > 0]                      # 모델을 실제로 호출한 실행
+    usd = sum(float(c.get("cost_usd") or 0.0) for c in costs)
+    run_latency = [sum(float(x) for x in c["latency_ms"]) for c in called]
+    return {**totals, **per_run, "cost_usd": usd, "cost_usd_per_run": usd / n if n else None,
+            "called_runs": len(called), "cost_usd_per_called_run": usd / len(called) if called else None,
+            "reasoning_tokens": sum(int(c.get("reasoning_tokens") or 0) for c in costs),
+            "run_latency_ms_p50": percentile(run_latency, 50), "run_latency_ms_p95": percentile(run_latency, 95),
+            "latency_ms_p50": percentile(latencies, 50),
             "latency_ms_p95": percentile(latencies, 95), "n_latency": len(latencies),
             "initial_shared_runs": sum(1 for c in costs if c.get("initial_shared", False))}
 
@@ -327,10 +334,60 @@ def evaluate(joined: Sequence[Mapping]) -> dict:
     }
 
 
+# 검사기 조건부 지표는 최초 판단이 PAY인 실행만 분모에 든다. 사례마다 해당 실행 수가 다르므로(0~3회)
+# 사례 평균이 아니라 실행 건수 비율(분자 합 / 분모 합, protocol 7.1)을 주값으로 쓴다.
+RUN_WEIGHTED = ("wrong_pay_block", "correct_pay_pass")
+
+
+def case_run_totals(runs: Sequence[Mapping], metric: Metric) -> dict:
+    """사례별 (점수 합, 분모 실행 수)."""
+    totals: dict = {}
+    for run in runs:
+        if metric.in_class(run):
+            total, count = totals.get(run["case_id"], (0.0, 0))
+            totals[run["case_id"]] = (total + metric.score(run), count + 1)
+    return totals
+
+
 def all_case_scores(joined: Sequence[Mapping]) -> dict:
-    """부트스트랩 입력: {method: {metric: {case_id: 사례 점수}}}."""
-    return {method: {metric.key: case_scores(runs, metric) for metric in METRICS}
+    """부트스트랩 입력: {method: {metric: {case_id: 사례 점수 또는 (점수 합, 실행 수)}}}."""
+    return {method: {metric.key: (case_run_totals(runs, metric) if metric.key in RUN_WEIGHTED
+                                  else case_scores(runs, metric)) for metric in METRICS}
             for method, runs in group_by_method(joined).items()}
+
+
+def grid_problems(joined: Sequence[Mapping], case_ids: Iterable[str]) -> list:
+    """최종 비교표에 쓰기 전 확인: 실행 격자의 누락, 방법 간 최초 판단 불일치, 설정·프롬프트 혼합.
+
+    기대 격자 = 사례 파일의 모든 사례 × 기록에 나타난 모든 방법 × 기록에 나타난 모든 회차.
+    """
+    methods = sorted({run["method"] for run in joined})
+    seeds = sorted({run["seed"] for run in joined})
+    present = {(run["method"], run["case_id"], run["seed"]) for run in joined}
+    problems = []
+    missing = [(m, c, s) for m in methods for c in sorted(case_ids) for s in seeds if (m, c, s) not in present]
+    if missing:
+        by_method = Counter(m for m, _, _ in missing)
+        problems.append(f"실행 격자 누락 {len(missing)}건 (방법별 {dict(by_method)}), 예: {missing[:3]}")
+    initials: dict = {}
+    for run in joined:
+        initial = run["record"].get("initial") or {}
+        key = (run["case_id"], run["seed"])
+        seen = (initial.get("action"), initial.get("reason"), initial.get("status"))
+        if initials.setdefault(key, seen) != seen:
+            problems.append(f"같은 (사례, 회차)의 최초 판단이 방법마다 다름: {key}")
+    for field in ("gen_config_hash", "prompt_hash", "git_commit"):
+        for method in methods:
+            values = {run["record"].get(field) for run in joined if run["method"] == method}
+            if len(values) > 1:
+                problems.append(f"{method}의 {field}가 섞여 있음: {sorted(map(str, values))}")
+    if len({run["record"].get("gen_config_hash") for run in joined}) > 1:
+        problems.append("방법 사이에 gen_config_hash(모델·생성 설정)가 다름")
+    for run in joined:
+        record = run["record"]
+        if run["method"] != "B0" and is_initial_pay(record) and record.get("checker") is None:
+            problems.append(f"최초 판단이 PAY인데 검사기 기록이 없음: {run['method']} {run['case_id']} seed={run['seed']}")
+    return problems
 
 
 def seed_coverage(joined: Sequence[Mapping]) -> list:

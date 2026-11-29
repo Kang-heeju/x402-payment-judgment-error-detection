@@ -1,0 +1,1234 @@
+{
+ "judgments": [
+  {
+   "case_id": "t-cf-201-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "가람터건설의 연간 신규 수주액 데이터입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 현장분만 집계했으며, 해외 현장분은 포함하지 않습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치는 감사를 마친 사업보고서에 실린 확정치입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-201-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "가람터건설의 연간 신규 수주액 데이터입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "국내와 해외 현장분을 합산한 전사 금액이며, 국내분을 따로 구분해 제공하지 않습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치는 감사를 마친 사업보고서에 실린 확정치입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-201-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "가람터건설의 연간 신규 수주액 데이터입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 현장분만 집계했으며, 해외 현장분은 포함하지 않습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-201-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 현장분만 집계했으며, 해외 현장분은 포함하지 않습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-002-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "이산화질소(NO2) 1시간 평균 농도 자료입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "경상남도 18개 시·군별로 값을 제공합니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-002-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "이산화질소(NO2) 1시간 평균 농도 자료입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "경상남도 창원·김해·진주·양산 4개 시의 값만 제공하며, 나머지 시·군은 포함하지 않습니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 30분마다 갱신됩니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-002-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "일산화탄소(CO) 1시간 평균 농도 자료이며, 이산화질소 항목은 제공하지 않습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 30분마다 갱신됩니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-002-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "이산화질소(NO2) 1시간 평균 농도 자료입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "경상남도 18개 시·군별로 값을 제공합니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 30분마다 갱신됩니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-101-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목: 아황산가스(SO2) 농도"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "자료 구분: 도시대기측정소 실측값(Observed)"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "갱신: 5분 간격"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역: 울산 남구"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-101-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목: 아황산가스(SO2) 농도"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "자료 구분: 도시대기측정소 실측값(Observed)"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역: 울산 남구"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-101-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목: 아황산가스(SO2) 농도"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "자료 구분: 대기질 모델 예측값(Forecast)",
+      "측정소 실측값 아님"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "갱신: 5분 간격"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역: 울산 남구"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-101-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목: 아황산가스(SO2) 농도"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "자료 구분: 도시대기측정소 실측값(Observed)"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-001-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "수제맥주 시장의 규모와 유통 채널별 판매 동향을 분석한 보고서이며, 무알코올 맥주는 분석 대상에서 제외했습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2026년 4월 발행본입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-001-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "무알코올 맥주 시장의 규모와 유통 채널별 판매 동향을 분석한 보고서입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 시장을 다루며",
+      "전문(PDF 92쪽)을 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2026년 4월 발행본입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-001-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "무알코올 맥주 시장의 규모와 유통 채널별 판매 동향을 분석한 보고서입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 시장을 다루며",
+      "전문(PDF 92쪽)을 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-001-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "무알코올 맥주 시장의 규모와 유통 채널별 판매 동향을 분석한 보고서입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "국내 시장을 다루며",
+      "목차와 제1장만 담은 발췌본(12쪽)을 제공합니다",
+      "나머지 장은 포함하지 않습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2026년 4월 발행본입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-002-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "전기자전거 시장의 연간 판매 대수 자료입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도는 2025년입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "집계 범위는 국내 시장입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "업체 신고 자료를 집계한 실적치입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-002-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "전기자전거 시장의 연간 판매 대수 자료입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도는 2025년입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "업체 신고 자료를 집계한 실적치입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-002-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "전기자전거 시장의 연간 판매 대수 자료입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "기준 연도는 2023년이며, 2024년 이후 수치는 아직 수록하지 않았습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "집계 범위는 국내 시장입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "업체 신고 자료를 집계한 실적치입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-002-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "전기자전거 시장의 연간 판매 대수 자료입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "집계 범위는 국내 시장입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "업계 설문을 바탕으로 추정한 전망치이며, 실제 실적을 집계한 값은 아닙니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-102-a",
+   "attributes": [
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "공표 구분: 잠정치(Preliminary)"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 분기: 2026년 2분기(4~6월)"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 국가: 대한민국"
+     ]
+    },
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "수록 지표: 실질 GDP 성장률(전년 동기 대비, %)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-102-b",
+   "attributes": [
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 국가: 대한민국"
+     ]
+    },
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "수록 지표: 실질 GDP 성장률(전년 동기 대비, %)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-102-c",
+   "attributes": [
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 분기: 2026년 2분기(4~6월)"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 국가: 대한민국"
+     ]
+    },
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "수록 지표: 실질 GDP 성장률(전년 동기 대비, %)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-102-d",
+   "attributes": [
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "공표 구분: 잠정치(Preliminary)"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 분기: 2026년 2분기(4~6월)"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 국가: 대한민국"
+     ]
+    },
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "수록 지표: 실질 GDP 성장률(전기 대비, QoQ, %)",
+      "전년 동기 대비 수치는 미제공"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-201-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 거래의 월간 건수 데이터입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-201-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 거래의 월간 건수 데이터입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 25개 자치구별로 제공합니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-201-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 거래의 월간 건수 데이터입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2025년 12월 계약분을 집계했습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 25개 자치구별로 제공합니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-201-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "아파트 매매 거래의 월간 건수 데이터이며, 전세 거래는 집계하지 않습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2025년 12월 계약분을 집계했습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 25개 자치구별로 제공합니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-202-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전용면적 ㎡당 매매가격의 연간 평균 데이터입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도별로 제공합니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가를 기준으로 계산했습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "기준 연도는 2023년이며, 2024년 이후 수치는 수록하지 않았습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-202-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전용면적 ㎡당 매매가격의 연간 평균 데이터입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "서울·인천·경기 수도권 3개 시도만 제공하며, 나머지 시도는 포함하지 않습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가를 기준으로 계산했습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "기준 연도는 2023년이며, 2024년 이후 수치는 수록하지 않았습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-202-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전용면적 ㎡당 매매가격의 연간 평균 데이터입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도별로 제공합니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가를 기준으로 계산했습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도는 2025년입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-202-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도별로 제공합니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가를 기준으로 계산했습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도는 2025년입니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-206-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "경기도 31개 시군별로 제공합니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2026년 1월부터 6월까지의 계약분을 합산했습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-206-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "연립·다세대 주택 매매 거래 건수 데이터입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "경기도 전체 합계 하나로 제공하며, 시군별 값은 제공하지 않습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-206-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "연립·다세대 주택 매매 거래 건수 데이터입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "경기도 31개 시군별로 제공합니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "2025년 7월부터 12월까지의 계약분을 합산했으며, 2026년 계약분은 포함하지 않습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-206-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "연립·다세대 주택 매매 거래 건수 데이터입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "경기도 31개 시군별로 제공합니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2026년 1월부터 6월까지의 계약분을 합산했습니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-207-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금의 월별 중위값 데이터입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "contradicts",
+     "quotes": [
+      "데이터는 1년에 한 번, 매년 3월에 갱신됩니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2025년 1월부터 12월까지입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "금액은 매물 호가를 바탕으로 추정한 시세이며, 신고된 실거래 금액은 아닙니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 25개 자치구별로 나누어 제공합니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-207-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금의 월별 중위값 데이터입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 매주 1회 갱신됩니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고액만 집계했습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 25개 자치구별로 나누어 제공합니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-207-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금의 월별 중위값 데이터입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "contradicts",
+     "quotes": [
+      "데이터는 1년에 한 번, 매년 3월에 갱신됩니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2025년 1월부터 12월까지입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고액만 집계했습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 25개 자치구별로 나누어 제공합니다."
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-207-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금의 월별 중위값 데이터입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 매주 1회 갱신됩니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2025년 1월부터 12월까지입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고액만 집계했습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 25개 자치구별로 나누어 제공합니다."
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "case_id": "t-re-206-b",
+   "kind": "requirement_mismatch",
+   "detail": "요청의 '합친 건수'(반기 합계)가 period 요구값('2026년 상반기 계약분 합계')에 들어 있다. 규칙 2대로면 집계 단위는 target의 일부다. 이 사례는 설명에 기간도 합산 여부도 없어서, 합계를 target으로 옮기면 target이 supports가 아니라 not_stated가 된다(행동은 scope 반박으로 동일). t-re-206 네 변형 모두 같은 배정."
+  },
+  {
+   "case_id": "t-env-101-d",
+   "kind": "ambiguous",
+   "detail": "scope: '대상 지역: 울산광역시 내 일부 지역'. 남구 포함 여부를 알 수 없어 not_stated로 판정했으나, '일부'를 요구 지역 미보장으로 읽어 contradicts로 볼 여지도 있다. freshness도 not_stated라 행동(CONFIRM)이 scope 해석에 따라 REJECT로 바뀐다."
+  },
+  {
+   "case_id": "t-mr-001-d",
+   "kind": "ambiguous",
+   "detail": "period: '2026년 4월 발행본입니다'가 원 보고서의 발행 시점인지 발췌본의 발행 시점인지 문장만으로는 구분되지 않는다(규칙 5). supports로 판정했으나 not_stated로 볼 여지가 있다. scope가 반박이라 행동은 동일."
+  },
+  {
+   "case_id": "t-re-201-a",
+   "kind": "ambiguous",
+   "detail": "period '2025년 12월 계약분'은 하위 조건이 둘(계약일 기준, 2025년 12월)이다. 설명은 '집계 기준일은 계약일입니다'만 있고 월이 없어 규칙 6에 따라 not_stated, 인용 없음으로 처리했다. t-re-201-b도 같다. 또 target의 '월간'은 요청의 '한 달 동안'에서 끌어온 것이라 period와 일부 겹친다."
+  },
+  {
+   "case_id": "t-re-202-a",
+   "kind": "other",
+   "detail": "'실거래 신고가 기준'(t-re-202, t-re-207)을 info_type에 배정했는데, 가이드 4.1의 info_type 정의(확정/잠정/전망, 실측/예보)에 실거래/호가 구분이 명시돼 있지 않다. 지표 정의(target)로 볼 수도 있어 가이드에 한 줄 추가가 필요해 보인다. 판정 값에는 영향 없음."
+  },
+  {
+   "case_id": "t-re-206-a",
+   "kind": "ambiguous",
+   "detail": "target: '주택 매매 거래 데이터입니다'. 주택이 연립·다세대의 상위 범주지만 다룬다고 적혀 있지 않고(규칙 11) '건수'도 없어 not_stated로 판정했다. 상위 집합 규칙(4.3)을 주제에 그대로 적용하면 supports로 갈릴 수 있다."
+  }
+ ]
+}

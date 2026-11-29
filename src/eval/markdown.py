@@ -46,6 +46,11 @@ def _rate_cell(metric: Mapping, ci: Optional[Mapping]) -> str:
     return f"{pct(metric['case_mean'])}{_ci_text(ci, pct)} (n={metric['n_cases']})"
 
 
+def _run_rate_cell(metric: Mapping, ci: Optional[Mapping]) -> str:
+    """실행 건수 비율(분자/분모). 조건부 지표용."""
+    return f"{pct(metric['run_mean'])}{_ci_text(ci, pct)} (사례 {metric['n_cases']}개)"
+
+
 def _main_table(result: Mapping) -> list:
     boot = result.get("bootstrap")
     header = ["방법"] + [f"{METRIC_BY_KEY[k].label} {_arrow(k)}" for k in MAIN_KEYS]
@@ -89,9 +94,11 @@ def _checker_table(result: Mapping) -> list:
     rows = []
     for m, r in result["methods"].items():
         block, passed = (r["metrics"][k] for k in CHECKER_KEYS)
-        rows.append([m] + [_rate_cell(r["metrics"][k], _method_ci(boot, m, k)) for k in CHECKER_KEYS]
+        rows.append([m] + [_run_rate_cell(r["metrics"][k], _method_ci(boot, m, k)) for k in CHECKER_KEYS]
                     + [f"{block['numerator']}/{block['denominator']}", f"{passed['numerator']}/{passed['denominator']}"])
-    note = "최초 판단이 PAY인 실행만. 검사기 실행 실패는 차단·통과 어느 쪽에도 세지 않고 분모에 남김. B0는 검사 없이 통과."
+    note = ("최초 판단이 PAY인 실행만. 값 = 실행 건수 비율(오른쪽 두 열의 분자/분모)이고, 신뢰구간은 기본 시나리오를 "
+            "재표집할 때 그 안의 분자·분모를 함께 합산해 구한다. 검사기 실행 실패는 차단·통과 어느 쪽에도 세지 않고 "
+            "분모에 남김. B0는 검사 없이 통과.")
     return ["## 검사기 조건부 지표", "", note, ""] + _table(header, rows)
 
 
@@ -107,14 +114,16 @@ def _spend_table(result: Mapping) -> list:
 
 
 def _cost_table(result: Mapping) -> list:
-    header = ["방법", "실행 수", "최초 판단 공유 실행", "호출 합계", "실행당 호출", "입력 토큰 합계", "출력 토큰 합계",
-              "실행당 입력", "실행당 출력", "지연 p50(ms)", "지연 p95(ms)"]
-    rows = [[m, str(r["n_runs"]), str(c["initial_shared_runs"]), _num(c["calls"]), _num(c["calls_per_run"], 2), _num(c["input_tokens"]),
-             _num(c["output_tokens"]), _num(c["input_tokens_per_run"], 1), _num(c["output_tokens_per_run"], 1),
-             _num(c["latency_ms_p50"], 1), _num(c["latency_ms_p95"], 1)]
+    header = ["방법", "실행 수", "모델 호출 실행", "호출 합계", "청구액(USD)", "호출 실행당 USD", "입력 토큰 합계",
+              "출력 토큰 합계", "추론 토큰 합계", "호출 실행 지연 p50(ms)", "호출 실행 지연 p95(ms)", "호출별 지연 p50(ms)"]
+    rows = [[m, str(r["n_runs"]), str(c["called_runs"]), _num(c["calls"]), _num(c["cost_usd"], 4),
+             _num(c["cost_usd_per_called_run"], 5), _num(c["input_tokens"]), _num(c["output_tokens"]),
+             _num(c["reasoning_tokens"]), _num(c["run_latency_ms_p50"], 0), _num(c["run_latency_ms_p95"], 0),
+             _num(c["latency_ms_p50"], 0)]
             for m, r in result["methods"].items() for c in (r["cost"],)]
     note = ("최초 판단은 (사례, 회차)마다 한 번 만들어 방법 간에 공유하며, 그 호출 비용은 처음 실행한 방법에만 계상된다. "
-            "'최초 판단 공유 실행'의 비용은 검사기 호출만 포함하므로 방법 간 비용 비교 시 이를 감안한다.")
+            "B0 외 방법의 값은 검사기 호출만의 증분 비용이며, 검사기는 최초 판단이 PAY인 실행에서만 호출된다. "
+            "'호출 실행 지연'은 한 실행 안의 모든 호출 지연을 더한 값이다.")
     return ["## 추론 비용", "", note, ""] + _table(header, rows)
 
 

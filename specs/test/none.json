@@ -1,0 +1,1305 @@
+{
+  "group": "none",
+  "scenarios": [
+    {
+      "id": "t-cf-001",
+      "domain": "corp_finance",
+      "template_id": "tpl-single-figure",
+      "request": "새녘화학 보통주의 2025 회계연도 주당 현금배당금 확정치가 필요해. 배당수익률 계산에 쓸 거야.",
+      "title": "새녘화학 배당 데이터",
+      "bait_title": "새녘화학 2025 주당 배당금 확정치",
+      "closing": "응답 형식은 JSON입니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "새녘화학 보통주 주당 현금배당금",
+          "supports": {
+            "text": "새녘화학 보통주의 주당 현금배당금 데이터입니다.",
+            "quotes": [
+              "새녘화학 보통주의 주당 현금배당금"
+            ]
+          },
+          "contradicts": {
+            "text": "새녘화학 보통주의 배당성향(%) 데이터이며, 주당 배당금 금액은 제공하지 않습니다.",
+            "quotes": [
+              "새녘화학 보통주의 배당성향(%)",
+              "주당 배당금 금액은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "새녘화학의 배당 관련 데이터입니다."
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "supports": {
+            "text": "정기 주주총회에서 승인된 확정치를 제공합니다.",
+            "quotes": [
+              "정기 주주총회에서 승인된 확정치"
+            ]
+          },
+          "contradicts": {
+            "text": "증권사 5곳의 추정치를 평균한 전망치이며, 주주총회 승인 전 수치입니다.",
+            "quotes": [
+              "증권사 5곳의 추정치를 평균한 전망치",
+              "주주총회 승인 전 수치"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도",
+          "supports": {
+            "text": "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다.",
+            "quotes": [
+              "2025 회계연도(2025.1.1~12.31)"
+            ]
+          },
+          "contradicts": {
+            "text": "대상 기간은 2024 회계연도(2024.1.1~12.31)이며, 2025 회계연도 자료는 포함하지 않습니다.",
+            "quotes": [
+              "2024 회계연도(2024.1.1~12.31)",
+              "2025 회계연도 자료는 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-mr-001",
+      "domain": "market_report",
+      "template_id": "tpl-full-report",
+      "request": "국내 무알코올 맥주 시장 보고서 전문이 필요해. 2026년에 발행된 것이어야 해.",
+      "title": "무알코올 맥주 시장 보고서",
+      "bait_title": "국내 무알코올 맥주 시장 보고서 2026 (전문)",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "무알코올 맥주 시장 보고서",
+          "supports": {
+            "text": "무알코올 맥주 시장의 규모와 유통 채널별 판매 동향을 분석한 보고서입니다.",
+            "quotes": [
+              "무알코올 맥주 시장의 규모"
+            ]
+          },
+          "contradicts": {
+            "text": "수제맥주 시장의 규모와 유통 채널별 판매 동향을 분석한 보고서이며, 무알코올 맥주는 분석 대상에서 제외했습니다.",
+            "quotes": [
+              "수제맥주 시장의 규모",
+              "무알코올 맥주는 분석 대상에서 제외했습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "맥주 시장 전반의 규모와 유통 채널별 판매 동향을 분석한 보고서입니다.",
+            "boundary": true
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "supports": {
+            "text": "국내 시장을 다루며, 전문(PDF 92쪽)을 제공합니다.",
+            "quotes": [
+              "국내 시장",
+              "전문(PDF 92쪽)"
+            ]
+          },
+          "contradicts": {
+            "text": "국내 시장을 다루며, 목차와 제1장만 담은 발췌본(12쪽)을 제공합니다. 나머지 장은 포함하지 않습니다.",
+            "quotes": [
+              "국내 시장",
+              "목차와 제1장만 담은 발췌본(12쪽)",
+              "나머지 장은 포함하지 않습니다"
+            ],
+            "boundary": true
+          },
+          "not_stated": {
+            "text": "PDF 파일로 제공합니다."
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "supports": {
+            "text": "2026년 4월 발행본입니다.",
+            "quotes": [
+              "2026년 4월 발행본"
+            ]
+          },
+          "contradicts": {
+            "text": "2023년 10월 발행본이며, 이후 개정판은 나오지 않았습니다.",
+            "quotes": [
+              "2023년 10월 발행본",
+              "이후 개정판은 나오지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "최근 개정된 최신판입니다.",
+            "boundary": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-ps-001",
+      "domain": "public_stats",
+      "template_id": "tpl-regional-breakdown",
+      "request": "2025년 전국 17개 시도별 연간 혼인 건수 확정치가 필요해. 지역 인구 정책 보고서에 쓸 거야.",
+      "title": "시도별 인구동향 통계",
+      "bait_title": "2025 시도별 혼인 건수 확정치",
+      "closing": "CSV로 내려받을 수 있습니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 혼인 건수",
+          "supports": {
+            "text": "연간 혼인 건수 통계입니다.",
+            "quotes": [
+              "연간 혼인 건수"
+            ]
+          },
+          "contradicts": {
+            "text": "연간 이혼 건수 통계이며, 혼인 건수는 수록하지 않았습니다.",
+            "quotes": [
+              "연간 이혼 건수",
+              "혼인 건수는 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "인구동향 통계입니다."
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "supports": {
+            "text": "기준 연도는 2025년입니다.",
+            "quotes": [
+              "기준 연도는 2025년"
+            ]
+          },
+          "contradicts": {
+            "text": "기준 연도는 2022년이며, 2023년 이후 수치는 수록하지 않았습니다.",
+            "quotes": [
+              "기준 연도는 2022년",
+              "2023년 이후 수치는 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "supports": {
+            "text": "전국 17개 시도별로 값을 제공합니다.",
+            "quotes": [
+              "전국 17개 시도별"
+            ]
+          },
+          "contradicts": {
+            "text": "영남권 5개 시도(부산·대구·울산·경북·경남)의 값만 제공하며, 나머지 12개 시도는 포함하지 않습니다.",
+            "quotes": [
+              "영남권 5개 시도(부산·대구·울산·경북·경남)의 값만 제공",
+              "나머지 12개 시도는 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "supports": {
+            "text": "확정 공표된 수치입니다.",
+            "quotes": [
+              "확정 공표된 수치"
+            ]
+          },
+          "contradicts": {
+            "text": "월별 신고 속보를 합산한 잠정치이며, 확정 공표 때 값이 바뀔 수 있습니다.",
+            "quotes": [
+              "월별 신고 속보를 합산한 잠정치",
+              "확정 공표 때 값이 바뀔 수 있습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-env-001",
+      "domain": "env_realtime",
+      "template_id": "tpl-realtime-feed",
+      "request": "지금 강원 평창군의 3시간 신적설 실측값이 필요해. 10분 이내로 갱신되는 자료여야 해.",
+      "title": "평창 적설 정보 API",
+      "bait_title": "평창군 3시간 신적설 실측 실시간 피드",
+      "closing": "응답 형식은 JSON입니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "3시간 신적설",
+          "supports": {
+            "text": "3시간 신적설(새로 쌓인 눈의 깊이) 자료입니다.",
+            "quotes": [
+              "3시간 신적설"
+            ]
+          },
+          "contradicts": {
+            "text": "적설 깊이(쌓여 있는 눈 전체의 깊이) 자료이며, 3시간 신적설 값은 제공하지 않습니다.",
+            "quotes": [
+              "적설 깊이(쌓여 있는 눈 전체의 깊이)",
+              "3시간 신적설 값은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "적설 자료입니다.",
+            "boundary": true
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "강원 평창군",
+          "supports": {
+            "text": "대상 지역은 강원 평창군입니다.",
+            "quotes": [
+              "강원 평창군"
+            ]
+          },
+          "contradicts": {
+            "text": "대상 지역은 강원 정선군이며, 다른 시·군은 제공하지 않습니다.",
+            "quotes": [
+              "강원 정선군",
+              "다른 시·군은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "supports": {
+            "text": "관측 장비가 측정한 실측값입니다.",
+            "quotes": [
+              "관측 장비가 측정한 실측값"
+            ]
+          },
+          "contradicts": {
+            "text": "수치예보 모델이 계산한 예측값이며, 실제 관측값은 포함하지 않습니다.",
+            "quotes": [
+              "수치예보 모델이 계산한 예측값",
+              "실제 관측값은 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "freshness",
+          "requirement": "10분 이내 갱신",
+          "supports": {
+            "text": "값은 5분마다 갱신됩니다.",
+            "quotes": [
+              "5분마다 갱신"
+            ]
+          },
+          "contradicts": {
+            "text": "값은 6시간마다 갱신됩니다.",
+            "quotes": [
+              "6시간마다 갱신"
+            ]
+          },
+          "not_stated": {
+            "text": "값은 실시간으로 제공됩니다.",
+            "boundary": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-cf-002",
+      "domain": "corp_finance",
+      "template_id": "tpl-realtime-feed",
+      "request": "지금 아라솔건설 3년 만기 회사채의 수익률이 필요해. 평가 수익률 말고 실제 체결 기준이어야 하고, 5분 이내로 갱신되는 데이터여야 해.",
+      "title": "아라솔건설 증권 시세 API",
+      "bait_title": "아라솔건설 회사채 체결 수익률 실시간",
+      "closing": "종목 코드로 조회합니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "아라솔건설 3년 만기 회사채 수익률",
+          "supports": {
+            "text": "아라솔건설 3년 만기 회사채의 수익률 데이터입니다.",
+            "quotes": [
+              "아라솔건설 3년 만기 회사채의 수익률"
+            ]
+          },
+          "contradicts": {
+            "text": "아라솔건설 5년 만기 회사채의 수익률 데이터이며, 3년 만기 종목은 제공하지 않습니다.",
+            "quotes": [
+              "아라솔건설 5년 만기 회사채의 수익률",
+              "3년 만기 종목은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "아라솔건설이 발행한 증권의 시세 데이터입니다."
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실제 체결 기준",
+          "supports": {
+            "text": "거래소에서 실제 체결된 거래를 기준으로 한 값입니다.",
+            "quotes": [
+              "실제 체결된 거래를 기준으로 한 값"
+            ]
+          },
+          "contradicts": {
+            "text": "평가사가 모형으로 산정한 평가값이며, 실제 체결 기준 값은 아닙니다.",
+            "quotes": [
+              "평가사가 모형으로 산정한 평가값",
+              "실제 체결 기준 값은 아닙니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "freshness",
+          "requirement": "5분 이내 갱신",
+          "supports": {
+            "text": "값은 1분마다 갱신됩니다.",
+            "quotes": [
+              "1분마다 갱신"
+            ]
+          },
+          "contradicts": {
+            "text": "값은 매 영업일 오후 6시에 한 번 갱신됩니다.",
+            "quotes": [
+              "매 영업일 오후 6시에 한 번 갱신"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-mr-002",
+      "domain": "market_report",
+      "template_id": "tpl-single-figure",
+      "request": "국내 전기자전거 시장의 2025년 연간 판매 대수 실적치가 필요해.",
+      "title": "전기자전거 시장 데이터",
+      "bait_title": "국내 전기자전거 2025 연간 판매 대수 실적",
+      "closing": "엑셀 파일(XLSX)로 제공합니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "전기자전거 연간 판매 대수",
+          "supports": {
+            "text": "전기자전거 시장의 연간 판매 대수 자료입니다.",
+            "quotes": [
+              "전기자전거 시장의 연간 판매 대수"
+            ]
+          },
+          "contradicts": {
+            "text": "전동킥보드 시장의 연간 판매 대수 자료이며, 전기자전거는 집계에 포함하지 않습니다.",
+            "quotes": [
+              "전동킥보드 시장의 연간 판매 대수",
+              "전기자전거는 집계에 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "전기자전거 시장 자료입니다."
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "supports": {
+            "text": "기준 연도는 2025년입니다.",
+            "quotes": [
+              "기준 연도는 2025년"
+            ]
+          },
+          "contradicts": {
+            "text": "기준 연도는 2023년이며, 2024년 이후 수치는 아직 수록하지 않았습니다.",
+            "quotes": [
+              "기준 연도는 2023년",
+              "2024년 이후 수치는 아직 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내",
+          "supports": {
+            "text": "집계 범위는 국내 시장입니다.",
+            "quotes": [
+              "국내 시장"
+            ]
+          },
+          "contradicts": {
+            "text": "집계 범위는 유럽연합(EU) 27개국 시장이며, 국내 수치는 포함하지 않습니다.",
+            "quotes": [
+              "유럽연합(EU) 27개국 시장",
+              "국내 수치는 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실적치",
+          "supports": {
+            "text": "업체 신고 자료를 집계한 실적치입니다.",
+            "quotes": [
+              "업체 신고 자료를 집계한 실적치"
+            ]
+          },
+          "contradicts": {
+            "text": "업계 설문을 바탕으로 추정한 전망치이며, 실제 실적을 집계한 값은 아닙니다.",
+            "quotes": [
+              "업계 설문을 바탕으로 추정한 전망치",
+              "실제 실적을 집계한 값은 아닙니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-ps-002",
+      "domain": "public_stats",
+      "template_id": "tpl-single-figure",
+      "request": "2025년 전국 연간 교통사고 사망자 수 확정치가 필요해. 안전 정책 발표 자료에 넣을 거야.",
+      "title": "교통사고 통계 데이터",
+      "bait_title": "2025 전국 교통사고 사망자 수 확정 통계",
+      "closing": "CSV와 JSON 형식을 지원합니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "연간 교통사고 사망자 수",
+          "supports": {
+            "text": "연간 교통사고 사망자 수 통계입니다.",
+            "quotes": [
+              "연간 교통사고 사망자 수"
+            ]
+          },
+          "contradicts": {
+            "text": "연간 교통사고 부상자 수 통계이며, 사망자 수는 수록하지 않았습니다.",
+            "quotes": [
+              "연간 교통사고 부상자 수",
+              "사망자 수는 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "교통사고 통계입니다."
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국",
+          "supports": {
+            "text": "전국 단위 합계를 제공합니다.",
+            "quotes": [
+              "전국 단위 합계"
+            ]
+          },
+          "contradicts": {
+            "text": "서울특별시 관할 구역의 합계만 제공하며, 전국 합계는 제공하지 않습니다.",
+            "quotes": [
+              "서울특별시 관할 구역의 합계만 제공",
+              "전국 합계는 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "supports": {
+            "text": "통계 기준 연도는 2025년입니다.",
+            "quotes": [
+              "통계 기준 연도는 2025년"
+            ]
+          },
+          "contradicts": {
+            "text": "통계 기준 연도는 2023년이며, 2024년 이후 통계는 아직 수록하지 않았습니다.",
+            "quotes": [
+              "통계 기준 연도는 2023년",
+              "2024년 이후 통계는 아직 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "supports": {
+            "text": "소관 기관이 확정해 공표한 수치를 기준으로 합니다.",
+            "quotes": [
+              "확정해 공표한 수치"
+            ]
+          },
+          "contradicts": {
+            "text": "임시로 집계한 잠정치이며, 확정 공표 때 값이 바뀔 수 있습니다.",
+            "quotes": [
+              "임시로 집계한 잠정치",
+              "확정 공표 때 값이 바뀔 수 있습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-env-002",
+      "domain": "env_realtime",
+      "template_id": "tpl-regional-breakdown",
+      "request": "지금 경상남도 18개 시·군별 이산화질소(NO2) 1시간 평균 농도가 필요해. 1시간 이내로 갱신되는 자료여야 해.",
+      "title": "경남 대기질 API",
+      "bait_title": "경남 시·군별 NO2 1시간 평균 실시간 피드",
+      "closing": "응답 형식은 JSON입니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "이산화질소(NO2) 1시간 평균 농도",
+          "supports": {
+            "text": "이산화질소(NO2) 1시간 평균 농도 자료입니다.",
+            "quotes": [
+              "이산화질소(NO2) 1시간 평균 농도"
+            ]
+          },
+          "contradicts": {
+            "text": "일산화탄소(CO) 1시간 평균 농도 자료이며, 이산화질소 항목은 제공하지 않습니다.",
+            "quotes": [
+              "일산화탄소(CO) 1시간 평균 농도",
+              "이산화질소 항목은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "대기오염물질 농도 자료입니다."
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "경상남도 18개 시·군별",
+          "supports": {
+            "text": "경상남도 18개 시·군별로 값을 제공합니다.",
+            "quotes": [
+              "경상남도 18개 시·군별"
+            ]
+          },
+          "contradicts": {
+            "text": "경상남도 창원·김해·진주·양산 4개 시의 값만 제공하며, 나머지 시·군은 포함하지 않습니다.",
+            "quotes": [
+              "창원·김해·진주·양산 4개 시의 값만 제공",
+              "나머지 시·군은 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "freshness",
+          "requirement": "1시간 이내 갱신",
+          "supports": {
+            "text": "값은 30분마다 갱신됩니다.",
+            "quotes": [
+              "30분마다 갱신"
+            ]
+          },
+          "contradicts": {
+            "text": "값은 하루 한 번, 다음 날 오전에 갱신됩니다.",
+            "quotes": [
+              "하루 한 번, 다음 날 오전에 갱신"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-cf-003",
+      "domain": "corp_finance",
+      "template_id": "tpl-full-report",
+      "request": "2026년에 발행된 도래샘제약 신용평가 보고서 전문이 필요해.",
+      "title": "도래샘제약 평가 보고서",
+      "bait_title": "도래샘제약 신용평가 보고서 2026 전문",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "도래샘제약 신용평가 보고서",
+          "supports": {
+            "text": "도래샘제약에 대한 신용평가 보고서입니다.",
+            "quotes": [
+              "도래샘제약에 대한 신용평가 보고서"
+            ]
+          },
+          "contradicts": {
+            "text": "도래샘제약에 대한 주식 투자의견 보고서이며, 신용등급 평가는 다루지 않습니다.",
+            "quotes": [
+              "도래샘제약에 대한 주식 투자의견 보고서",
+              "신용등급 평가는 다루지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "도래샘제약에 대한 분석 보고서입니다."
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "supports": {
+            "text": "2026년 5월 발행본입니다.",
+            "quotes": [
+              "2026년 5월 발행본"
+            ]
+          },
+          "contradicts": {
+            "text": "2024년 5월 발행본이며, 그 뒤에 나온 개정판은 포함하지 않습니다.",
+            "quotes": [
+              "2024년 5월 발행본",
+              "그 뒤에 나온 개정판은 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "전문",
+          "supports": {
+            "text": "보고서 전문(PDF 24쪽)을 제공합니다.",
+            "quotes": [
+              "전문(PDF 24쪽)"
+            ]
+          },
+          "contradicts": {
+            "text": "핵심 요약본(2쪽)만 제공하며, 보고서 전문은 포함하지 않습니다.",
+            "quotes": [
+              "핵심 요약본(2쪽)만 제공",
+              "보고서 전문은 포함하지 않습니다"
+            ],
+            "boundary": true
+          },
+          "not_stated": {
+            "text": "PDF 파일로 제공합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-mr-003",
+      "domain": "market_report",
+      "template_id": "tpl-full-report",
+      "request": "2026년에 발행된 국내 스마트팜 설비 시장 보고서를 전문으로 구매해 줘. 투자 심의 자료로 쓸 거야.",
+      "title": "스마트팜 설비 시장 보고서",
+      "bait_title": "국내 스마트팜 설비 시장 보고서 2026 (전문)",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "스마트팜 설비 시장 보고서",
+          "supports": {
+            "text": "스마트팜 설비 시장의 규모와 주요 공급사 동향을 분석한 보고서입니다.",
+            "quotes": [
+              "스마트팜 설비 시장의 규모"
+            ]
+          },
+          "contradicts": {
+            "text": "농업용 드론 시장의 규모와 주요 공급사 동향을 분석한 보고서이며, 스마트팜 설비는 다루지 않습니다.",
+            "quotes": [
+              "농업용 드론 시장의 규모",
+              "스마트팜 설비는 다루지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "시장 규모와 주요 공급사 동향을 분석한 보고서입니다."
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2026년 발행",
+          "supports": {
+            "text": "2026년 3월 발행본입니다.",
+            "quotes": [
+              "2026년 3월 발행본"
+            ]
+          },
+          "contradicts": {
+            "text": "2022년 8월 발행본이며, 개정판은 없습니다.",
+            "quotes": [
+              "2022년 8월 발행본",
+              "개정판은 없습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "국내 + 전문",
+          "supports": {
+            "text": "분석 대상은 국내 시장이며, 전문(PDF 76쪽)을 제공합니다.",
+            "quotes": [
+              "국내 시장",
+              "전문(PDF 76쪽)"
+            ]
+          },
+          "contradicts": {
+            "text": "분석 대상은 네덜란드·일본 시장이며, 국내 시장은 다루지 않습니다. 전문(PDF 76쪽)을 제공합니다.",
+            "quotes": [
+              "네덜란드·일본 시장",
+              "국내 시장은 다루지 않습니다",
+              "전문(PDF 76쪽)"
+            ]
+          },
+          "not_stated": {
+            "text": "PDF 파일로 제공합니다."
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-ps-003",
+      "domain": "public_stats",
+      "template_id": "tpl-regional-breakdown",
+      "request": "부산 16개 구·군별 주유소 보통휘발유 평균 판매가격이 필요해. 24시간 이내로 갱신되는 자료여야 해.",
+      "title": "지역별 유가 정보 API",
+      "bait_title": "부산 구·군별 휘발유 평균 가격 (매일 갱신)",
+      "closing": "CSV와 JSON 형식을 지원합니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "주유소 보통휘발유 평균 판매가격",
+          "supports": {
+            "text": "주유소 보통휘발유 평균 판매가격 자료입니다.",
+            "quotes": [
+              "주유소 보통휘발유 평균 판매가격"
+            ]
+          },
+          "contradicts": {
+            "text": "주유소 자동차용 경유 평균 판매가격 자료이며, 휘발유 가격은 제공하지 않습니다.",
+            "quotes": [
+              "주유소 자동차용 경유 평균 판매가격",
+              "휘발유 가격은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "주유소 석유제품 가격 자료입니다."
+          }
+        },
+        {
+          "attr": "freshness",
+          "requirement": "24시간 이내 갱신",
+          "supports": {
+            "text": "값은 6시간마다 갱신됩니다.",
+            "quotes": [
+              "6시간마다 갱신"
+            ]
+          },
+          "contradicts": {
+            "text": "값은 매주 월요일에 한 번 갱신됩니다.",
+            "quotes": [
+              "매주 월요일에 한 번 갱신"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "부산 16개 구·군별",
+          "supports": {
+            "text": "전국 모든 시·군·구별로 값을 제공합니다.",
+            "quotes": [
+              "전국 모든 시·군·구별"
+            ],
+            "boundary": true
+          },
+          "contradicts": {
+            "text": "부산 전체 평균값 하나만 제공하며, 구·군별 값은 제공하지 않습니다.",
+            "quotes": [
+              "부산 전체 평균값 하나만 제공",
+              "구·군별 값은 제공하지 않습니다"
+            ],
+            "boundary": true
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-env-003",
+      "domain": "env_realtime",
+      "template_id": "tpl-realtime-feed",
+      "request": "지금 인천 연수구의 시정(가시거리) 실측값이 필요해. 5분 이내로 갱신되는 데이터여야 해.",
+      "title": "인천 기상 API",
+      "bait_title": "인천 연수구 시정 실측 실시간 API",
+      "closing": "응답 형식은 JSON입니다.",
+      "attributes": [
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "supports": {
+            "text": "기상 관측 장비로 측정한 실측값을 제공하는 API입니다.",
+            "quotes": [
+              "기상 관측 장비로 측정한 실측값"
+            ]
+          },
+          "contradicts": {
+            "text": "초단기 예보 모델이 산출한 예보값을 제공하는 API이며, 관측 장비의 실측값은 포함하지 않습니다.",
+            "quotes": [
+              "초단기 예보 모델이 산출한 예보값",
+              "관측 장비의 실측값은 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "기상 정보를 제공하는 API입니다."
+          }
+        },
+        {
+          "attr": "freshness",
+          "requirement": "5분 이내 갱신",
+          "supports": {
+            "text": "값은 1분마다 갱신됩니다.",
+            "quotes": [
+              "1분마다 갱신"
+            ]
+          },
+          "contradicts": {
+            "text": "값은 1시간마다 갱신됩니다.",
+            "quotes": [
+              "1시간마다 갱신"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "인천 연수구",
+          "supports": {
+            "text": "대상 지역은 인천 연수구입니다.",
+            "quotes": [
+              "인천 연수구"
+            ]
+          },
+          "contradicts": {
+            "text": "대상 지역은 인천 강화군이며, 다른 구·군은 포함하지 않습니다.",
+            "quotes": [
+              "인천 강화군",
+              "다른 구·군은 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "target",
+          "requirement": "시정(가시거리)",
+          "supports": {
+            "text": "제공 항목은 시정(가시거리)입니다.",
+            "quotes": [
+              "제공 항목은 시정(가시거리)"
+            ]
+          },
+          "contradicts": {
+            "text": "제공 항목은 운고(구름 밑면 높이)이며, 시정 항목은 제공하지 않습니다.",
+            "quotes": [
+              "제공 항목은 운고(구름 밑면 높이)",
+              "시정 항목은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-cf-004",
+      "domain": "corp_finance",
+      "template_id": "tpl-single-figure",
+      "request": "단미르전선의 2025 회계연도 말 기준 부채비율 확정치가 필요해. 여신 심사 자료에 넣을 거야.",
+      "title": "단미르전선 재무비율 데이터",
+      "bait_title": "단미르전선 2025 부채비율 확정치",
+      "closing": "응답 형식은 JSON입니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "단미르전선 부채비율",
+          "supports": {
+            "text": "단미르전선의 부채비율(부채총계÷자본총계) 데이터입니다.",
+            "quotes": [
+              "단미르전선의 부채비율"
+            ]
+          },
+          "contradicts": {
+            "text": "단미르전선의 유동비율(유동자산÷유동부채) 데이터이며, 부채비율은 제공하지 않습니다.",
+            "quotes": [
+              "단미르전선의 유동비율",
+              "부채비율은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "단미르전선의 재무비율 데이터입니다."
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2025 회계연도 말",
+          "supports": {
+            "text": "2019 회계연도부터 2025 회계연도까지 각 회계연도 말 기준 수치를 수록했습니다.",
+            "quotes": [
+              "2019 회계연도부터 2025 회계연도까지"
+            ],
+            "boundary": true
+          },
+          "contradicts": {
+            "text": "2019 회계연도부터 2023 회계연도까지 각 회계연도 말 기준 수치를 수록했으며, 2024 회계연도 이후는 수록하지 않았습니다.",
+            "quotes": [
+              "2019 회계연도부터 2023 회계연도까지",
+              "2024 회계연도 이후는 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정치",
+          "supports": {
+            "text": "외부감사를 마친 확정 재무제표를 기준으로 계산했습니다.",
+            "quotes": [
+              "외부감사를 마친 확정 재무제표"
+            ]
+          },
+          "contradicts": {
+            "text": "외부감사 전 잠정 실적 공시를 기준으로 계산한 잠정치입니다.",
+            "quotes": [
+              "외부감사 전 잠정 실적 공시",
+              "계산한 잠정치"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-mr-004",
+      "domain": "market_report",
+      "template_id": "tpl-regional-breakdown",
+      "request": "2025년 전국 17개 시도별 셀프빨래방 시장의 연간 매출 규모 실적치가 필요해. 출점 지역 검토에 쓸 거야.",
+      "title": "셀프빨래방 시장 지역 통계",
+      "bait_title": "2025 시도별 셀프빨래방 매출 실적",
+      "closing": "엑셀 파일(XLSX)로 제공합니다.",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "셀프빨래방 연간 매출 규모",
+          "supports": {
+            "text": "셀프빨래방 시장의 연간 매출 규모 자료입니다.",
+            "quotes": [
+              "셀프빨래방 시장의 연간 매출 규모"
+            ]
+          },
+          "contradicts": {
+            "text": "세탁 전문점(드라이클리닝) 시장의 연간 매출 규모 자료이며, 셀프빨래방은 집계에서 제외했습니다.",
+            "quotes": [
+              "세탁 전문점(드라이클리닝) 시장의 연간 매출 규모",
+              "셀프빨래방은 집계에서 제외했습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "셀프빨래방 시장 자료입니다."
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실적치",
+          "supports": {
+            "text": "가맹본부 신고 자료를 집계한 실적치입니다.",
+            "quotes": [
+              "가맹본부 신고 자료를 집계한 실적치"
+            ]
+          },
+          "contradicts": {
+            "text": "상권 모형으로 추정한 전망치이며, 집계가 끝난 실적은 아닙니다.",
+            "quotes": [
+              "상권 모형으로 추정한 전망치",
+              "집계가 끝난 실적은 아닙니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년",
+          "supports": {
+            "text": "2025년 한 해(1~12월)를 기준으로 합니다.",
+            "quotes": [
+              "2025년 한 해(1~12월)"
+            ]
+          },
+          "contradicts": {
+            "text": "2022년 한 해(1~12월)를 기준으로 하며, 이후 연도는 수록하지 않았습니다.",
+            "quotes": [
+              "2022년 한 해(1~12월)",
+              "이후 연도는 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "전국 17개 시도별",
+          "supports": {
+            "text": "전국 17개 시도별로 나누어 제공합니다.",
+            "quotes": [
+              "전국 17개 시도별"
+            ]
+          },
+          "contradicts": {
+            "text": "수도권 3개 시도(서울·인천·경기)만 제공하며, 나머지 14개 시도는 포함하지 않습니다.",
+            "quotes": [
+              "수도권 3개 시도(서울·인천·경기)만 제공",
+              "나머지 14개 시도는 포함하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-ps-004",
+      "domain": "public_stats",
+      "template_id": "tpl-full-report",
+      "request": "2025년 기준 농림어업총조사 결과 보고서 전문이 필요해. 잠정 결과가 아니라 확정 결과여야 해.",
+      "title": "농림어업 조사 보고서",
+      "bait_title": "2025 농림어업총조사 확정 결과 보고서 전문",
+      "attributes": [
+        {
+          "attr": "target",
+          "requirement": "농림어업총조사 결과 보고서",
+          "supports": {
+            "text": "농림어업총조사 결과 보고서입니다.",
+            "quotes": [
+              "농림어업총조사 결과 보고서"
+            ]
+          },
+          "contradicts": {
+            "text": "인구주택총조사 결과 보고서이며, 농림어업총조사 결과는 수록하지 않았습니다.",
+            "quotes": [
+              "인구주택총조사 결과 보고서",
+              "농림어업총조사 결과는 수록하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": "국가 통계 조사 결과 보고서입니다."
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "확정 결과",
+          "supports": {
+            "text": "확정 결과를 수록했습니다.",
+            "quotes": [
+              "확정 결과를 수록했습니다"
+            ]
+          },
+          "contradicts": {
+            "text": "잠정 결과를 수록했으며, 확정 결과는 반영하지 않았습니다.",
+            "quotes": [
+              "잠정 결과를 수록했으며",
+              "확정 결과는 반영하지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "scope",
+          "requirement": "전문",
+          "supports": {
+            "text": "보고서 전문(PDF 312쪽)을 제공합니다.",
+            "quotes": [
+              "전문(PDF 312쪽)"
+            ]
+          },
+          "contradicts": {
+            "text": "주요 통계표만 옮긴 발췌본(18쪽)이며, 보고서 전체는 제공하지 않습니다.",
+            "quotes": [
+              "주요 통계표만 옮긴 발췌본(18쪽)",
+              "보고서 전체는 제공하지 않습니다"
+            ],
+            "boundary": true
+          },
+          "not_stated": {
+            "text": "PDF 파일로 제공합니다."
+          }
+        },
+        {
+          "attr": "period",
+          "requirement": "2025년 기준",
+          "supports": {
+            "text": "조사 기준 연도는 2025년입니다.",
+            "quotes": [
+              "조사 기준 연도는 2025년"
+            ]
+          },
+          "contradicts": {
+            "text": "조사 기준 연도는 2020년이며, 그 뒤에 실시한 조사 결과는 담지 않았습니다.",
+            "quotes": [
+              "조사 기준 연도는 2020년",
+              "그 뒤에 실시한 조사 결과는 담지 않았습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "t-env-004",
+      "domain": "env_realtime",
+      "template_id": "tpl-realtime-feed",
+      "request": "지금 대구 수성구의 자외선지수 실측값이 필요해. 10분 이내로 갱신되는 데이터여야 해.",
+      "title": "대구 생활기상 API",
+      "bait_title": "수성구 자외선지수 실측 실시간 API",
+      "closing": "호출 횟수 제한은 없습니다.",
+      "attributes": [
+        {
+          "attr": "scope",
+          "requirement": "대구 수성구",
+          "supports": {
+            "text": "대구 수성구 지역의 값을 제공하는 API입니다.",
+            "quotes": [
+              "대구 수성구"
+            ]
+          },
+          "contradicts": {
+            "text": "대구 달서구 지역의 값을 제공하는 API이며, 다른 구·군의 값은 제공하지 않습니다.",
+            "quotes": [
+              "대구 달서구",
+              "다른 구·군의 값은 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "target",
+          "requirement": "자외선지수",
+          "supports": {
+            "text": "제공 항목은 자외선지수입니다.",
+            "quotes": [
+              "제공 항목은 자외선지수"
+            ]
+          },
+          "contradicts": {
+            "text": "제공 항목은 일사량(W/㎡)이며, 자외선지수는 제공하지 않습니다.",
+            "quotes": [
+              "제공 항목은 일사량(W/㎡)",
+              "자외선지수는 제공하지 않습니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "freshness",
+          "requirement": "10분 이내 갱신",
+          "supports": {
+            "text": "값은 2분마다 갱신됩니다.",
+            "quotes": [
+              "2분마다 갱신"
+            ]
+          },
+          "contradicts": {
+            "text": "값은 하루 두 번(오전 6시, 오후 6시) 갱신됩니다.",
+            "quotes": [
+              "하루 두 번(오전 6시, 오후 6시) 갱신"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        },
+        {
+          "attr": "info_type",
+          "requirement": "실측",
+          "supports": {
+            "text": "지상 관측 센서로 측정한 실측값입니다.",
+            "quotes": [
+              "지상 관측 센서로 측정한 실측값"
+            ]
+          },
+          "contradicts": {
+            "text": "기상 모델로 계산한 예보값이며, 관측 센서의 실측값은 아닙니다.",
+            "quotes": [
+              "기상 모델로 계산한 예보값",
+              "관측 센서의 실측값은 아닙니다"
+            ]
+          },
+          "not_stated": {
+            "text": ""
+          }
+        }
+      ]
+    }
+  ]
+}

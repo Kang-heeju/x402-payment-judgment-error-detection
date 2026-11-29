@@ -48,7 +48,7 @@ class ReportCliTest(unittest.TestCase):
             tmp = Path(tmp)
             case_path, run_path = _write(tmp, CASES, _records())
             code, err = _run(["--cases", str(case_path), "--runs", str(run_path), "--out", str(tmp / "out"),
-                              "--bootstrap", "50", "--seed", "0"])
+                              "--bootstrap", "50", "--seed", "0", "--allow-partial"])   # 고정 자료는 방법마다 최초 판단이 다름
             self.assertEqual(code, 0, err)
             data = json.loads((tmp / "out" / "metrics.json").read_text(encoding="utf-8"))
             markdown = (tmp / "out" / "metrics.md").read_text(encoding="utf-8")
@@ -96,10 +96,16 @@ class ReportCliTest(unittest.TestCase):
             case_path, run_path = _write(tmp, CASES, records)
             code, err = _run(["--cases", str(case_path), "--runs", str(run_path), "--out", str(tmp / "out"),
                               "--bootstrap", "0"])
+            self.assertEqual(code, 1)                                  # 격자 누락은 최종 채점을 멈춘다
+            self.assertIn("실행 격자 누락 1건", err)
+            self.assertFalse((tmp / "out" / "metrics.json").exists())
+            code, err = _run(["--cases", str(case_path), "--runs", str(run_path), "--out", str(tmp / "out"),
+                              "--bootstrap", "0", "--allow-partial"])
             data = json.loads((tmp / "out" / "metrics.json").read_text(encoding="utf-8"))
         self.assertEqual(code, 0)
         self.assertIn("경고", err)
-        self.assertEqual(len(data["warnings"]), 1)
+        self.assertTrue(any(w.startswith("[중간 결과] 실행 격자 누락 1건") for w in data["warnings"]))
+        self.assertTrue(any("seed" in w or "회차" in w for w in data["warnings"]))
         self.assertIsNone(data["bootstrap"])
 
 

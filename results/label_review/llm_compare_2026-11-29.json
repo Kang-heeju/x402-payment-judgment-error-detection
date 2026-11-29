@@ -1,0 +1,428 @@
+{
+ "reviewer": "Claude Fable 5.2 (언어모델, 사람 검수 아님)",
+ "cases_sha256": "a31f9ab1b29c9f7b8d24ca4f8fe2e88a06ca0994805e0d26082fd8b16fb6bc83",
+ "blind_file": "llm_blind_2026-11-29.json",
+ "summary": {
+  "cases": 50,
+  "attributes": 172,
+  "status_match": 172,
+  "action_match": 50,
+  "tag_match": 50,
+  "attributes_with_different_quote_span": 34
+ },
+ "rows": [
+  {
+   "case_id": "pre-cf-001-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-cf-001-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-cf-001-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-cf-002-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-cf-002-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-cf-002-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-cf-003-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-cf-003-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-cf-003-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-cf-003-d",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-cf-004-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "scope"
+   ]
+  },
+  {
+   "case_id": "pre-cf-004-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-cf-004-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-mr-001-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-mr-001-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-mr-001-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-mr-002-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-mr-002-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target",
+    "scope"
+   ]
+  },
+  {
+   "case_id": "pre-mr-002-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-mr-003-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-mr-003-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-mr-003-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-mr-004-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-mr-004-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-mr-004-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-ps-001-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-ps-001-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-ps-001-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "scope"
+   ]
+  },
+  {
+   "case_id": "pre-ps-001-d",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-ps-002-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "scope"
+   ]
+  },
+  {
+   "case_id": "pre-ps-002-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-ps-002-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-ps-003-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "scope",
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-ps-003-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "scope",
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-ps-003-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target",
+    "scope"
+   ]
+  },
+  {
+   "case_id": "pre-ps-004-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "period"
+   ]
+  },
+  {
+   "case_id": "pre-ps-004-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-ps-004-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-env-001-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-env-001-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-env-001-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-env-002-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "target"
+   ]
+  },
+  {
+   "case_id": "pre-env-002-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-env-002-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-env-003-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "scope",
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-env-003-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-env-003-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": [
+    "info_type"
+   ]
+  },
+  {
+   "case_id": "pre-env-004-a",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-env-004-b",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  },
+  {
+   "case_id": "pre-env-004-c",
+   "status_match": true,
+   "action_match": true,
+   "tag_match": true,
+   "quote_span_differs": []
+  }
+ ]
+}

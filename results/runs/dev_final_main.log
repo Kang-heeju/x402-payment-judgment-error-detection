@@ -1,0 +1,2 @@
+2026-11-29 22:36:24,893 --initial-from의 meta에 사례 해시가 없어 사례 내용 일치를 확인하지 못했습니다: results/runs/dev_b0_main.meta.json
+2026-11-29 22:50:42,882 실행 1170건 기록: results/runs/dev_final_main.jsonl (FAIL 1, 작업 오류 0)

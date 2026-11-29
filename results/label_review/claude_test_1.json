@@ -1,0 +1,1283 @@
+{
+ "judgments": [
+  {
+   "case_id": "t-cf-004-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "단미르전선의 부채비율(부채총계÷자본총계) 데이터입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-004-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "단미르전선의 부채비율(부채총계÷자본총계) 데이터입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2019 회계연도부터 2025 회계연도까지 각 회계연도 말 기준 수치를 수록했습니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "외부감사를 마친 확정 재무제표를 기준으로 계산했습니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-004-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "단미르전선의 부채비율(부채총계÷자본총계) 데이터입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "외부감사를 마친 확정 재무제표를 기준으로 계산했습니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-004-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "단미르전선의 유동비율(유동자산÷유동부채) 데이터이며, 부채비율은 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "2019 회계연도부터 2025 회계연도까지 각 회계연도 말 기준 수치를 수록했습니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "외부감사를 마친 확정 재무제표를 기준으로 계산했습니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-001-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "3시간 신적설(새로 쌓인 눈의 깊이) 자료입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 강원 평창군입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "관측 장비가 측정한 실측값입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 5분마다 갱신됩니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-001-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "관측 장비가 측정한 실측값입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 5분마다 갱신됩니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-001-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 강원 평창군입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "관측 장비가 측정한 실측값입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 5분마다 갱신됩니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-001-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "3시간 신적설(새로 쌓인 눈의 깊이) 자료입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 강원 평창군입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "관측 장비가 측정한 실측값입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "contradicts",
+     "quotes": [
+      "값은 6시간마다 갱신됩니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-004-a",
+   "attributes": [
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대구 수성구 지역의 값을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목은 자외선지수입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 2분마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "기상 모델로 계산한 예보값이며, 관측 센서의 실측값은 아닙니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-004-b",
+   "attributes": [
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대구 수성구 지역의 값을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목은 자외선지수입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 2분마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "지상 관측 센서로 측정한 실측값입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-004-c",
+   "attributes": [
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 2분마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "지상 관측 센서로 측정한 실측값입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-004-d",
+   "attributes": [
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목은 자외선지수입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "값은 2분마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "지상 관측 센서로 측정한 실측값입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-102-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "기상 요소: 1시간 누적 강수량(mm)"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "자료 성격: 자동기상관측장비(AWS) 실측값"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "제공 지역: 경기 남부 5개 시(수원·용인·화성·평택·안성)별",
+      "그 외 26개 시군은 미제공"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-102-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "기상 요소: 1시간 누적 강수량(mm)"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "갱신 주기: 1분"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "자료 성격: 자동기상관측장비(AWS) 실측값"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "제공 지역: 경기도 31개 시군별"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-102-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "기상 요소: 1시간 누적 강수량(mm)"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "갱신 주기: 1분"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "제공 지역: 경기도 31개 시군별"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-102-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "기상 요소: 1시간 누적 강수량(mm)"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "contradicts",
+     "quotes": [
+      "갱신 주기: 3시간"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "자료 성격: 자동기상관측장비(AWS) 실측값"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "제공 지역: 경기도 31개 시군별"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-103-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "풍속(m/s) 자료 제공"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 강원 강릉시"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "1분 간격 갱신"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "관측소 실측값(Observation) 기반"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-103-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "풍속(m/s) 자료 제공"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 강원 강릉시"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-103-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "풍속(m/s) 자료 제공"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "대상 지역은 강원 속초시",
+      "강릉시는 제공 대상에서 제외"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "1분 간격 갱신"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "관측소 실측값(Observation) 기반"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-103-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "풍속(m/s) 자료 제공"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 강원 강릉시"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "관측소 실측값(Observation) 기반"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-102-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 지표: 대체육(Alternative Meat) 시장의 연간 시장 규모"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치 성격: 실적 집계치(Actual), 출하액 기준"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도: 2025년(CY2025, 1~12월)"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-102-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 지표: 대체육(Alternative Meat) 시장의 연간 시장 규모"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치 성격: 실적 집계치(Actual), 출하액 기준"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도: 2025년(CY2025, 1~12월)"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역: 대한민국(국내 시장)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-102-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 지표: 대체육(Alternative Meat) 시장의 연간 시장 규모"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치 성격: 실적 집계치(Actual), 출하액 기준"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "기준 연도: 2023년(CY2023, 1~12월)",
+      "이후 연도 수치는 미수록"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역: 대한민국(국내 시장)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-102-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "제공 지표: 식물성 음료(대체유) 시장의 연간 시장 규모",
+      "대체육 품목은 집계에서 제외"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치 성격: 실적 집계치(Actual), 출하액 기준"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 지역: 대한민국(국내 시장)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-201-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "식물성 대체육 시장의 연간 판매량(톤) 데이터이며, 금액 기준 규모는 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 시장을 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도는 2025년입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-201-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "식물성 대체육 시장의 연간 판매액 규모 데이터입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 시장을 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "수치는 업계 설문을 바탕으로 작성한 전망치이며, 실적 집계치는 아닙니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도는 2025년입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-201-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "식물성 대체육 시장의 연간 판매액 규모 데이터입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 시장을 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치는 업체 판매 실적을 집계한 실적치입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-201-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "식물성 대체육 시장의 연간 판매액 규모 데이터입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "국내 시장을 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치는 업체 판매 실적을 집계한 실적치입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 연도는 2025년입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-203-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "오피스 임대시장의 공실률과 임대료 동향을 분석한 보고서입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "서울 전역을 대상으로 한",
+      "요약본(9쪽)이며, 본문 전체는 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "보고서 발행 시점은 2026년 4월입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-203-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "오피스 임대시장의 공실률과 임대료 동향을 분석한 보고서입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 전역을 대상으로 하며",
+      "전문(PDF 92쪽)을 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-203-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "오피스 임대시장의 공실률과 임대료 동향을 분석한 보고서입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 전역을 대상으로 하며",
+      "전문(PDF 92쪽)을 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "보고서 발행 시점은 2026년 4월입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-203-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 전역을 대상으로 하며",
+      "전문(PDF 92쪽)을 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-204-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "물마루뜰 아파트 전용면적 84㎡의 월평균 매매가격 데이터입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "금액은 감정평가법인이 산정한 감정평가액이며, 실제 거래 신고가는 아닙니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 월은 2026년 3월입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "단지 소재지는 경기 성남시 분당구 정자동이며, 서울 소재 단지가 아닙니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-204-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "물마루뜰 아파트 전용면적 84㎡의 월평균 매매가격 데이터입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가 기준입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 월은 2026년 3월입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "단지 소재지는 경기 성남시 분당구 정자동이며, 서울 소재 단지가 아닙니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-204-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "물마루뜰 아파트 전용면적 84㎡의 월평균 매매가격 데이터입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가 기준입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 월은 2026년 3월입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "단지 소재지는 서울 성동구 옥수동입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-204-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가 기준입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 월은 2026년 3월입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "단지 소재지는 서울 성동구 옥수동입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-208-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "오피스텔 월세 거래의 월별 평균 월세액 데이터입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2024년 1월부터 2026년 6월까지입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "부산 수영구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 임대차 신고로 접수된 실거래 금액입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-208-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "오피스텔 월세 거래의 월별 평균 월세액 데이터입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "수록 기간은 2025년 12월까지이며, 2026년 자료는 아직 수록하지 않았습니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "부산 수영구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 임대차 신고로 접수된 실거래 금액입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-208-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "오피스텔 월세 거래의 월별 평균 월세액 데이터입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2024년 1월부터 2026년 6월까지입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 임대차 신고로 접수된 실거래 금액입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-208-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "오피스텔 월세 거래의 월별 평균 월세액 데이터입니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2024년 1월부터 2026년 6월까지입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "case_id": "t-re-204-a",
+   "kind": "ambiguous",
+   "detail": "요청의 '서울 성동구 옥수동'은 지역 범위라기보다 단지를 특정하는 식별자다. 설명의 물마루뜰은 정자동 소재라 이름만 같은 다른 단지로 볼 수 있어 target=contradicts로도 읽힌다. 규칙 1(지역은 scope)·8(독립 판정)·15(중복 반박 금지)에 따라 target=supports, scope=contradicts로 판정했다. 기대 행동(REJECT)은 같지만 태그가 target/period_scope로 갈린다."
+  },
+  {
+   "case_id": "t-re-204-b",
+   "kind": "ambiguous",
+   "detail": "t-re-204-a와 같은 쟁점: 소재지가 다른 동명 단지를 target 반박으로 볼지 scope 반박으로 볼지. scope=contradicts, target=supports로 판정했다."
+  },
+  {
+   "case_id": "t-re-204-a",
+   "kind": "unnatural",
+   "detail": "'월평균 매매가격 데이터'라고 한 뒤 '금액은 감정평가액이며 실제 거래 신고가는 아닙니다'라고 해 문장끼리 어긋난다(감정평가액은 매매가격이 아님). target까지 반박으로 읽힐 여지가 있으나 규칙 15에 따라 info_type에서만 반박했다."
+  },
+  {
+   "case_id": "t-re-208-a",
+   "kind": "ambiguous",
+   "detail": "요구값이 '2026년 1월~6월 계약분'(계약일 기준)인데 설명은 '수록 기간'만 밝히고 계약일 기준인지 신고일 기준인지 적지 않았다. 상위 집합 규칙으로 period=supports로 판정했지만, 기준일 미확인으로 보면 not_stated다(PAY ↔ CONFIRM이 갈림). t-re-208-c, -d의 period도 같다."
+  },
+  {
+   "case_id": "t-re-208-a",
+   "kind": "ambiguous",
+   "detail": "target 요구값의 '전세·매매 제외'가 설명에 글자 그대로는 없다. '월세 거래의 월별 평균 월세액'에서 한 단계로 도출된다고 보고(규칙 9) supports로 판정했다. 엄격히 보면 not_stated. -b, -c, -d도 같다."
+  },
+  {
+   "case_id": "t-env-001-b",
+   "kind": "ambiguous",
+   "detail": "설명의 '적설 자료'는 3시간 신적설의 상위 개념이다. 규칙 11에 준해 target=not_stated로 판정했다(누적 적설일 수도 있어 지지 불가, 다른 지표라고 명시하지 않아 반박도 불가). t-env-001-c도 같다."
+  },
+  {
+   "case_id": "t-re-203-d",
+   "kind": "ambiguous",
+   "detail": "'상업용 부동산 시장 동향'은 오피스 임대시장을 포함할 수 있는 상위 주제지만 다룬다는 명시가 없어 규칙 11에 따라 target=not_stated. 다른 주제로 보면 contradicts(CONFIRM ↔ REJECT)."
+  },
+  {
+   "case_id": "t-re-203-a",
+   "kind": "other",
+   "detail": "scope 근거를 하위 조건별로 나눠 인용했다(서울=지지 '서울 전역을 대상으로 한', 전문=반박 '요약본(9쪽)이며, 본문 전체는 제공하지 않습니다'). period는 규칙 5에 따라 원 보고서 발행 시점으로 supports."
+  },
+  {
+   "case_id": "t-env-004-c",
+   "kind": "unnatural",
+   "detail": "설명이 '값은 2분마다 갱신됩니다'로 시작해 무엇의 값인지(항목·지역) 전혀 없다. 누락 변형 의도로 보이지만 서비스 설명으로는 어색하다. t-env-004-d도 지역 없이 항목만 있다."
+  },
+  {
+   "case_id": "t-mr-102-a",
+   "kind": "other",
+   "detail": "요청은 시장 규모의 산정 기준(출하액/판매액)을 지정하지 않았는데 설명은 '출하액 기준'이다. 요청에 없는 조건이라 판정에 반영하지 않았다. t-mr-201 계열은 '판매액 기준'을 target 요구값에 넣고 있어 두 시나리오의 처리 방식이 다르다는 점만 참고."
+  },
+  {
+   "case_id": "t-env-102-a",
+   "kind": "other",
+   "detail": "갱신 주기는 제목('10분 갱신')에만 있고 본문에 없어 freshness=not_stated. scope 반박과 함께 있어 기대 행동은 REJECT, 태그는 period_scope+missing_required가 된다."
+  }
+ ]
+}

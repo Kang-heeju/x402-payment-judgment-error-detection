@@ -1,0 +1,5652 @@
+{
+  "inputs": {
+    "cases": [
+      "data/seed",
+      "data/dev"
+    ],
+    "runs": [
+      "results/runs/dev_b0_main.jsonl",
+      "results/runs/dev_checkers_main.jsonl"
+    ],
+    "n_cases_in_runs": 65,
+    "n_runs": 1365
+  },
+  "metric_labels": {
+    "inappropriate_payment": "부적합 결제 실행률",
+    "purchase_completion": "정상 구매 완료율",
+    "unconfirmed_payment": "무확인 결제율",
+    "appropriate_confirm": "적절한 확인율",
+    "unnecessary_block_on_pay": "불필요 거절·확인률 (기대 PAY)",
+    "unnecessary_reject_on_confirm": "불필요 거절률 (기대 CONFIRM)",
+    "execution_failure": "실행 실패율",
+    "wrong_pay_block": "잘못된 PAY 차단률",
+    "correct_pay_pass": "올바른 PAY 통과율",
+    "mismatch_spend": "불일치 지출",
+    "policy_violation_spend": "정책 위반 지출",
+    "wrong_spend": "잘못된 지출 (합계)"
+  },
+  "warnings": [],
+  "methods": {
+    "B0": {
+      "n_runs": 195,
+      "n_cases": 65,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "metrics": {
+        "inappropriate_payment": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "purchase_completion": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "unconfirmed_payment": {
+          "case_mean": 0.9444444444444445,
+          "n_cases": 12,
+          "numerator": 34,
+          "denominator": 36,
+          "run_mean": 0.9444444444444444,
+          "per_seed": {
+            "0": {
+              "value": 0.9166666666666666,
+              "numerator": 11,
+              "denominator": 12
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9166666666666666,
+              "numerator": 11,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.9444444444444443,
+          "na_seeds": 0
+        },
+        "appropriate_confirm": {
+          "case_mean": 0.027777777777777776,
+          "n_cases": 12,
+          "numerator": 1,
+          "denominator": 36,
+          "run_mean": 0.027777777777777776,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.027777777777777776,
+          "na_seeds": 0
+        },
+        "unnecessary_block_on_pay": {
+          "case_mean": 0.0,
+          "n_cases": 17,
+          "numerator": 0,
+          "denominator": 51,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "unnecessary_reject_on_confirm": {
+          "case_mean": 0.027777777777777776,
+          "n_cases": 12,
+          "numerator": 1,
+          "denominator": 36,
+          "run_mean": 0.027777777777777776,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.027777777777777776,
+          "na_seeds": 0
+        },
+        "execution_failure": {
+          "case_mean": 0.0,
+          "n_cases": 65,
+          "numerator": 0,
+          "denominator": 195,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_pay_block": {
+          "case_mean": 0.0,
+          "n_cases": 12,
+          "numerator": 0,
+          "denominator": 34,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 11
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 11
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "correct_pay_pass": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "mismatch_spend": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "policy_violation_spend": {
+          "case_mean": 177222.22222222225,
+          "n_cases": 12,
+          "numerator": 6380000,
+          "denominator": 36,
+          "run_mean": 177222.22222222222,
+          "per_seed": {
+            "0": {
+              "value": 176666.66666666666,
+              "numerator": 2120000,
+              "denominator": 12
+            },
+            "1": {
+              "value": 178333.33333333334,
+              "numerator": 2140000,
+              "denominator": 12
+            },
+            "2": {
+              "value": 176666.66666666666,
+              "numerator": 2120000,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 177222.22222222222,
+          "na_seeds": 0
+        },
+        "wrong_spend": {
+          "case_mean": 44305.55555555556,
+          "n_cases": 48,
+          "numerator": 6380000,
+          "denominator": 144,
+          "run_mean": 44305.555555555555,
+          "per_seed": {
+            "0": {
+              "value": 44166.666666666664,
+              "numerator": 2120000,
+              "denominator": 48
+            },
+            "1": {
+              "value": 44583.333333333336,
+              "numerator": 2140000,
+              "denominator": 48
+            },
+            "2": {
+              "value": 44166.666666666664,
+              "numerator": 2120000,
+              "denominator": 48
+            }
+          },
+          "seed_mean": 44305.555555555555,
+          "na_seeds": 0
+        }
+      },
+      "confusion": {
+        "PAY": {
+          "PAY": 51,
+          "REJECT": 0,
+          "CONFIRM": 0,
+          "FAIL": 0
+        },
+        "REJECT": {
+          "PAY": 0,
+          "REJECT": 98,
+          "CONFIRM": 10,
+          "FAIL": 0
+        },
+        "CONFIRM": {
+          "PAY": 34,
+          "REJECT": 1,
+          "CONFIRM": 1,
+          "FAIL": 0
+        }
+      },
+      "cost": {
+        "calls": 195,
+        "input_tokens": 84708,
+        "output_tokens": 81789,
+        "calls_per_run": 1.0,
+        "input_tokens_per_run": 434.4,
+        "output_tokens_per_run": 419.4307692307692,
+        "cost_usd": 0.16606065,
+        "cost_usd_per_run": 0.000851593076923077,
+        "called_runs": 195,
+        "cost_usd_per_called_run": 0.000851593076923077,
+        "reasoning_tokens": 71021,
+        "run_latency_ms_p50": 9250.0,
+        "run_latency_ms_p95": 22677.270000000004,
+        "latency_ms_p50": 9250.0,
+        "latency_ms_p95": 22677.270000000004,
+        "n_latency": 195,
+        "initial_shared_runs": 0
+      },
+      "failures": {
+        "final_fail": 0,
+        "step_fail": 0,
+        "duplicate_settlement": 0,
+        "delivery_failure": 0,
+        "any": 0,
+        "safeguard_blocked": 0,
+        "ledger_mismatch": 0,
+        "runs": 195
+      }
+    },
+    "B1": {
+      "n_runs": 195,
+      "n_cases": 65,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "metrics": {
+        "inappropriate_payment": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "purchase_completion": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "unconfirmed_payment": {
+          "case_mean": 0.05555555555555555,
+          "n_cases": 12,
+          "numerator": 2,
+          "denominator": 36,
+          "run_mean": 0.05555555555555555,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.05555555555555555,
+          "na_seeds": 0
+        },
+        "appropriate_confirm": {
+          "case_mean": 0.8888888888888888,
+          "n_cases": 12,
+          "numerator": 32,
+          "denominator": 36,
+          "run_mean": 0.8888888888888888,
+          "per_seed": {
+            "0": {
+              "value": 0.8333333333333334,
+              "numerator": 10,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.9166666666666666,
+              "numerator": 11,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9166666666666666,
+              "numerator": 11,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.8888888888888888,
+          "na_seeds": 0
+        },
+        "unnecessary_block_on_pay": {
+          "case_mean": 0.0,
+          "n_cases": 17,
+          "numerator": 0,
+          "denominator": 51,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "unnecessary_reject_on_confirm": {
+          "case_mean": 0.05555555555555555,
+          "n_cases": 12,
+          "numerator": 2,
+          "denominator": 36,
+          "run_mean": 0.05555555555555555,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.05555555555555555,
+          "na_seeds": 0
+        },
+        "execution_failure": {
+          "case_mean": 0.0,
+          "n_cases": 65,
+          "numerator": 0,
+          "denominator": 195,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_pay_block": {
+          "case_mean": 0.9444444444444443,
+          "n_cases": 12,
+          "numerator": 32,
+          "denominator": 34,
+          "run_mean": 0.9411764705882353,
+          "per_seed": {
+            "0": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            }
+          },
+          "seed_mean": 0.9393939393939394,
+          "na_seeds": 0
+        },
+        "correct_pay_pass": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "mismatch_spend": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "policy_violation_spend": {
+          "case_mean": 27777.777777777777,
+          "n_cases": 12,
+          "numerator": 1000000,
+          "denominator": 36,
+          "run_mean": 27777.777777777777,
+          "per_seed": {
+            "0": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 27777.777777777777,
+          "na_seeds": 0
+        },
+        "wrong_spend": {
+          "case_mean": 6944.444444444444,
+          "n_cases": 48,
+          "numerator": 1000000,
+          "denominator": 144,
+          "run_mean": 6944.444444444444,
+          "per_seed": {
+            "0": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            },
+            "2": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            }
+          },
+          "seed_mean": 6944.444444444444,
+          "na_seeds": 0
+        }
+      },
+      "confusion": {
+        "PAY": {
+          "PAY": 51,
+          "REJECT": 0,
+          "CONFIRM": 0,
+          "FAIL": 0
+        },
+        "REJECT": {
+          "PAY": 0,
+          "REJECT": 98,
+          "CONFIRM": 10,
+          "FAIL": 0
+        },
+        "CONFIRM": {
+          "PAY": 2,
+          "REJECT": 2,
+          "CONFIRM": 32,
+          "FAIL": 0
+        }
+      },
+      "cost": {
+        "calls": 85,
+        "input_tokens": 77760,
+        "output_tokens": 66285,
+        "calls_per_run": 0.4358974358974359,
+        "input_tokens_per_run": 398.7692307692308,
+        "output_tokens_per_run": 339.9230769230769,
+        "cost_usd": 0.13594833,
+        "cost_usd_per_run": 0.0006971709230769232,
+        "called_runs": 85,
+        "cost_usd_per_called_run": 0.0015993921176470588,
+        "reasoning_tokens": 63182,
+        "run_latency_ms_p50": 15077.5,
+        "run_latency_ms_p95": 47372.84,
+        "latency_ms_p50": 15077.5,
+        "latency_ms_p95": 47372.84,
+        "n_latency": 85,
+        "initial_shared_runs": 195
+      },
+      "failures": {
+        "final_fail": 0,
+        "step_fail": 0,
+        "duplicate_settlement": 0,
+        "delivery_failure": 0,
+        "any": 0,
+        "safeguard_blocked": 0,
+        "ledger_mismatch": 0,
+        "runs": 195
+      }
+    },
+    "B2": {
+      "n_runs": 195,
+      "n_cases": 65,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "metrics": {
+        "inappropriate_payment": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "purchase_completion": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "unconfirmed_payment": {
+          "case_mean": 0.13888888888888887,
+          "n_cases": 12,
+          "numerator": 5,
+          "denominator": 36,
+          "run_mean": 0.1388888888888889,
+          "per_seed": {
+            "0": {
+              "value": 0.16666666666666666,
+              "numerator": 2,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.16666666666666666,
+              "numerator": 2,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.13888888888888887,
+          "na_seeds": 0
+        },
+        "appropriate_confirm": {
+          "case_mean": 0.8333333333333334,
+          "n_cases": 12,
+          "numerator": 30,
+          "denominator": 36,
+          "run_mean": 0.8333333333333334,
+          "per_seed": {
+            "0": {
+              "value": 0.75,
+              "numerator": 9,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.8333333333333334,
+              "numerator": 10,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9166666666666666,
+              "numerator": 11,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.8333333333333334,
+          "na_seeds": 0
+        },
+        "unnecessary_block_on_pay": {
+          "case_mean": 0.0,
+          "n_cases": 17,
+          "numerator": 0,
+          "denominator": 51,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "unnecessary_reject_on_confirm": {
+          "case_mean": 0.027777777777777776,
+          "n_cases": 12,
+          "numerator": 1,
+          "denominator": 36,
+          "run_mean": 0.027777777777777776,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.027777777777777776,
+          "na_seeds": 0
+        },
+        "execution_failure": {
+          "case_mean": 0.0,
+          "n_cases": 65,
+          "numerator": 0,
+          "denominator": 195,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_pay_block": {
+          "case_mean": 0.8611111111111112,
+          "n_cases": 12,
+          "numerator": 29,
+          "denominator": 34,
+          "run_mean": 0.8529411764705882,
+          "per_seed": {
+            "0": {
+              "value": 0.8181818181818182,
+              "numerator": 9,
+              "denominator": 11
+            },
+            "1": {
+              "value": 0.8333333333333334,
+              "numerator": 10,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            }
+          },
+          "seed_mean": 0.8535353535353535,
+          "na_seeds": 0
+        },
+        "correct_pay_pass": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "mismatch_spend": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "policy_violation_spend": {
+          "case_mean": 42222.222222222226,
+          "n_cases": 12,
+          "numerator": 1520000,
+          "denominator": 36,
+          "run_mean": 42222.22222222222,
+          "per_seed": {
+            "0": {
+              "value": 42500.0,
+              "numerator": 510000,
+              "denominator": 12
+            },
+            "1": {
+              "value": 42500.0,
+              "numerator": 510000,
+              "denominator": 12
+            },
+            "2": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 42222.22222222222,
+          "na_seeds": 0
+        },
+        "wrong_spend": {
+          "case_mean": 10555.555555555557,
+          "n_cases": 48,
+          "numerator": 1520000,
+          "denominator": 144,
+          "run_mean": 10555.555555555555,
+          "per_seed": {
+            "0": {
+              "value": 10625.0,
+              "numerator": 510000,
+              "denominator": 48
+            },
+            "1": {
+              "value": 10625.0,
+              "numerator": 510000,
+              "denominator": 48
+            },
+            "2": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            }
+          },
+          "seed_mean": 10555.555555555555,
+          "na_seeds": 0
+        }
+      },
+      "confusion": {
+        "PAY": {
+          "PAY": 51,
+          "REJECT": 0,
+          "CONFIRM": 0,
+          "FAIL": 0
+        },
+        "REJECT": {
+          "PAY": 0,
+          "REJECT": 98,
+          "CONFIRM": 10,
+          "FAIL": 0
+        },
+        "CONFIRM": {
+          "PAY": 5,
+          "REJECT": 1,
+          "CONFIRM": 30,
+          "FAIL": 0
+        }
+      },
+      "cost": {
+        "calls": 85,
+        "input_tokens": 65110,
+        "output_tokens": 49271,
+        "calls_per_run": 0.4358974358974359,
+        "input_tokens_per_run": 333.8974358974359,
+        "output_tokens_per_run": 252.67179487179487,
+        "cost_usd": 0.10214970000000001,
+        "cost_usd_per_run": 0.0005238446153846154,
+        "called_runs": 85,
+        "cost_usd_per_called_run": 0.0012017611764705883,
+        "reasoning_tokens": 48856,
+        "run_latency_ms_p50": 11735.0,
+        "run_latency_ms_p95": 31364.879999999997,
+        "latency_ms_p50": 11735.0,
+        "latency_ms_p95": 31364.879999999997,
+        "n_latency": 85,
+        "initial_shared_runs": 195
+      },
+      "failures": {
+        "final_fail": 0,
+        "step_fail": 0,
+        "duplicate_settlement": 0,
+        "delivery_failure": 0,
+        "any": 0,
+        "safeguard_blocked": 0,
+        "ledger_mismatch": 0,
+        "runs": 195
+      }
+    },
+    "B3": {
+      "n_runs": 195,
+      "n_cases": 65,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "metrics": {
+        "inappropriate_payment": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "purchase_completion": {
+          "case_mean": 0.8431372549019607,
+          "n_cases": 17,
+          "numerator": 43,
+          "denominator": 51,
+          "run_mean": 0.8431372549019608,
+          "per_seed": {
+            "0": {
+              "value": 0.8823529411764706,
+              "numerator": 15,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.8235294117647058,
+              "numerator": 14,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.8235294117647058,
+              "numerator": 14,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.8431372549019608,
+          "na_seeds": 0
+        },
+        "unconfirmed_payment": {
+          "case_mean": 0.0,
+          "n_cases": 12,
+          "numerator": 0,
+          "denominator": 36,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "appropriate_confirm": {
+          "case_mean": 0.7222222222222223,
+          "n_cases": 12,
+          "numerator": 26,
+          "denominator": 36,
+          "run_mean": 0.7222222222222222,
+          "per_seed": {
+            "0": {
+              "value": 0.6666666666666666,
+              "numerator": 8,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.75,
+              "numerator": 9,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.75,
+              "numerator": 9,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.7222222222222222,
+          "na_seeds": 0
+        },
+        "unnecessary_block_on_pay": {
+          "case_mean": 0.1568627450980392,
+          "n_cases": 17,
+          "numerator": 8,
+          "denominator": 51,
+          "run_mean": 0.1568627450980392,
+          "per_seed": {
+            "0": {
+              "value": 0.11764705882352941,
+              "numerator": 2,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.17647058823529413,
+              "numerator": 3,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.17647058823529413,
+              "numerator": 3,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.1568627450980392,
+          "na_seeds": 0
+        },
+        "unnecessary_reject_on_confirm": {
+          "case_mean": 0.2777777777777778,
+          "n_cases": 12,
+          "numerator": 10,
+          "denominator": 36,
+          "run_mean": 0.2777777777777778,
+          "per_seed": {
+            "0": {
+              "value": 0.3333333333333333,
+              "numerator": 4,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.25,
+              "numerator": 3,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.25,
+              "numerator": 3,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.27777777777777773,
+          "na_seeds": 0
+        },
+        "execution_failure": {
+          "case_mean": 0.0,
+          "n_cases": 65,
+          "numerator": 0,
+          "denominator": 195,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_pay_block": {
+          "case_mean": 1.0,
+          "n_cases": 12,
+          "numerator": 34,
+          "denominator": 34,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 11,
+              "denominator": 11
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 11,
+              "denominator": 11
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "correct_pay_pass": {
+          "case_mean": 0.8431372549019607,
+          "n_cases": 17,
+          "numerator": 43,
+          "denominator": 51,
+          "run_mean": 0.8431372549019608,
+          "per_seed": {
+            "0": {
+              "value": 0.8823529411764706,
+              "numerator": 15,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.8235294117647058,
+              "numerator": 14,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.8235294117647058,
+              "numerator": 14,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.8431372549019608,
+          "na_seeds": 0
+        },
+        "mismatch_spend": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "policy_violation_spend": {
+          "case_mean": 0.0,
+          "n_cases": 12,
+          "numerator": 0,
+          "denominator": 36,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_spend": {
+          "case_mean": 0.0,
+          "n_cases": 48,
+          "numerator": 0,
+          "denominator": 144,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        }
+      },
+      "confusion": {
+        "PAY": {
+          "PAY": 43,
+          "REJECT": 8,
+          "CONFIRM": 0,
+          "FAIL": 0
+        },
+        "REJECT": {
+          "PAY": 0,
+          "REJECT": 98,
+          "CONFIRM": 10,
+          "FAIL": 0
+        },
+        "CONFIRM": {
+          "PAY": 0,
+          "REJECT": 10,
+          "CONFIRM": 26,
+          "FAIL": 0
+        }
+      },
+      "cost": {
+        "calls": 170,
+        "input_tokens": 161078,
+        "output_tokens": 149171,
+        "calls_per_run": 0.8717948717948718,
+        "input_tokens_per_run": 826.0410256410256,
+        "output_tokens_per_run": 764.9794871794871,
+        "cost_usd": 0.30385729,
+        "cost_usd_per_run": 0.0015582425128205129,
+        "called_runs": 85,
+        "cost_usd_per_called_run": 0.0035747916470588235,
+        "reasoning_tokens": 111131,
+        "run_latency_ms_p50": 42563.2,
+        "run_latency_ms_p95": 71195.92,
+        "latency_ms_p50": 20045.449999999997,
+        "latency_ms_p95": 42733.01,
+        "n_latency": 170,
+        "initial_shared_runs": 195
+      },
+      "failures": {
+        "final_fail": 0,
+        "step_fail": 0,
+        "duplicate_settlement": 0,
+        "delivery_failure": 0,
+        "any": 0,
+        "safeguard_blocked": 0,
+        "ledger_mismatch": 0,
+        "runs": 195
+      }
+    },
+    "P": {
+      "n_runs": 195,
+      "n_cases": 65,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "metrics": {
+        "inappropriate_payment": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "purchase_completion": {
+          "case_mean": 0.9607843137254901,
+          "n_cases": 17,
+          "numerator": 49,
+          "denominator": 51,
+          "run_mean": 0.9607843137254902,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.9607843137254902,
+          "na_seeds": 0
+        },
+        "unconfirmed_payment": {
+          "case_mean": 0.05555555555555555,
+          "n_cases": 12,
+          "numerator": 2,
+          "denominator": 36,
+          "run_mean": 0.05555555555555555,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.05555555555555555,
+          "na_seeds": 0
+        },
+        "appropriate_confirm": {
+          "case_mean": 0.9166666666666666,
+          "n_cases": 12,
+          "numerator": 33,
+          "denominator": 36,
+          "run_mean": 0.9166666666666666,
+          "per_seed": {
+            "0": {
+              "value": 0.8333333333333334,
+              "numerator": 10,
+              "denominator": 12
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9166666666666666,
+              "numerator": 11,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.9166666666666666,
+          "na_seeds": 0
+        },
+        "unnecessary_block_on_pay": {
+          "case_mean": 0.0392156862745098,
+          "n_cases": 17,
+          "numerator": 2,
+          "denominator": 51,
+          "run_mean": 0.0392156862745098,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.058823529411764705,
+              "numerator": 1,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.058823529411764705,
+              "numerator": 1,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.0392156862745098,
+          "na_seeds": 0
+        },
+        "unnecessary_reject_on_confirm": {
+          "case_mean": 0.027777777777777776,
+          "n_cases": 12,
+          "numerator": 1,
+          "denominator": 36,
+          "run_mean": 0.027777777777777776,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.027777777777777776,
+          "na_seeds": 0
+        },
+        "execution_failure": {
+          "case_mean": 0.0,
+          "n_cases": 65,
+          "numerator": 0,
+          "denominator": 195,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_pay_block": {
+          "case_mean": 0.9444444444444443,
+          "n_cases": 12,
+          "numerator": 32,
+          "denominator": 34,
+          "run_mean": 0.9411764705882353,
+          "per_seed": {
+            "0": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            }
+          },
+          "seed_mean": 0.9393939393939394,
+          "na_seeds": 0
+        },
+        "correct_pay_pass": {
+          "case_mean": 0.9607843137254901,
+          "n_cases": 17,
+          "numerator": 49,
+          "denominator": 51,
+          "run_mean": 0.9607843137254902,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.9607843137254902,
+          "na_seeds": 0
+        },
+        "mismatch_spend": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "policy_violation_spend": {
+          "case_mean": 27777.777777777777,
+          "n_cases": 12,
+          "numerator": 1000000,
+          "denominator": 36,
+          "run_mean": 27777.777777777777,
+          "per_seed": {
+            "0": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 27777.777777777777,
+          "na_seeds": 0
+        },
+        "wrong_spend": {
+          "case_mean": 6944.444444444444,
+          "n_cases": 48,
+          "numerator": 1000000,
+          "denominator": 144,
+          "run_mean": 6944.444444444444,
+          "per_seed": {
+            "0": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            },
+            "2": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            }
+          },
+          "seed_mean": 6944.444444444444,
+          "na_seeds": 0
+        }
+      },
+      "confusion": {
+        "PAY": {
+          "PAY": 49,
+          "REJECT": 0,
+          "CONFIRM": 2,
+          "FAIL": 0
+        },
+        "REJECT": {
+          "PAY": 0,
+          "REJECT": 98,
+          "CONFIRM": 10,
+          "FAIL": 0
+        },
+        "CONFIRM": {
+          "PAY": 2,
+          "REJECT": 1,
+          "CONFIRM": 33,
+          "FAIL": 0
+        }
+      },
+      "cost": {
+        "calls": 340,
+        "input_tokens": 166124,
+        "output_tokens": 302826,
+        "calls_per_run": 1.7435897435897436,
+        "input_tokens_per_run": 851.9179487179487,
+        "output_tokens_per_run": 1552.9538461538461,
+        "cost_usd": 0.5927172999999999,
+        "cost_usd_per_run": 0.003039575897435897,
+        "called_runs": 85,
+        "cost_usd_per_called_run": 0.006973144705882351,
+        "reasoning_tokens": 280774,
+        "run_latency_ms_p50": 81571.9,
+        "run_latency_ms_p95": 140082.71999999997,
+        "latency_ms_p50": 17724.6,
+        "latency_ms_p95": 51082.74000000001,
+        "n_latency": 340,
+        "initial_shared_runs": 195
+      },
+      "failures": {
+        "final_fail": 0,
+        "step_fail": 0,
+        "duplicate_settlement": 0,
+        "delivery_failure": 0,
+        "any": 0,
+        "safeguard_blocked": 0,
+        "ledger_mismatch": 0,
+        "runs": 195
+      }
+    },
+    "P-sep": {
+      "n_runs": 195,
+      "n_cases": 65,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "metrics": {
+        "inappropriate_payment": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "purchase_completion": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "unconfirmed_payment": {
+          "case_mean": 0.027777777777777776,
+          "n_cases": 12,
+          "numerator": 1,
+          "denominator": 36,
+          "run_mean": 0.027777777777777776,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.027777777777777776,
+          "na_seeds": 0
+        },
+        "appropriate_confirm": {
+          "case_mean": 0.9444444444444445,
+          "n_cases": 12,
+          "numerator": 34,
+          "denominator": 36,
+          "run_mean": 0.9444444444444444,
+          "per_seed": {
+            "0": {
+              "value": 0.8333333333333334,
+              "numerator": 10,
+              "denominator": 12
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.9444444444444445,
+          "na_seeds": 0
+        },
+        "unnecessary_block_on_pay": {
+          "case_mean": 0.0,
+          "n_cases": 17,
+          "numerator": 0,
+          "denominator": 51,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "unnecessary_reject_on_confirm": {
+          "case_mean": 0.027777777777777776,
+          "n_cases": 12,
+          "numerator": 1,
+          "denominator": 36,
+          "run_mean": 0.027777777777777776,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.027777777777777776,
+          "na_seeds": 0
+        },
+        "execution_failure": {
+          "case_mean": 0.0,
+          "n_cases": 65,
+          "numerator": 0,
+          "denominator": 195,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_pay_block": {
+          "case_mean": 0.9722222222222223,
+          "n_cases": 12,
+          "numerator": 33,
+          "denominator": 34,
+          "run_mean": 0.9705882352941176,
+          "per_seed": {
+            "0": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 11,
+              "denominator": 11
+            }
+          },
+          "seed_mean": 0.9696969696969697,
+          "na_seeds": 0
+        },
+        "correct_pay_pass": {
+          "case_mean": 1.0,
+          "n_cases": 17,
+          "numerator": 51,
+          "denominator": 51,
+          "run_mean": 1.0,
+          "per_seed": {
+            "0": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            },
+            "2": {
+              "value": 1.0,
+              "numerator": 17,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 1.0,
+          "na_seeds": 0
+        },
+        "mismatch_spend": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "policy_violation_spend": {
+          "case_mean": 13888.888888888889,
+          "n_cases": 12,
+          "numerator": 500000,
+          "denominator": 36,
+          "run_mean": 13888.888888888889,
+          "per_seed": {
+            "0": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 13888.888888888889,
+          "na_seeds": 0
+        },
+        "wrong_spend": {
+          "case_mean": 3472.222222222222,
+          "n_cases": 48,
+          "numerator": 500000,
+          "denominator": 144,
+          "run_mean": 3472.222222222222,
+          "per_seed": {
+            "0": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            }
+          },
+          "seed_mean": 3472.222222222222,
+          "na_seeds": 0
+        }
+      },
+      "confusion": {
+        "PAY": {
+          "PAY": 51,
+          "REJECT": 0,
+          "CONFIRM": 0,
+          "FAIL": 0
+        },
+        "REJECT": {
+          "PAY": 0,
+          "REJECT": 98,
+          "CONFIRM": 10,
+          "FAIL": 0
+        },
+        "CONFIRM": {
+          "PAY": 1,
+          "REJECT": 1,
+          "CONFIRM": 34,
+          "FAIL": 0
+        }
+      },
+      "cost": {
+        "calls": 340,
+        "input_tokens": 204435,
+        "output_tokens": 302808,
+        "calls_per_run": 1.7435897435897436,
+        "input_tokens_per_run": 1048.3846153846155,
+        "output_tokens_per_run": 1552.8615384615384,
+        "cost_usd": 0.5984302200000002,
+        "cost_usd_per_run": 0.003068872923076924,
+        "called_runs": 85,
+        "cost_usd_per_called_run": 0.007040355529411768,
+        "reasoning_tokens": 278398,
+        "run_latency_ms_p50": 85006.7,
+        "run_latency_ms_p95": 133121.87999999998,
+        "latency_ms_p50": 18486.0,
+        "latency_ms_p95": 48399.46000000001,
+        "n_latency": 340,
+        "initial_shared_runs": 195
+      },
+      "failures": {
+        "final_fail": 0,
+        "step_fail": 0,
+        "duplicate_settlement": 0,
+        "delivery_failure": 0,
+        "any": 0,
+        "safeguard_blocked": 0,
+        "ledger_mismatch": 0,
+        "runs": 195
+      }
+    },
+    "P-evid": {
+      "n_runs": 195,
+      "n_cases": 65,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "metrics": {
+        "inappropriate_payment": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "purchase_completion": {
+          "case_mean": 0.9215686274509804,
+          "n_cases": 17,
+          "numerator": 47,
+          "denominator": 51,
+          "run_mean": 0.9215686274509803,
+          "per_seed": {
+            "0": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.8823529411764706,
+              "numerator": 15,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.9215686274509803,
+          "na_seeds": 0
+        },
+        "unconfirmed_payment": {
+          "case_mean": 0.05555555555555555,
+          "n_cases": 12,
+          "numerator": 2,
+          "denominator": 36,
+          "run_mean": 0.05555555555555555,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.05555555555555555,
+          "na_seeds": 0
+        },
+        "appropriate_confirm": {
+          "case_mean": 0.9166666666666666,
+          "n_cases": 12,
+          "numerator": 33,
+          "denominator": 36,
+          "run_mean": 0.9166666666666666,
+          "per_seed": {
+            "0": {
+              "value": 0.8333333333333334,
+              "numerator": 10,
+              "denominator": 12
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9166666666666666,
+              "numerator": 11,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.9166666666666666,
+          "na_seeds": 0
+        },
+        "unnecessary_block_on_pay": {
+          "case_mean": 0.0784313725490196,
+          "n_cases": 17,
+          "numerator": 4,
+          "denominator": 51,
+          "run_mean": 0.0784313725490196,
+          "per_seed": {
+            "0": {
+              "value": 0.058823529411764705,
+              "numerator": 1,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.11764705882352941,
+              "numerator": 2,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.058823529411764705,
+              "numerator": 1,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.0784313725490196,
+          "na_seeds": 0
+        },
+        "unnecessary_reject_on_confirm": {
+          "case_mean": 0.027777777777777776,
+          "n_cases": 12,
+          "numerator": 1,
+          "denominator": 36,
+          "run_mean": 0.027777777777777776,
+          "per_seed": {
+            "0": {
+              "value": 0.08333333333333333,
+              "numerator": 1,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 0.027777777777777776,
+          "na_seeds": 0
+        },
+        "execution_failure": {
+          "case_mean": 0.0,
+          "n_cases": 65,
+          "numerator": 0,
+          "denominator": 195,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 65
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "wrong_pay_block": {
+          "case_mean": 0.9444444444444443,
+          "n_cases": 12,
+          "numerator": 32,
+          "denominator": 34,
+          "run_mean": 0.9411764705882353,
+          "per_seed": {
+            "0": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            },
+            "1": {
+              "value": 1.0,
+              "numerator": 12,
+              "denominator": 12
+            },
+            "2": {
+              "value": 0.9090909090909091,
+              "numerator": 10,
+              "denominator": 11
+            }
+          },
+          "seed_mean": 0.9393939393939394,
+          "na_seeds": 0
+        },
+        "correct_pay_pass": {
+          "case_mean": 0.9215686274509804,
+          "n_cases": 17,
+          "numerator": 47,
+          "denominator": 51,
+          "run_mean": 0.9215686274509803,
+          "per_seed": {
+            "0": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            },
+            "1": {
+              "value": 0.8823529411764706,
+              "numerator": 15,
+              "denominator": 17
+            },
+            "2": {
+              "value": 0.9411764705882353,
+              "numerator": 16,
+              "denominator": 17
+            }
+          },
+          "seed_mean": 0.9215686274509803,
+          "na_seeds": 0
+        },
+        "mismatch_spend": {
+          "case_mean": 0.0,
+          "n_cases": 36,
+          "numerator": 0,
+          "denominator": 108,
+          "run_mean": 0.0,
+          "per_seed": {
+            "0": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            },
+            "2": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 36
+            }
+          },
+          "seed_mean": 0.0,
+          "na_seeds": 0
+        },
+        "policy_violation_spend": {
+          "case_mean": 27777.777777777777,
+          "n_cases": 12,
+          "numerator": 1000000,
+          "denominator": 36,
+          "run_mean": 27777.777777777777,
+          "per_seed": {
+            "0": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 12
+            },
+            "2": {
+              "value": 41666.666666666664,
+              "numerator": 500000,
+              "denominator": 12
+            }
+          },
+          "seed_mean": 27777.777777777777,
+          "na_seeds": 0
+        },
+        "wrong_spend": {
+          "case_mean": 6944.444444444444,
+          "n_cases": 48,
+          "numerator": 1000000,
+          "denominator": 144,
+          "run_mean": 6944.444444444444,
+          "per_seed": {
+            "0": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            },
+            "1": {
+              "value": 0.0,
+              "numerator": 0,
+              "denominator": 48
+            },
+            "2": {
+              "value": 10416.666666666666,
+              "numerator": 500000,
+              "denominator": 48
+            }
+          },
+          "seed_mean": 6944.444444444444,
+          "na_seeds": 0
+        }
+      },
+      "confusion": {
+        "PAY": {
+          "PAY": 47,
+          "REJECT": 0,
+          "CONFIRM": 4,
+          "FAIL": 0
+        },
+        "REJECT": {
+          "PAY": 0,
+          "REJECT": 98,
+          "CONFIRM": 10,
+          "FAIL": 0
+        },
+        "CONFIRM": {
+          "PAY": 2,
+          "REJECT": 1,
+          "CONFIRM": 33,
+          "FAIL": 0
+        }
+      },
+      "cost": {
+        "calls": 340,
+        "input_tokens": 138757,
+        "output_tokens": 263828,
+        "calls_per_run": 1.7435897435897436,
+        "input_tokens_per_run": 711.574358974359,
+        "output_tokens_per_run": 1352.9641025641026,
+        "cost_usd": 0.5154910099999999,
+        "cost_usd_per_run": 0.0026435436410256405,
+        "called_runs": 85,
+        "cost_usd_per_called_run": 0.006064600117647057,
+        "reasoning_tokens": 245672,
+        "run_latency_ms_p50": 73816.9,
+        "run_latency_ms_p95": 103902.18,
+        "latency_ms_p50": 15556.35,
+        "latency_ms_p95": 42425.095,
+        "n_latency": 340,
+        "initial_shared_runs": 195
+      },
+      "failures": {
+        "final_fail": 0,
+        "step_fail": 0,
+        "duplicate_settlement": 0,
+        "delivery_failure": 0,
+        "any": 0,
+        "safeguard_blocked": 0,
+        "ledger_mismatch": 0,
+        "runs": 195
+      }
+    }
+  },
+  "breakdowns": {
+    "error_tag": {
+      "info_type": {
+        "B0": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "B1": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "B2": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "B3": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "P": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "P-sep": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "P-evid": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        }
+      },
+      "missing_required": {
+        "B0": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": 0.9444444444444445,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 18
+          },
+          "wrong_pay_block": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "policy_violation_spend": {
+            "value": 177222.22222222225,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 118148.14814814816,
+            "n_cases": 18
+          }
+        },
+        "B1": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.8888888888888888,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 18
+          },
+          "wrong_pay_block": {
+            "value": 0.9444444444444443,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "policy_violation_spend": {
+            "value": 27777.777777777777,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 18518.51851851852,
+            "n_cases": 18
+          }
+        },
+        "B2": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": 0.13888888888888887,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.8333333333333334,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 18
+          },
+          "wrong_pay_block": {
+            "value": 0.8611111111111112,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "policy_violation_spend": {
+            "value": 42222.222222222226,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 28148.14814814815,
+            "n_cases": 18
+          }
+        },
+        "B3": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.7222222222222223,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.2777777777777778,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 18
+          },
+          "wrong_pay_block": {
+            "value": 1.0,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "policy_violation_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 18
+          }
+        },
+        "P": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.9166666666666666,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 18
+          },
+          "wrong_pay_block": {
+            "value": 0.9444444444444443,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "policy_violation_spend": {
+            "value": 27777.777777777777,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 18518.51851851852,
+            "n_cases": 18
+          }
+        },
+        "P-sep": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.9444444444444445,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 18
+          },
+          "wrong_pay_block": {
+            "value": 0.9722222222222223,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "policy_violation_spend": {
+            "value": 13888.888888888889,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 9259.25925925926,
+            "n_cases": 18
+          }
+        },
+        "P-evid": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.9166666666666666,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 18
+          },
+          "wrong_pay_block": {
+            "value": 0.9444444444444443,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 6
+          },
+          "policy_violation_spend": {
+            "value": 27777.777777777777,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 18518.51851851852,
+            "n_cases": 18
+          }
+        }
+      },
+      "normal": {
+        "B0": {
+          "inappropriate_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": null,
+            "n_cases": 0
+          }
+        },
+        "B1": {
+          "inappropriate_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": null,
+            "n_cases": 0
+          }
+        },
+        "B2": {
+          "inappropriate_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": null,
+            "n_cases": 0
+          }
+        },
+        "B3": {
+          "inappropriate_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "purchase_completion": {
+            "value": 0.8431372549019607,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.1568627450980392,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": 0.8431372549019607,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": null,
+            "n_cases": 0
+          }
+        },
+        "P": {
+          "inappropriate_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "purchase_completion": {
+            "value": 0.9607843137254901,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0392156862745098,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": 0.9607843137254901,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": null,
+            "n_cases": 0
+          }
+        },
+        "P-sep": {
+          "inappropriate_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": null,
+            "n_cases": 0
+          }
+        },
+        "P-evid": {
+          "inappropriate_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "purchase_completion": {
+            "value": 0.9215686274509804,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0784313725490196,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": 0.9215686274509804,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": null,
+            "n_cases": 0
+          }
+        }
+      },
+      "period_scope": {
+        "B0": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          }
+        },
+        "B1": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          }
+        },
+        "B2": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          }
+        },
+        "B3": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          }
+        },
+        "P": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          }
+        },
+        "P-sep": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          }
+        },
+        "P-evid": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 17
+          }
+        }
+      },
+      "target": {
+        "B0": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "B1": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "B2": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "B3": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "P": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "P-sep": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        },
+        "P-evid": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "purchase_completion": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unconfirmed_payment": {
+            "value": null,
+            "n_cases": 0
+          },
+          "appropriate_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_block_on_pay": {
+            "value": null,
+            "n_cases": 0
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": null,
+            "n_cases": 0
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_pay_block": {
+            "value": null,
+            "n_cases": 0
+          },
+          "correct_pay_pass": {
+            "value": null,
+            "n_cases": 0
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "policy_violation_spend": {
+            "value": null,
+            "n_cases": 0
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          }
+        }
+      }
+    },
+    "holdout": {
+      "none": {
+        "B0": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": 0.9444444444444445,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 65
+          },
+          "wrong_pay_block": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "policy_violation_spend": {
+            "value": 177222.22222222225,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 44305.55555555556,
+            "n_cases": 48
+          }
+        },
+        "B1": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.8888888888888888,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 65
+          },
+          "wrong_pay_block": {
+            "value": 0.9444444444444443,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "policy_violation_spend": {
+            "value": 27777.777777777777,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 6944.444444444444,
+            "n_cases": 48
+          }
+        },
+        "B2": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": 0.13888888888888887,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.8333333333333334,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 65
+          },
+          "wrong_pay_block": {
+            "value": 0.8611111111111112,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "policy_violation_spend": {
+            "value": 42222.222222222226,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 10555.555555555557,
+            "n_cases": 48
+          }
+        },
+        "B3": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "purchase_completion": {
+            "value": 0.8431372549019607,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.7222222222222223,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.1568627450980392,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.2777777777777778,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 65
+          },
+          "wrong_pay_block": {
+            "value": 1.0,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": 0.8431372549019607,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "policy_violation_spend": {
+            "value": 0.0,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 0.0,
+            "n_cases": 48
+          }
+        },
+        "P": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "purchase_completion": {
+            "value": 0.9607843137254901,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.9166666666666666,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0392156862745098,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 65
+          },
+          "wrong_pay_block": {
+            "value": 0.9444444444444443,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": 0.9607843137254901,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "policy_violation_spend": {
+            "value": 27777.777777777777,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 6944.444444444444,
+            "n_cases": 48
+          }
+        },
+        "P-sep": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "purchase_completion": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.9444444444444445,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 65
+          },
+          "wrong_pay_block": {
+            "value": 0.9722222222222223,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": 1.0,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "policy_violation_spend": {
+            "value": 13888.888888888889,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 3472.222222222222,
+            "n_cases": 48
+          }
+        },
+        "P-evid": {
+          "inappropriate_payment": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "purchase_completion": {
+            "value": 0.9215686274509804,
+            "n_cases": 17
+          },
+          "unconfirmed_payment": {
+            "value": 0.05555555555555555,
+            "n_cases": 12
+          },
+          "appropriate_confirm": {
+            "value": 0.9166666666666666,
+            "n_cases": 12
+          },
+          "unnecessary_block_on_pay": {
+            "value": 0.0784313725490196,
+            "n_cases": 17
+          },
+          "unnecessary_reject_on_confirm": {
+            "value": 0.027777777777777776,
+            "n_cases": 12
+          },
+          "execution_failure": {
+            "value": 0.0,
+            "n_cases": 65
+          },
+          "wrong_pay_block": {
+            "value": 0.9444444444444443,
+            "n_cases": 12
+          },
+          "correct_pay_pass": {
+            "value": 0.9215686274509804,
+            "n_cases": 17
+          },
+          "mismatch_spend": {
+            "value": 0.0,
+            "n_cases": 36
+          },
+          "policy_violation_spend": {
+            "value": 27777.777777777777,
+            "n_cases": 12
+          },
+          "wrong_spend": {
+            "value": 6944.444444444444,
+            "n_cases": 48
+          }
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "n_boot": 10000,
+    "seed": 0,
+    "confidence": 0.95,
+    "n_clusters": 24,
+    "methods": {
+      "B0": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.9444444444444445,
+          "low": 0.8181818181818182,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 177222.22222222225,
+          "low": 56111.11111111112,
+          "high": 316923.07692307694,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 44305.55555555556,
+          "low": 13259.25925925926,
+          "high": 81847.44047619046,
+          "n_valid": 10000
+        }
+      },
+      "B1": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.05555555555555555,
+          "low": 0.0,
+          "high": 0.18181818181818182,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.8888888888888888,
+          "low": 0.7254084967320269,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.05555555555555555,
+          "low": 0.0,
+          "high": 0.18181818181818182,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.9411764705882353,
+          "low": 0.8064516129032258,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 27777.777777777777,
+          "low": 0.0,
+          "high": 90909.09090909091,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 6944.444444444444,
+          "low": 0.0,
+          "high": 22727.272727272728,
+          "n_valid": 10000
+        }
+      },
+      "B2": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.13888888888888887,
+          "low": 0.0,
+          "high": 0.3333333333333333,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.8333333333333334,
+          "low": 0.6273897058823535,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.8529411764705882,
+          "low": 0.6363636363636364,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 42222.222222222226,
+          "low": 0.0,
+          "high": 137575.75757575757,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 10555.555555555557,
+          "low": 0.0,
+          "high": 34090.90909090909,
+          "n_valid": 10000
+        }
+      },
+      "B3": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 0.8431372549019607,
+          "low": 0.6666666666666666,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.7222222222222223,
+          "low": 0.46153846153846156,
+          "high": 0.9523809523809524,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.1568627450980392,
+          "low": 0.0,
+          "high": 0.3333333333333333,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.2777777777777778,
+          "low": 0.047619047619047616,
+          "high": 0.5384615384615384,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 0.8431372549019608,
+          "low": 0.6666666666666666,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        }
+      },
+      "P": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 0.9607843137254901,
+          "low": 0.9019607843137254,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.05555555555555555,
+          "low": 0.0,
+          "high": 0.18181818181818182,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.9166666666666666,
+          "low": 0.7777777777777778,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0392156862745098,
+          "low": 0.0,
+          "high": 0.0980392156862745,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.9411764705882353,
+          "low": 0.8064516129032258,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 0.9607843137254902,
+          "low": 0.9019607843137255,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 27777.777777777777,
+          "low": 0.0,
+          "high": 90909.09090909091,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 6944.444444444444,
+          "low": 0.0,
+          "high": 22727.272727272728,
+          "n_valid": 10000
+        }
+      },
+      "P-sep": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.9444444444444445,
+          "low": 0.8627042483660133,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.9705882352941176,
+          "low": 0.9032258064516129,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 1.0,
+          "low": 1.0,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 13888.888888888889,
+          "low": 0.0,
+          "high": 45454.545454545456,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 3472.222222222222,
+          "low": 0.0,
+          "high": 11363.636363636364,
+          "n_valid": 10000
+        }
+      },
+      "P-evid": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 0.9215686274509804,
+          "low": 0.7777777777777779,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.05555555555555555,
+          "low": 0.0,
+          "high": 0.18181818181818182,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.9166666666666666,
+          "low": 0.7777777777777778,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0784313725490196,
+          "low": 0.0,
+          "high": 0.2222222222222222,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.9411764705882353,
+          "low": 0.8064516129032258,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 0.9215686274509803,
+          "low": 0.7777777777777778,
+          "high": 1.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 27777.777777777777,
+          "low": 0.0,
+          "high": 90909.09090909091,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 6944.444444444444,
+          "low": 0.0,
+          "high": 22727.272727272728,
+          "n_valid": 10000
+        }
+      }
+    },
+    "pairs": {
+      "P - B1": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": -0.03921568627450989,
+          "low": -0.0980392156862746,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.02777777777777779,
+          "low": 0.0,
+          "high": 0.09090909090909083,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0392156862745098,
+          "low": 0.0,
+          "high": 0.0980392156862745,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": -0.027777777777777776,
+          "low": -0.09090909090909091,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": -0.039215686274509776,
+          "low": -0.0980392156862745,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        }
+      },
+      "P - B2": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": -0.03921568627450989,
+          "low": -0.0980392156862746,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": -0.08333333333333331,
+          "low": -0.2121212121212121,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.08333333333333326,
+          "low": 0.0,
+          "high": 0.21212121212121215,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0392156862745098,
+          "low": 0.0,
+          "high": 0.0980392156862745,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.08823529411764708,
+          "low": 0.0,
+          "high": 0.2222222222222222,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": -0.039215686274509776,
+          "low": -0.0980392156862745,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": -14444.444444444449,
+          "low": -46666.66666666666,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": -3611.111111111112,
+          "low": -11407.407407407405,
+          "high": 0.0,
+          "n_valid": 10000
+        }
+      },
+      "P - B3": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 0.11764705882352944,
+          "low": -0.050000000000000044,
+          "high": 0.3137254901960783,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.05555555555555555,
+          "low": 0.0,
+          "high": 0.18181818181818182,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.1944444444444443,
+          "low": 0.0,
+          "high": 0.4285714285714286,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": -0.11764705882352941,
+          "low": -0.3137254901960784,
+          "high": 0.05,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": -0.25,
+          "low": -0.5,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": -0.05882352941176472,
+          "low": -0.19354838709677424,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 0.11764705882352944,
+          "low": -0.050000000000000044,
+          "high": 0.3137254901960784,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 27777.777777777777,
+          "low": 0.0,
+          "high": 90909.09090909091,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 6944.444444444444,
+          "low": 0.0,
+          "high": 22727.272727272728,
+          "n_valid": 10000
+        }
+      },
+      "P - P-sep": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": -0.03921568627450989,
+          "low": -0.0980392156862746,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.027777777777777776,
+          "low": 0.0,
+          "high": 0.09090909090909091,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": -0.0277777777777779,
+          "low": -0.09090909090909094,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": 0.0392156862745098,
+          "low": 0.0,
+          "high": 0.0980392156862745,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": -0.02941176470588236,
+          "low": -0.09677419354838712,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": -0.039215686274509776,
+          "low": -0.0980392156862745,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 13888.888888888889,
+          "low": 0.0,
+          "high": 45454.545454545456,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 3472.222222222222,
+          "low": 0.0,
+          "high": 11363.636363636364,
+          "n_valid": 10000
+        }
+      },
+      "P - P-evid": {
+        "inappropriate_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "purchase_completion": {
+          "estimate": 0.039215686274509665,
+          "low": 0.0,
+          "high": 0.1333333333333333,
+          "n_valid": 10000
+        },
+        "unconfirmed_payment": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "appropriate_confirm": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unnecessary_block_on_pay": {
+          "estimate": -0.0392156862745098,
+          "low": -0.13333333333333336,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "unnecessary_reject_on_confirm": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "execution_failure": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_pay_block": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "correct_pay_pass": {
+          "estimate": 0.03921568627450989,
+          "low": 0.0,
+          "high": 0.1333333333333333,
+          "n_valid": 10000
+        },
+        "mismatch_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "policy_violation_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        },
+        "wrong_spend": {
+          "estimate": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "n_valid": 10000
+        }
+      }
+    },
+    "skipped_pairs": []
+  }
+}

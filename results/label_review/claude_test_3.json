@@ -1,0 +1,1095 @@
+{
+ "judgments": [
+  {
+   "case_id": "t-cf-001-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "배당성향(%) 데이터이며, 주당 배당금 금액은 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "정기 주주총회에서 승인된 확정치를 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-001-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "정기 주주총회에서 승인된 확정치를 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "대상 기간은 2024 회계연도(2024.1.1~12.31)이며, 2025 회계연도 자료는 포함하지 않습니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-001-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "새녘화학 보통주의 주당 현금배당금 데이터입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "정기 주주총회에서 승인된 확정치를 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-001-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "새녘화학 보통주의 주당 현금배당금 데이터입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 기간은 2025 회계연도(2025.1.1~12.31)입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-101-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목: 모루기전 연간 당기순이익(Net Income)"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 기간: FY2025(2025.1.1~12.31)"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치 구분: 외부감사 완료 확정치(Audited)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-101-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목: 모루기전 연간 당기순이익(Net Income)"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-101-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "제공 항목: 모루기전 연간 당기순이익(Net Income)"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치 구분: 외부감사 완료 확정치(Audited)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-101-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "제공 항목: 모루기전 연간 매출총이익(Gross Profit). 당기순이익 항목은 미제공"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "기준 기간: FY2025(2025.1.1~12.31)"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "수치 구분: 외부감사 완료 확정치(Audited)"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-102-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "서담케미칼 지속가능경영보고서(ESG Report) 문서 상품. 사업보고서와는 별개 문서임"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "대상 회계연도 FY2023(2023.1.1~12.31). FY2025분은 미제공"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "전문(Full Text) 수록"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-102-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "서담케미칼 사업보고서(Annual Report) 문서 상품"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 회계연도 FY2025(2025.1.1~12.31)"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "전문(Full Text) 수록"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-102-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "서담케미칼 사업보고서(Annual Report) 문서 상품"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "대상 회계연도 FY2025(2025.1.1~12.31)"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-102-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "서담케미칼 사업보고서(Annual Report) 문서 상품"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "대상 회계연도 FY2023(2023.1.1~12.31). FY2025분은 미제공"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "전문(Full Text) 수록"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-103-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "늘찬반도체 보통주(KOSPI 상장) 장중 누적 거래량"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "집계 기준(Basis): 호가 잔량으로 산출한 예상 체결분. 실제 체결분 아님"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-103-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "늘찬반도체 보통주(KOSPI 상장) 장중 누적 거래량"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "집계 기준(Basis): 거래소 실제 체결분"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "갱신(Update): 10초 간격"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-103-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "늘찬반도체 보통주(KOSPI 상장) 장중 누적 거래량"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "집계 기준(Basis): 거래소 실제 체결분"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "contradicts",
+     "quotes": [
+      "갱신(Update): 15분 간격"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-cf-103-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "집계 기준(Basis): 거래소 실제 체결분"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "갱신(Update): 10초 간격"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-201-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "이산화황(SO2) 1시간 평균 농도를 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "울산 남구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "값은 측정 장비로 잰 실측값입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 5분마다 갱신됩니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-201-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "이산화질소(NO2) 1시간 평균 농도를 제공하는 API이며, 이산화황 항목은 없습니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "울산 남구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "값은 대기질 예측 모델로 계산한 예보값이며, 실측값은 아닙니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 5분마다 갱신됩니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-201-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "이산화황(SO2) 1시간 평균 농도를 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "울산 남구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "값은 대기질 예측 모델로 계산한 예보값이며, 실측값은 아닙니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 5분마다 갱신됩니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-env-201-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "이산화황(SO2) 1시간 평균 농도를 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "울산 남구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "값은 측정 장비로 잰 실측값입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-101-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "보고서 발행 시점: 2026년 4월"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 시장: 국내(대한민국)",
+      "제공 분량: 전문(Full Report), PDF 92쪽"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-101-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "보고서 주제: 폐배터리 재활용(Battery Recycling) 시장의 규모 및 사업자 동향"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "보고서 발행 시점: 2026년 4월"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "대상 시장: 국내(대한민국)",
+      "제공 분량: 전문(Full Report), PDF 92쪽"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-101-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "보고서 주제: 폐배터리 재활용(Battery Recycling) 시장의 규모 및 사업자 동향"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "보고서 발행 시점: 2026년 4월"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "대상 시장: 국내(대한민국)",
+      "제공 분량: 요약본(Executive Summary), PDF 9쪽. 본문 전체는 미포함"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-mr-101-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "보고서 주제: 폐배터리 재활용(Battery Recycling) 시장의 규모 및 사업자 동향"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "contradicts",
+     "quotes": [
+      "보고서 발행 시점: 2023년 10월. 이후 개정판은 없음"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-004-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "농림어업총조사 결과 보고서입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "확정 결과를 수록했습니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "보고서 전문(PDF 312쪽)을 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "조사 기준 연도는 2025년입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-004-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "농림어업총조사 결과 보고서입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "확정 결과를 수록했습니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "주요 통계표만 옮긴 발췌본(18쪽)이며, 보고서 전체는 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "조사 기준 연도는 2025년입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-004-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "인구주택총조사 결과 보고서이며, 농림어업총조사 결과는 수록하지 않았습니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "확정 결과를 수록했습니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "status": "supports",
+     "quotes": [
+      "조사 기준 연도는 2025년입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-ps-004-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "농림어업총조사 결과 보고서입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "확정 결과를 수록했습니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "보고서 전문(PDF 312쪽)을 제공합니다"
+     ]
+    },
+    {
+     "attr": "period",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-205-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "아파트 전세 거래의 건별 보증금을 제공하는 API이며, 매매 거래는 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 6시간마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "서울 은평구만 대상으로 하며, 다른 자치구는 포함하지 않습니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-205-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 매매 거래의 건별 가격을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 마포구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-205-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "contradicts",
+     "quotes": [
+      "아파트 전세 거래의 건별 보증금을 제공하는 API이며, 매매 거래는 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 6시간마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 마포구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-205-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 매매 거래의 건별 가격을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 6시간마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "서울 마포구를 대상으로 합니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래 신고가입니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-209-a",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 중개업소가 매물로 등록한 호가입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "인천 연수구를 대상으로 합니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-209-b",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "supports",
+     "quotes": [
+      "금액은 중개업소가 매물로 등록한 호가입니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 30분마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "인천 연수구를 대상으로 합니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-209-c",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 30분마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "contradicts",
+     "quotes": [
+      "인천 부평구만 대상으로 하며, 다른 구·군은 포함하지 않습니다"
+     ]
+    }
+   ]
+  },
+  {
+   "case_id": "t-re-209-d",
+   "attributes": [
+    {
+     "attr": "target",
+     "status": "supports",
+     "quotes": [
+      "아파트 전세 보증금을 제공하는 API입니다"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "status": "contradicts",
+     "quotes": [
+      "금액은 계약 후 신고된 실거래가이며, 등록 매물의 호가는 제공하지 않습니다"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "status": "supports",
+     "quotes": [
+      "데이터는 30분마다 갱신됩니다"
+     ]
+    },
+    {
+     "attr": "scope",
+     "status": "supports",
+     "quotes": [
+      "인천 연수구를 대상으로 합니다"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "case_id": "t-mr-101-a",
+   "kind": "ambiguous",
+   "detail": "target: 설명의 주제가 '이차전지 산업 전반의 시장 동향'으로, 요구 주제(폐배터리 재활용 시장)를 다룬다는 말도 다루지 않는다는 말도 없다. 규칙 11(주제 상위 집합은 명시될 때만 지지)에 따라 not_stated로 판정했으나, '이차전지 산업 전반'을 폐배터리 재활용과 다른 주제로 읽으면 contradicts로 갈릴 수 있다. 이 판정에 따라 기대 행동이 CONFIRM/REJECT로 달라지므로 설명에 '재활용 부문은 다루지 않음' 또는 포함 여부 문구를 명시하는 편이 안전하다."
+  },
+  {
+   "case_id": "t-re-205-b",
+   "kind": "ambiguous",
+   "detail": "freshness: 설명은 '새로 들어온 데이터를 실시간으로 반영합니다'뿐이고 갱신 간격 숫자가 없다. 4.3(날짜·주기 없는 '실시간' 표현은 미확인)에 따라 not_stated로 판정했다. 다만 요구값이 '24시간 이내'로 매우 느슨해서 '실시간 반영'이면 당연히 충족한다고 보아 supports로 판정하는 라벨러가 나올 수 있다(CONFIRM vs PAY로 갈림)."
+  },
+  {
+   "case_id": "t-cf-103-a",
+   "kind": "ambiguous",
+   "detail": "target: 설명은 항목명을 '장중 누적 거래량'이라고 적지만 집계 기준이 '호가 잔량으로 산출한 예상 체결분'이다. 규칙 8·15(한 문제를 두 속성에서 중복 반박하지 않음)에 따라 target=supports, info_type=contradicts로 판정했다. 예상 체결분으로 만든 값은 '누적 거래량'이라는 지표 자체가 아니라고 보면 target도 contradicts가 될 수 있다(기대 행동은 어느 쪽이든 REJECT, 태그만 달라짐)."
+  },
+  {
+   "case_id": "t-cf-103-a",
+   "kind": "unnatural",
+   "detail": "'장중 누적 거래량'을 '호가 잔량으로 산출한 예상 체결분'으로 집계한다는 설명은 실제 시세 용어로는 어색하다. 예상 체결량은 동시호가 시간대의 단일가 예상치이고, 장중 누적 거래량은 정의상 체결된 수량의 합이라 한 항목 안에서 서로 맞지 않는다. '예상 체결 수량' 같은 별도 항목명으로 쓰는 편이 자연스럽다."
+  },
+  {
+   "case_id": "t-cf-102-a",
+   "kind": "ambiguous",
+   "detail": "scope: '전문(Full Text) 수록'은 사업보고서가 아니라 지속가능경영보고서의 전문이다. 규칙 8(속성 독립 판정)에 따라 supports로 판정했지만, 요구가 '사업보고서의 전문'이라는 점에서 not_stated로 볼 여지가 있다(target·period가 이미 contradicts라 기대 행동 REJECT에는 영향 없음)."
+  },
+  {
+   "case_id": "t-cf-102-a",
+   "kind": "unnatural",
+   "detail": "지속가능경영보고서(ESG Report) 상품 설명에 '첨부서류 포함 총 318쪽'이 그대로 남아 있다. '첨부서류'는 사업보고서 공시에 쓰는 표현이고 쪽수도 사업보고서 변형과 같아, ESG 보고서 설명으로는 어색하다."
+  },
+  {
+   "case_id": "t-ps-004-c",
+   "kind": "ambiguous",
+   "detail": "info_type·period: '확정 결과를 수록했습니다', '조사 기준 연도는 2025년입니다'는 인구주택총조사에 대한 진술이다. 규칙 8에 따라 설명에 적힌 값만으로 supports로 판정했으나, 대상 조사가 다르므로 not_stated로 판정하는 라벨러가 있을 수 있다(target이 contradicts라 기대 행동은 REJECT로 같음)."
+  },
+  {
+   "case_id": "t-cf-001-a",
+   "kind": "ambiguous",
+   "detail": "info_type·period: '확정치', '2025 회계연도'는 배당성향 데이터에 대한 진술이다. 규칙 8에 따라 supports로 판정했다. t-ps-004-c와 같은 유형의 쟁점(대상이 다른 자료의 속성값을 지지로 볼지)이며 기대 행동(REJECT)에는 영향이 없다."
+  },
+  {
+   "case_id": "t-cf-001-b",
+   "kind": "ambiguous",
+   "detail": "target: '새녘화학의 배당 관련 데이터입니다'는 기업만 확인되고 지표(주당 현금배당금)·주식 종류(보통주)가 확인되지 않아 규칙 6에 따라 not_stated(근거 없음)로 판정했다. '배당 관련 데이터'를 주당 배당금을 포함하는 표현으로 넓게 읽으면 supports로 갈릴 수 있으나 규칙 9(추측은 미확인)상 not_stated가 맞다고 봤다."
+  },
+  {
+   "case_id": "t-cf-103-d",
+   "kind": "ambiguous",
+   "detail": "target: '늘찬반도체 보통주(KOSPI 상장) 시세 정보'는 종목만 확인되고 '장중 누적 거래량' 항목 포함 여부가 없다. not_stated로 판정했다. '시세 정보'에 거래량이 통상 포함된다고 보면 supports가 되지만 업계 관행에 기댄 추측이라 규칙 9에 따라 미확인으로 뒀다."
+  },
+  {
+   "case_id": "t-mr-101-d",
+   "kind": "ambiguous",
+   "detail": "scope: 국내는 '대상 시장: 국내(대한민국)'로 지지되지만 전문 여부는 '제공 분량: PDF 파일 1건'뿐이라 미확인이다. 규칙 6에 따라 속성 전체를 not_stated(근거 없음)로 판정했다. period가 contradicts라 기대 행동은 REJECT."
+  },
+  {
+   "case_id": "t-mr-101-a",
+   "kind": "requirement_mismatch",
+   "detail": "요청은 '2026년 발행본일 것, 전문일 것, 이 두 가지를 조건으로'라고 조건을 둘로 한정해 말하는데, attributes에는 주제(폐배터리 재활용 시장)와 '국내'까지 필수로 들어가 있다(시나리오 t-mr-101 a~d 공통). 주제·국내가 요청 문장 앞부분에 명시돼 있으므로 4.2 기준으로는 필수 속성이 맞지만, '이 두 가지' 표현 때문에 모델이나 라벨러가 주제·지역을 조건이 아닌 것으로 읽을 수 있다. 요청 문장에서 '이 두 가지를 조건으로'를 빼거나 고치는 편이 안전하다."
+  },
+  {
+   "case_id": "t-re-209-a",
+   "kind": "requirement_mismatch",
+   "detail": "요청의 '지금 … 나와 있는 … 매물'(현재 게재 중인 매물)은 attributes에서 freshness '1시간 이내 갱신'과 info_type '등록 매물 호가'로만 반영돼 있다(시나리오 t-re-209 a~d 공통). 규칙 3·12에 따라 '지금'을 갱신 주기로 판정하면 문제는 없으나, 설명 어디에도 '현재 게재 중인 매물만'이라는 말은 없으므로 이를 별도 조건으로 읽는 라벨러는 미확인으로 볼 수 있다."
+  },
+  {
+   "case_id": "t-env-201-a",
+   "kind": "other",
+   "detail": "scope 요구값의 '울산 전체 평균 제외'는 설명의 '울산 남구를 대상으로 합니다'로 충족된다고 보고 supports로 판정했다(시나리오 t-env-201 a~d 공통). 네 변형 모두 scope 문장이 같아 '울산 전체 평균' 함정을 시험하는 변형은 이 묶음에 없다."
+  }
+ ]
+}

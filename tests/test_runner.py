@@ -171,7 +171,7 @@ class CheckerHookTest(unittest.TestCase):
 
     def test_unknown_method_raises(self):
         with self.assertRaises(KeyError):
-            decide.get_checker("B1")
+            decide.get_checker("NOPE")
 
     def test_b0_cannot_register(self):
         with self.assertRaises(ValueError):

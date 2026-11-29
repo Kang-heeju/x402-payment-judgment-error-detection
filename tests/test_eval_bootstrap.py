@@ -105,5 +105,13 @@ class BootstrapTest(unittest.TestCase):
             bootstrap.cluster_bootstrap({"P": {"rate": {"nope": 1.0}}}, CASE_CLUSTER, n_boot=5, seed=0)
 
 
+class RunWeightedTest(unittest.TestCase):
+    def test_tuple_scores_give_run_count_ratio(self):
+        """조건부 지표: 사례 A는 해당 실행 1회 중 1회 성공, B는 3회 중 0회 → 1/4 (사례 평균 1/2이 아님)."""
+        scores = {"P": {"wrong_pay_block": {"a": (1.0, 1), "b": (0.0, 3)}}}
+        result = bootstrap.cluster_bootstrap(scores, {"a": "s1", "b": "s2"}, n_boot=200, seed=0, pairs=[])
+        self.assertAlmostEqual(result["methods"]["P"]["wrong_pay_block"]["estimate"], 0.25)
+
+
 if __name__ == "__main__":
     unittest.main()
