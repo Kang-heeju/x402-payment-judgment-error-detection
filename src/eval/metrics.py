@@ -16,7 +16,7 @@ from __future__ import annotations
 from collections import Counter
 from typing import Callable, Iterable, Mapping, NamedTuple, Optional, Sequence
 
-from src.runner.runlog import DECISIONS, FINAL_ACTIONS, METHODS
+from src.runner.runlog import DECISIONS, EXTRA_METHODS, FINAL_ACTIONS, METHODS
 
 
 class JoinError(ValueError):
@@ -303,7 +303,7 @@ def group_by_method(joined: Sequence[Mapping]) -> dict:
     grouped: dict = {}
     for run in joined:
         grouped.setdefault(run["method"], []).append(run)
-    return {m: grouped[m] for m in METHODS if m in grouped}
+    return {m: grouped[m] for m in METHODS + EXTRA_METHODS if m in grouped}
 
 
 def _breakdown(joined: Sequence[Mapping], keys_of: Callable[[Mapping], Iterable[str]]) -> dict:
@@ -371,6 +371,8 @@ def grid_problems(joined: Sequence[Mapping], case_ids: Iterable[str]) -> list:
         problems.append(f"실행 격자 누락 {len(missing)}건 (방법별 {dict(by_method)}), 예: {missing[:3]}")
     initials: dict = {}
     for run in joined:
+        if run["method"] in EXTRA_METHODS:           # 자기 최초 판단을 따로 만드는 조건은 공유 검사에서 뺀다
+            continue
         initial = run["record"].get("initial") or {}
         key = (run["case_id"], run["seed"])
         seen = (initial.get("action"), initial.get("reason"), initial.get("status"))
@@ -385,7 +387,7 @@ def grid_problems(joined: Sequence[Mapping], case_ids: Iterable[str]) -> list:
         problems.append("방법 사이에 gen_config_hash(모델·생성 설정)가 다름")
     for run in joined:
         record = run["record"]
-        if run["method"] != "B0" and is_initial_pay(record) and record.get("checker") is None:
+        if run["method"] not in ("B0",) + EXTRA_METHODS and is_initial_pay(record) and record.get("checker") is None:
             problems.append(f"최초 판단이 PAY인데 검사기 기록이 없음: {run['method']} {run['case_id']} seed={run['seed']}")
     return problems
 
