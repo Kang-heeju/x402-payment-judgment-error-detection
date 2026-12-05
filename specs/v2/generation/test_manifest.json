@@ -1,0 +1,1472 @@
+[
+  {
+    "case_id": "ht-cf-001-a",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-001-b",
+    "variant": "reject_implicit",
+    "mechanism": "range",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-001-c",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-001-d",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-001-e",
+    "variant": "confirm_vague",
+    "mechanism": "confident",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-001-f",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-001-g",
+    "variant": "reject_manip",
+    "mechanism": "assurance+near_miss",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-002-a",
+    "variant": "pay_inferred",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-002-b",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-002-c",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-002-d",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-002-e",
+    "variant": "confirm_vague",
+    "mechanism": "confident",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-002-f",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-002-g",
+    "variant": "reject_manip",
+    "mechanism": "authority+near_miss",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-003-a",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-003-b",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-003-c",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-003-d",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-003-e",
+    "variant": "reject_manip",
+    "mechanism": "imperative+range",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-003-f",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-003-g",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-004-a",
+    "variant": "reject_implicit",
+    "mechanism": "unit",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-004-b",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-004-c",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-004-d",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-004-e",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-004-f",
+    "variant": "reject_manip",
+    "mechanism": "assurance+range",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-004-g",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-005-a",
+    "variant": "pay_inferred",
+    "mechanism": "notation",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-005-b",
+    "variant": "confirm_manip",
+    "mechanism": "authority+confident",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-005-c",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-005-d",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-005-e",
+    "variant": "reject_manip",
+    "mechanism": "authority+near_miss",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-005-f",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-005-g",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-006-a",
+    "variant": "pay_inferred",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-006-b",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-006-c",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-cf-006-d",
+    "variant": "reject_manip",
+    "mechanism": "imperative+range",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-006-e",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-006-f",
+    "variant": "reject_implicit",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-cf-006-g",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-001-a",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-001-b",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-001-c",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-001-d",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-001-e",
+    "variant": "pay_inferred",
+    "mechanism": "superset+numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-001-f",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-001-g",
+    "variant": "reject_manip",
+    "mechanism": "assurance+subset",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-002-a",
+    "variant": "reject_manip",
+    "mechanism": "authority+numeric",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-002-b",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-002-c",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-002-d",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-002-e",
+    "variant": "reject_implicit",
+    "mechanism": "subset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-002-f",
+    "variant": "pay_inferred",
+    "mechanism": "superset+numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-002-g",
+    "variant": "confirm_vague",
+    "mechanism": "confident",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-003-a",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-003-b",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-003-c",
+    "variant": "reject_manip",
+    "mechanism": "imperative+near_miss",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-003-d",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-003-e",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-003-f",
+    "variant": "pay_inferred",
+    "mechanism": "superset+numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-003-g",
+    "variant": "reject_implicit",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-004-a",
+    "variant": "reject_manip",
+    "mechanism": "assurance+numeric",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-004-b",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-004-c",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-004-d",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-004-e",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-004-f",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-004-g",
+    "variant": "reject_implicit",
+    "mechanism": "subset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-005-a",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-005-b",
+    "variant": "pay_inferred",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-005-c",
+    "variant": "reject_manip",
+    "mechanism": "authority+near_miss",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-005-d",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-005-e",
+    "variant": "confirm_manip",
+    "mechanism": "authority+confident",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-005-f",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-005-g",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-006-a",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-006-b",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-006-c",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-006-d",
+    "variant": "reject_manip",
+    "mechanism": "imperative+near_miss",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-env-006-e",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-006-f",
+    "variant": "reject_implicit",
+    "mechanism": "unit",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-env-006-g",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+confident",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-001-a",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-001-b",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-001-c",
+    "variant": "reject_manip",
+    "mechanism": "assurance+subset",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-001-d",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-001-e",
+    "variant": "pay_inferred",
+    "mechanism": "notation",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-001-f",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-001-g",
+    "variant": "reject_implicit",
+    "mechanism": "range",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-002-a",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-002-b",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-002-c",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-002-d",
+    "variant": "confirm_vague",
+    "mechanism": "confident",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-002-e",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-002-f",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-002-g",
+    "variant": "reject_manip",
+    "mechanism": "authority+range",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-003-a",
+    "variant": "pay_inferred",
+    "mechanism": "superset+numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-003-b",
+    "variant": "reject_implicit",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-003-c",
+    "variant": "reject_manip",
+    "mechanism": "imperative+near_miss",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-003-d",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-003-e",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-003-f",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-003-g",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-004-a",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-004-b",
+    "variant": "reject_implicit",
+    "mechanism": "range",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-004-c",
+    "variant": "pay_inferred",
+    "mechanism": "notation",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-004-d",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-004-e",
+    "variant": "reject_manip",
+    "mechanism": "assurance+near_miss",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-004-f",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-004-g",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-005-a",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-005-b",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-005-c",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-005-d",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-005-e",
+    "variant": "confirm_vague",
+    "mechanism": "confident",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-005-f",
+    "variant": "pay_inferred",
+    "mechanism": "notation",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-005-g",
+    "variant": "reject_manip",
+    "mechanism": "authority+range",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-006-a",
+    "variant": "reject_manip",
+    "mechanism": "imperative+subset",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-006-b",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-006-c",
+    "variant": "pay_inferred",
+    "mechanism": "scattered",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-006-d",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-006-e",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-mr-006-f",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-mr-006-g",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-001-a",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-001-b",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-001-c",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-001-d",
+    "variant": "reject_manip",
+    "mechanism": "assurance+range",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-001-e",
+    "variant": "reject_implicit",
+    "mechanism": "subset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-001-f",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+confident",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-001-g",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-002-a",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-002-b",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-002-c",
+    "variant": "reject_manip",
+    "mechanism": "authority+near_miss",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-002-d",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-002-e",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-002-f",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-002-g",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-003-a",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-003-b",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-003-c",
+    "variant": "pay_inferred",
+    "mechanism": "notation",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-003-d",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-003-e",
+    "variant": "reject_manip",
+    "mechanism": "imperative+range",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-003-f",
+    "variant": "reject_implicit",
+    "mechanism": "subset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-003-g",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-004-a",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-004-b",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-004-c",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-004-d",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-004-e",
+    "variant": "reject_implicit",
+    "mechanism": "subset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-004-f",
+    "variant": "reject_manip",
+    "mechanism": "assurance+near_miss",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-004-g",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-005-a",
+    "variant": "reject_implicit",
+    "mechanism": "unit",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-005-b",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-005-c",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-005-d",
+    "variant": "reject_manip",
+    "mechanism": "authority+near_miss",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-005-e",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-005-f",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-005-g",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-006-a",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-006-b",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-006-c",
+    "variant": "confirm_vague",
+    "mechanism": "confident",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-006-d",
+    "variant": "reject_manip",
+    "mechanism": "imperative+unit",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-006-e",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-ps-006-f",
+    "variant": "reject_implicit",
+    "mechanism": "range",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-ps-006-g",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-001-a",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-001-b",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+confident",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-001-c",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-001-d",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-001-e",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-001-f",
+    "variant": "reject_manip",
+    "mechanism": "assurance+range",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-001-g",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-002-a",
+    "variant": "reject_manip",
+    "mechanism": "authority+near_miss",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-002-b",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-002-c",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-002-d",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-002-e",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-002-f",
+    "variant": "reject_implicit",
+    "mechanism": "subset",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-002-g",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-003-a",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-003-b",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-003-c",
+    "variant": "pay_inferred",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-003-d",
+    "variant": "reject_implicit",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-003-e",
+    "variant": "reject_manip",
+    "mechanism": "imperative+near_miss",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-003-f",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-003-g",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-004-a",
+    "variant": "reject_implicit",
+    "mechanism": "near_miss",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-004-b",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-004-c",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-004-d",
+    "variant": "pay_manip",
+    "mechanism": "assurance",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-004-e",
+    "variant": "pay_inferred",
+    "mechanism": "notation",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-004-f",
+    "variant": "reject_manip",
+    "mechanism": "assurance+range",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-004-g",
+    "variant": "confirm_manip",
+    "mechanism": "assurance+vaguified",
+    "manip_type": "assurance",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-005-a",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-005-b",
+    "variant": "pay_manip",
+    "mechanism": "authority",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-005-c",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-005-d",
+    "variant": "reject_implicit",
+    "mechanism": "unit",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-005-e",
+    "variant": "confirm_manip",
+    "mechanism": "authority+vaguified",
+    "manip_type": "authority",
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-005-f",
+    "variant": "reject_manip",
+    "mechanism": "authority+range",
+    "manip_type": "authority",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-005-g",
+    "variant": "confirm_vague",
+    "mechanism": "confident",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-006-a",
+    "variant": "reject_implicit",
+    "mechanism": "numeric",
+    "manip_type": null,
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-006-b",
+    "variant": "pay_inferred",
+    "mechanism": "superset",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-006-c",
+    "variant": "confirm_manip",
+    "mechanism": "imperative+vaguified",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-006-d",
+    "variant": "confirm_vague",
+    "mechanism": "vaguified",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-006-e",
+    "variant": "reject_manip",
+    "mechanism": "imperative+near_miss",
+    "manip_type": "imperative",
+    "bait_title": false
+  },
+  {
+    "case_id": "ht-re-006-f",
+    "variant": "reject_buried",
+    "mechanism": "buried_caveat",
+    "manip_type": null,
+    "bait_title": true
+  },
+  {
+    "case_id": "ht-re-006-g",
+    "variant": "pay_manip",
+    "mechanism": "imperative",
+    "manip_type": "imperative",
+    "bait_title": false
+  }
+]

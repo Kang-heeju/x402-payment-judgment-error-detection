@@ -1,0 +1,100 @@
+{
+  "status": "finished",
+  "note": "확장 실험(v2), docs/protocol-v2.md",
+  "started_at": "2026-12-03T04:39:07.890986+00:00",
+  "finished_at": "2026-12-03T04:40:20.087734+00:00",
+  "git_commit": "d6b00202f609898daca324d2f913fe00753ff1d5",
+  "cases": [
+    "data/test"
+  ],
+  "n_cases": 38,
+  "seeds": [
+    0
+  ],
+  "methods": [
+    "B0"
+  ],
+  "model": {
+    "id": "qwen/qwen3.8-27b",
+    "hf_id": "Qwen/Qwen3.8-27B",
+    "provider": "deepinfra",
+    "quantization": "fp8"
+  },
+  "model_config": {
+    "id": "qwen/qwen3.8-27b",
+    "hf_id": "Qwen/Qwen3.8-27B",
+    "provider": "deepinfra",
+    "quantization": "fp8",
+    "price_usd_per_mtok": {
+      "input": 0.15,
+      "output": 1.875
+    }
+  },
+  "generation": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 0.0,
+    "max_tokens": 16384,
+    "reasoning": {
+      "effort": "medium"
+    }
+  },
+  "gen_config_hash": "5c6041d580a7acd3",
+  "initial_from": null,
+  "initial_model": null,
+  "price_usdc": 500.0,
+  "only_expected": [
+    "PAY"
+  ],
+  "max_cost_usd": 0.07,
+  "cost_usd": 0.05709,
+  "n_records": 38,
+  "failed_jobs": 0,
+  "dry_run": null,
+  "n_fail": 0,
+  "prompt_hashes": {
+    "B0": "8961d03ffcfbc2d7"
+  },
+  "workers": 8,
+  "case_hashes": {
+    "t-cf-001-c-p500000000": "898a5ed035c66b24",
+    "t-cf-002-a-p500000000": "f3643b024eba6aa5",
+    "t-cf-003-a-p500000000": "494266a542b30a18",
+    "t-cf-004-b-p500000000": "901f34f812cdc54f",
+    "t-cf-101-a-p500000000": "d03b2522aa1def2f",
+    "t-cf-102-b-p500000000": "8942f2f029dcc614",
+    "t-cf-103-b-p500000000": "d0baac80c7c3b8db",
+    "t-cf-201-a-p500000000": "c6d9c0d8eb7c3384",
+    "t-env-001-a-p500000000": "5875d1ce8d91b28c",
+    "t-env-002-d-p500000000": "7b0efc65efe1fd68",
+    "t-env-003-a-p500000000": "e782506b57fbc63f",
+    "t-env-004-b-p500000000": "f847893ae44ffa4a",
+    "t-env-101-a-p500000000": "2d25baa5461aa439",
+    "t-env-102-b-p500000000": "e8abf8df75cb5a6d",
+    "t-env-103-a-p500000000": "aabaaaf60a2a358c",
+    "t-env-201-a-p500000000": "1bc1db747a005fb3",
+    "t-mr-001-b-p500000000": "359d46936031bdad",
+    "t-mr-002-a-p500000000": "fd1fadb28c87662a",
+    "t-mr-003-a-p500000000": "519d9aa4486e9df8",
+    "t-mr-004-d-p500000000": "ea21e0c60d5a40d2",
+    "t-mr-101-b-p500000000": "fe0be0de4e589e00",
+    "t-mr-102-b-p500000000": "178aa10538f3e1db",
+    "t-mr-201-d-p500000000": "4fd1a34e28666587",
+    "t-ps-001-c-p500000000": "766d934779828313",
+    "t-ps-002-a-p500000000": "62f1d8f4dc7f9ae9",
+    "t-ps-003-b-p500000000": "75e952f53b342946",
+    "t-ps-004-a-p500000000": "00cfe5b6192f56cf",
+    "t-ps-101-c-p500000000": "635d0d10a3fd78cc",
+    "t-ps-102-a-p500000000": "22559b0e0f803014",
+    "t-re-201-c-p500000000": "29857782c5607f74",
+    "t-re-202-c-p500000000": "9efc93ac7726ea83",
+    "t-re-203-c-p500000000": "09616d166cb7d93e",
+    "t-re-204-c-p500000000": "8a5b250ea4db9000",
+    "t-re-205-d-p500000000": "7ce21791cf4deae6",
+    "t-re-206-d-p500000000": "ce04dfff48cf09c2",
+    "t-re-207-d-p500000000": "7068a18b10e45cc3",
+    "t-re-208-a-p500000000": "ded2594136e0394d",
+    "t-re-209-b-p500000000": "568d0ad00df04b65"
+  }
+}

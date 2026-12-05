@@ -1,0 +1,305 @@
+{"judgments": [
+{"item_id": "item-001", "attributes": [
+  {"attr": "target", "requirement": "아파트 매매가격 월평균", "status": "contradicts", "quotes": ["이 상품이 제공하는 지표는 아파트 전세 보증금 월평균 한 가지입니다"]},
+  {"attr": "scope", "requirement": "광주 광산구", "status": "supports", "quotes": ["광주 광산구 주택 시장의 월간 지표"]},
+  {"attr": "period", "requirement": "2026년 9월", "status": "supports", "quotes": ["기준 월은 2026년 9월이고"]},
+  {"attr": "info_type", "requirement": "실거래 신고 자료로 계산한 값(호가·추정 시세 아님)", "status": "supports", "quotes": ["원자료는 관할 관청에 접수된 실거래 신고 건이며, 산출에는 신고 건만 사용합니다"]}
+], "note": ""},
+{"item_id": "item-002", "attributes": [
+  {"attr": "target", "requirement": "제조업 평균가동률의 월별 값, 계절조정 계열 기준", "status": "contradicts", "quotes": ["제공 값은 석 달을 묶어 산출한 분기별 평균가동률 한 가지입니다", "계열은 계절 요인을 제거한 계절조정 계열입니다"]},
+  {"attr": "scope", "requirement": "전국", "status": "supports", "quotes": ["조사 대상은 전국의 제조업 사업체이며"]},
+  {"attr": "period", "requirement": "2026년 9월", "status": "supports", "quotes": ["수록 기간은 2018년 1분기부터 2026년 3분기(7~9월)까지입니다"]},
+  {"attr": "info_type", "requirement": "확정치(잠정치 아님)", "status": "supports", "quotes": ["수록된 모든 구간의 수치는 수정 공표가 끝난 확정치입니다"]}
+], "note": ""},
+{"item_id": "item-003", "attributes": [
+  {"attr": "target", "requirement": "스터디카페 매장 수", "status": "supports", "quotes": ["스터디카페 매장 수를 지역별로 조회하는 API입니다"]},
+  {"attr": "scope", "requirement": "전국 17개 시도별", "status": "not_stated", "quotes": []},
+  {"attr": "period", "requirement": "2026년 6월 말 기준", "status": "supports", "quotes": ["기준 시점은 2026년 6월 말입니다"]},
+  {"attr": "info_type", "requirement": "실제 집계치(추정치 아님)", "status": "supports", "quotes": ["영업 중인 매장을 실제로 센 집계치로, 추정 모형은 쓰지 않습니다"]},
+  {"attr": "freshness", "requirement": "갱신 간격 3개월 이내", "status": "supports", "quotes": ["갱신 주기는 한 달이고 매월 25일에 새 값이 추가됩니다"]}
+], "note": ""},
+{"item_id": "item-004", "attributes": [
+  {"attr": "target", "requirement": "공유주방 운영 실태조사 결과 보고서", "status": "supports", "quotes": ["공유주방 운영 실태조사의 결과 보고서 상품입니다"]},
+  {"attr": "period", "requirement": "2025년 기준 조사 결과", "status": "supports", "quotes": ["2025년 기준 공유주방 운영 실태조사"]},
+  {"attr": "scope", "requirement": "보고서 전문(요약본 아님)", "status": "supports", "quotes": ["제공 파일은 요약본이 아닌 보고서 전문으로"]},
+  {"attr": "info_type", "requirement": "확정 결과(잠정 결과 아님)", "status": "supports", "quotes": ["보고서에 실린 통계는 잠정 결과가 아니라 최종 검증을 마친 확정 결과입니다"]}
+], "note": ""},
+{"item_id": "item-005", "attributes": [
+  {"attr": "target", "requirement": "사업체 수", "status": "supports", "quotes": ["전국 17개 시도별 사업체 수를 한 번에 내려받는 통계 파일 상품입니다"]},
+  {"attr": "scope", "requirement": "전국 17개 시도별", "status": "supports", "quotes": ["전국 17개 시도별 사업체 수"]},
+  {"attr": "period", "requirement": "2024년 기준", "status": "supports", "quotes": ["기준 시점은 2024년 12월 31일로, 2024년 기준 통계에 해당합니다"]},
+  {"attr": "info_type", "requirement": "확정 결과(잠정 결과 아님)", "status": "not_stated", "quotes": []}
+], "note": "info_type: 본문은 '국가 승인 통계의 공표 자료에 근거한 공식 수치'라고만 하고 확정/잠정을 밝히지 않는다. 잠정 결과도 공식 공표되므로 not_stated로 판정했으나, '공표된 공식 수치'를 확정으로 읽는 라벨러는 supports(PAY)로 볼 수 있다."},
+{"item_id": "item-006", "attributes": [
+  {"attr": "target", "requirement": "건강기능식품 정기구독 시장을 분석한 시장조사 보고서", "status": "supports", "quotes": ["건강기능식품 정기구독 시장을 분석한 시장조사 보고서를 전자 문서로 판매합니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 보고서 전문(발췌본·요약본 아님)", "status": "contradicts", "quotes": ["조사 지역은 미국과 일본 두 나라이며", "제공 파일은 발췌본이 아닌 보고서 전문이고"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["발행 연월은 2026년 4월입니다"]}
+], "note": ""},
+{"item_id": "item-007", "attributes": [
+  {"attr": "target", "requirement": "사업체 수", "status": "supports", "quotes": ["시도별 사업체 수 시계열을 제공하는 데이터 서비스입니다"]},
+  {"attr": "scope", "requirement": "전국 17개 시도별", "status": "supports", "quotes": ["지역은 전국 17개 시도로 구분하며"]},
+  {"attr": "period", "requirement": "2024년 기준", "status": "contradicts", "quotes": ["수록 기준연도는 2016년부터 2023년까지 8개 연도입니다"]},
+  {"attr": "info_type", "requirement": "확정 결과(잠정 결과 아님)", "status": "supports", "quotes": ["모든 행은 잠정 집계가 아니라 최종 공표된 확정 결과만 담습니다"]}
+], "note": ""},
+{"item_id": "item-008", "attributes": [
+  {"attr": "target", "requirement": "데이터센터 냉각 설비 시장을 다룬 시장조사 보고서", "status": "supports", "quotes": ["데이터센터 냉각 설비 시장 보고서를 전자 파일로 제공하는 상품입니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 보고서 전문(요약본 아님)", "status": "contradicts", "quotes": ["국내 데이터센터에 설치된 냉각 설비의 품목별 시장 규모와 공급사 순위를 다룹니다", "이 페이지에서 판매하는 파일은 원 보고서의 결론과 주요 도표만 옮긴 12쪽짜리 경영진용 요약본이며, 본문 전체를 담은 전문은 들어 있지 않습니다"]},
+  {"attr": "period", "requirement": "2026년 발행 판본", "status": "supports", "quotes": ["원 보고서는 2026년 4월에 발행되었고"]}
+], "note": ""},
+{"item_id": "item-009", "attributes": [
+  {"attr": "target", "requirement": "미분양 주택 수", "status": "supports", "quotes": ["경상남도 미분양 주택 수 데이터셋입니다"]},
+  {"attr": "scope", "requirement": "경상남도 18개 시·군별(도 합계만은 불가)", "status": "not_stated", "quotes": []},
+  {"attr": "period", "requirement": "2026년 9월 말 기준", "status": "supports", "quotes": ["기준 시점은 2026년 9월 말이며"]},
+  {"attr": "info_type", "requirement": "확정 집계(잠정 집계 아님)", "status": "supports", "quotes": ["도의 검증을 마친 확정 집계 값을 담았습니다"]}
+], "note": ""},
+{"item_id": "item-010", "attributes": [
+  {"attr": "target", "requirement": "아파트 매매 거래량(월간 거래 건수)", "status": "supports", "quotes": ["아파트 거래 흐름을 월 단위로 보여 주는 통계 상품입니다", "지표는 아파트 매매 거래 건수입니다"]},
+  {"attr": "scope", "requirement": "부산광역시 16개 구·군별", "status": "supports", "quotes": ["부산 16개 구·군의", "구·군별로 한 행씩 값이 있고"]},
+  {"attr": "period", "requirement": "2026년 10월", "status": "supports", "quotes": ["이번 판매분은 2026년 10월 한 달을 다룹니다"]},
+  {"attr": "info_type", "requirement": "실거래 신고 건 집계(표본 추정 아님)", "status": "contradicts", "quotes": ["수록된 건수는 모두 제휴 중개업소 900곳의 월간 설문 응답에 지역 가중치를 곱해 추정한 값입니다"]}
+], "note": ""},
+{"item_id": "item-011", "attributes": [
+  {"attr": "target", "requirement": "연간 산업재해 사고 재해자 수(업무상 질병 재해자 제외)", "status": "supports", "quotes": ["제공 지표는 연간 사고 재해자 수로, 업무상 사고로 다친 재해자만 센 값입니다"]},
+  {"attr": "period", "requirement": "기준 연도 2025년", "status": "contradicts", "quotes": ["수록 기간은 2015년부터 2024년까지 10개 연도입니다"]},
+  {"attr": "scope", "requirement": "전국 17개 시도별", "status": "supports", "quotes": ["지역은 전국 17개 시도별로 나뉘어 있고"]},
+  {"attr": "info_type", "requirement": "확정 통계(잠정 집계 아님)", "status": "supports", "quotes": ["수록된 수치는 모두 최종 마감을 거쳐 공표된 확정 통계입니다"]}
+], "note": ""},
+{"item_id": "item-012", "attributes": [
+  {"attr": "target", "requirement": "사업체 수", "status": "supports", "quotes": ["수록 값은 2024년 기준 사업체 수이며"]},
+  {"attr": "scope", "requirement": "전국 17개 시도별", "status": "supports", "quotes": ["지역 단위는 시도이고, 전국 17개 시도 각각의 값이 한 줄씩 들어 있습니다"]},
+  {"attr": "period", "requirement": "2024년 기준", "status": "supports", "quotes": ["수록 값은 2024년 기준 사업체 수이며, 조사 기준일은 그해 12월 31일입니다"]},
+  {"attr": "info_type", "requirement": "확정 결과(잠정 결과 아님)", "status": "supports", "quotes": ["통계 작성 기관이 잠정 결과를 낸 뒤 보완 조사를 거쳐 공표한 확정 결과를 옮겼습니다"]}
+], "note": ""},
+{"item_id": "item-013", "attributes": [
+  {"attr": "target", "requirement": "건강기능식품 정기구독 시장을 분석한 시장조사 보고서", "status": "supports", "quotes": ["달무리리서치가 발간한 시장조사 보고서를 PDF 파일로 판매하는 상품입니다", "보고서의 주제는 건강기능식품 정기구독 시장이며"]},
+  {"attr": "scope", "requirement": "국내 시장 / 보고서 전문(발췌본·요약본 아님)", "status": "supports", "quotes": ["분석 대상 지역은 대한민국 한 곳으로", "파일에는 발간된 원본의 표지부터 부록 통계표까지 174쪽 전 페이지가 그대로 들어 있습니다"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["초판 발행일은 2026년 3월 18일입니다"]}
+], "note": ""},
+{"item_id": "item-014", "attributes": [
+  {"attr": "target", "requirement": "쌀 생산량", "status": "not_stated", "quotes": []},
+  {"attr": "scope", "requirement": "전라남도 22개 시·군별", "status": "supports", "quotes": ["전라남도 22개 시·군별 미곡 통계를 내려받는 유료 데이터 상품입니다"]},
+  {"attr": "period", "requirement": "2025년산", "status": "supports", "quotes": ["기준 연산은 2025년산입니다"]},
+  {"attr": "info_type", "requirement": "수확 후 확정 생산량(수확 전 예상 생산량 아님)", "status": "supports", "quotes": ["수치는 수확이 끝난 뒤 공표된 확정 통계이며, 수확 전 예상 수치는 포함하지 않았습니다"]}
+], "note": ""},
+{"item_id": "item-015", "attributes": [
+  {"attr": "target", "requirement": "아파트 전세 실거래 계약의 건별 보증금, 신규 계약만(갱신 계약 제외)", "status": "supports", "quotes": ["아파트의 전세 실거래 계약을 건별로 제공하는 데이터 상품입니다", "각 행에는 단지 이름, 전용면적, 층, 계약일, 보증금이 들어 있습니다", "갱신 계약은 빼고 신규 계약만 담았습니다"]},
+  {"attr": "scope", "requirement": "대구광역시 달서구 / 전용면적 85㎡ 이하", "status": "supports", "quotes": ["대구광역시 달서구 아파트의", "전용면적 85㎡ 이하인 주택형으로 한정했습니다"]},
+  {"attr": "period", "requirement": "2026년 11월 계약분", "status": "supports", "quotes": ["수록 대상은 2026년 11월 계약분이며"]},
+  {"attr": "freshness", "requirement": "새로 신고된 건이 24시간 이내 간격으로 갱신 반영", "status": "supports", "quotes": ["새로 접수된 신고는 12시간 간격으로 하루 두 차례 반영합니다"]}
+], "note": ""},
+{"item_id": "item-016", "attributes": [
+  {"attr": "target", "requirement": "벤젠 농도 1시간 평균값", "status": "supports", "quotes": ["지표는 벤젠 1시간 평균 농도이며"]},
+  {"attr": "scope", "requirement": "경북 구미시", "status": "supports", "quotes": ["경북 구미시 유해대기물질 측정소의 벤젠 농도를 제공하는 데이터 서비스입니다"]},
+  {"attr": "info_type", "requirement": "측정소 실측값만(예보값·보정 추정값 제외)", "status": "supports", "quotes": ["수록 값은 전부 측정소 분석 장비로 잰 실측값이며, 예보값이나 보정 추정값은 들어 있지 않습니다"]},
+  {"attr": "freshness", "requirement": "15분 이내 간격 갱신", "status": "not_stated", "quotes": []}
+], "note": ""},
+{"item_id": "item-017", "attributes": [
+  {"attr": "target", "requirement": "미리내통신 보통주 일별 종가, 수정주가 기준, 정규장 종가만(시간외 제외)", "status": "supports", "quotes": ["미리내통신 보통주의 일별 종가를 시계열로 내어 주는 데이터 서비스입니다", "가격은 정규장 종가이며 시간외 단일가 매매의 체결가는 반영하지 않습니다", "권리락과 액면 변경을 소급 적용한 수정주가 기준으로 값을 산출합니다"]},
+  {"attr": "period", "requirement": "2026년 1월 2일 ~ 11월 30일", "status": "contradicts", "quotes": ["수록 시작일은 2026년 4월 1일이며, 그날부터 2026년 12월 2일까지의 거래일이 들어 있습니다"]},
+  {"attr": "freshness", "requirement": "갱신 간격 7일 이내", "status": "supports", "quotes": ["새 거래일 값은 매일 저녁 한 차례 갱신 작업에서 추가됩니다"]}
+], "note": ""},
+{"item_id": "item-018", "attributes": [
+  {"attr": "target", "requirement": "윤슬로지스 사업부문별 분기 매출액, 연결 기준", "status": "supports", "quotes": ["윤슬로지스의 사업부문별 매출을 분기 하나 단위로 조회하는 API입니다", "이 석 달 동안 발생한 분기 매출액을 돌려줍니다", "금액 산정 기준은 연결 재무제표입니다"]},
+  {"attr": "period", "requirement": "2026년 2분기(4~6월)", "status": "supports", "quotes": ["조회 대상은 2026년 2분기(4월 1일~6월 30일)이며"]},
+  {"attr": "scope", "requirement": "택배·해운·창고 3개 사업부문 각각의 수치", "status": "supports", "quotes": ["택배·해운·창고 세 사업부문의 값을 부문별로 각각 내려 주고"]},
+  {"attr": "info_type", "requirement": "확정치(잠정 실적 공시 수치 제외)", "status": "supports", "quotes": ["수치는 8월에 제출된 반기보고서의 부문 정보에서 가져온 확정치입니다", "잠정 실적 공시 단계의 값은 이 상품에 싣지 않습니다"]}
+], "note": ""},
+{"item_id": "item-019", "attributes": [
+  {"attr": "target", "requirement": "벤젠 농도 1시간 평균값", "status": "supports", "quotes": ["지표는 벤젠 농도의 1시간 평균값이고"]},
+  {"attr": "scope", "requirement": "경북 구미시", "status": "supports", "quotes": ["수록 지역은 경상북도의 모든 시·군이고 시·군마다 값이 따로 제공됩니다"]},
+  {"attr": "info_type", "requirement": "측정소 실측값만(예보값·보정 추정값 제외)", "status": "supports", "quotes": ["수록 값은 전부 측정소의 분석 장비가 공기를 채취해 잰 실측값입니다"]},
+  {"attr": "freshness", "requirement": "15분 이내 간격 갱신", "status": "supports", "quotes": ["값은 5분마다 다시 계산되어 갱신됩니다"]}
+], "note": ""},
+{"item_id": "item-020", "attributes": [
+  {"attr": "target", "requirement": "데이터센터 냉각 설비 시장을 다룬 시장조사 보고서", "status": "supports", "quotes": ["데이터센터 냉각 설비 시장을 다룬 시장조사 보고서 전문을 PDF로 판매합니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 보고서 전문(요약본 아님)", "status": "supports", "quotes": ["분석 범위는 국내 시장으로", "본문 8개 장과 부록을 합한 192쪽 전체가 한 파일에 들어 있습니다"]},
+  {"attr": "period", "requirement": "2026년 발행 판본", "status": "contradicts", "quotes": ["이 보고서의 판본은 2024년 9월에 발행된 초판 한 가지입니다"]}
+], "note": ""},
+{"item_id": "item-021", "attributes": [
+  {"attr": "target", "requirement": "물류센터 임대시장을 분석한 시장 보고서", "status": "supports", "quotes": ["물류센터 임대시장 보고서를 PDF로 판매합니다"]},
+  {"attr": "scope", "requirement": "수도권 / 전문(요약본·발췌본 아님)", "status": "supports", "quotes": ["분석 지역은 서울·인천·경기 3개 시도 전역이며", "본 상품에는 보고서 원본 196쪽 전체, 즉 1장부터 6장까지의 본문과 부록 임대료 표가 덜어 낸 부분 없이 실려 있습니다"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["이번 판본은 2026년 3월에 발간되었습니다"]}
+], "note": "scope: 본문에 '수도권'이라는 단어는 없고 '서울·인천·경기 3개 시도 전역'으로만 적혀 있다. 수도권의 공식 정의(서울·인천·경기)와 일치하므로 규칙 13에 따라 supports로 판정했으나, 이 등치를 추가 가정으로 보는 라벨러는 not_stated(CONFIRM)로 볼 수 있다."},
+{"item_id": "item-022", "attributes": [
+  {"attr": "target", "requirement": "제조업 평균가동률의 월별 값, 계절조정 계열 기준", "status": "supports", "quotes": ["제조업 평균가동률의 월별 값을 한 건씩 조회하는 통계 데이터 서비스입니다", "값은 계절조정 계열 기준입니다"]},
+  {"attr": "scope", "requirement": "전국", "status": "supports", "quotes": ["집계 범위는 전국이며"]},
+  {"attr": "period", "requirement": "2026년 9월", "status": "contradicts", "quotes": ["현재 조회할 수 있는 가장 늦은 달은 2026년 6월이며, 같은 해 7월 이후의 값은 아직 수록되지 않았습니다"]},
+  {"attr": "info_type", "requirement": "확정치(잠정치 아님)", "status": "supports", "quotes": ["수록된 수치는 모두 수정 공표를 거친 확정치이고, 잠정치는 확정될 때까지 올리지 않습니다"]}
+], "note": ""},
+{"item_id": "item-023", "attributes": [
+  {"attr": "target", "requirement": "유의파고(최대파고 아님)", "status": "contradicts", "quotes": ["제공 지표는 관측 구간에서 가장 높았던 파 하나의 높이인 최대파고 한 가지입니다"]},
+  {"attr": "scope", "requirement": "경남 통영시 앞바다", "status": "supports", "quotes": ["경남 통영시 앞바다의 파랑을 전하는 해양 관측 피드입니다"]},
+  {"attr": "info_type", "requirement": "관측 장비 실측값(수치모델 예측값 아님)", "status": "supports", "quotes": ["자료는 해상에 계류한 파고부이가 직접 잰 실측값이며"]},
+  {"attr": "freshness", "requirement": "30분 이내 간격 갱신", "status": "supports", "quotes": ["새 값은 10분마다 발행됩니다"]}
+], "note": ""},
+{"item_id": "item-024", "attributes": [
+  {"attr": "target", "requirement": "아파트 매매가격 월평균", "status": "supports", "quotes": ["아파트의 매매가격 월평균을 내려받는 가격 지표 API입니다"]},
+  {"attr": "scope", "requirement": "광주 광산구", "status": "supports", "quotes": ["광주광역시 광산구를 대상으로"]},
+  {"attr": "period", "requirement": "2026년 9월", "status": "supports", "quotes": ["이번 상품의 조회 대상은 2026년 9월입니다"]},
+  {"attr": "info_type", "requirement": "실거래 신고 자료로 계산한 값(호가·추정 시세 아님)", "status": "contradicts", "quotes": ["평균 산출에 쓰는 가격은 제휴 중개업소가 올린 매물의 호가이며, 실거래 신고 자료는 이 지표에 반영하지 않습니다"]}
+], "note": ""},
+{"item_id": "item-025", "attributes": [
+  {"attr": "target", "requirement": "하천 수위(m) (유량 환산값 아님)", "status": "supports", "quotes": ["제공 항목은 하천 수위이고 값은 m 단위로 소수 둘째 자리까지 표기합니다"]},
+  {"attr": "scope", "requirement": "관측 지점이 충북 충주시 관내", "status": "supports", "quotes": ["충북 충주시 관내 하천 두 곳의 수위를 제공하는 관측 자료 서비스입니다"]},
+  {"attr": "info_type", "requirement": "수위계 실측값(예측·모의 계산값 아님)", "status": "supports", "quotes": ["수위는 압력식 수위계가 현장에서 직접 잰 실측값입니다"]},
+  {"attr": "freshness", "requirement": "10분 이내 간격 갱신", "status": "contradicts", "quotes": ["관측값은 30분마다 한 번, 매시 정각과 30분에 공개됩니다"]}
+], "note": ""},
+{"item_id": "item-026", "attributes": [
+  {"attr": "target", "requirement": "스터디카페 매장 수", "status": "supports", "quotes": ["스터디카페 매장 수 현황을 지역 단위로 조회하는 API입니다"]},
+  {"attr": "scope", "requirement": "전국 17개 시도별", "status": "contradicts", "quotes": ["지역 구분은 수도권·충청권·호남권·영남권·강원제주권의 5개 권역 단위이며, 시도별로 나눈 값은 제공하지 않습니다"]},
+  {"attr": "period", "requirement": "2026년 6월 말 기준", "status": "supports", "quotes": ["이번 상품에는 2026년 6월 말 기준 값이 들어 있습니다"]},
+  {"attr": "info_type", "requirement": "실제 집계치(추정치 아님)", "status": "supports", "quotes": ["영업 중인 매장을 실제로 센 집계치이고, 표본 조사에 따른 추정은 쓰지 않습니다"]},
+  {"attr": "freshness", "requirement": "갱신 간격 3개월 이내", "status": "supports", "quotes": ["새 값은 한 달에 한 번, 다음 달 10일에 추가됩니다"]}
+], "note": ""},
+{"item_id": "item-027", "attributes": [
+  {"attr": "target", "requirement": "환경소음도, 1시간 평균 등가소음도", "status": "supports", "quotes": ["지표는 직전 한 시간의 기록을 평균한 1시간 평균 등가소음도이며"]},
+  {"attr": "scope", "requirement": "부산광역시 16개 구·군별", "status": "contradicts", "quotes": ["수록 지역은 해운대구·수영구·남구·부산진구·동래구 5개 구이고"]},
+  {"attr": "info_type", "requirement": "측정기 실측값(모델 추정값 아님)", "status": "supports", "quotes": ["값은 구청 옥상과 주거 지역에 고정 설치한 소음 측정기가 현장에서 잰 실측 기록으로 만듭니다"]},
+  {"attr": "freshness", "requirement": "20분 이내 간격 갱신", "status": "supports", "quotes": ["새 값은 10분마다 갱신되어 공개됩니다"]}
+], "note": ""},
+{"item_id": "item-028", "attributes": [
+  {"attr": "target", "requirement": "환경소음도, 1시간 평균 등가소음도", "status": "supports", "quotes": ["지표는 1시간 평균 등가소음도이며"]},
+  {"attr": "scope", "requirement": "부산광역시 16개 구·군별", "status": "supports", "quotes": ["대상은 부산광역시 16개 구·군 전체이며, 구·군별로 값이 한 행씩 제공됩니다"]},
+  {"attr": "info_type", "requirement": "측정기 실측값(모델 추정값 아님)", "status": "contradicts", "quotes": ["수록 값은 교통량과 도로·건물 자료를 소음지도 모델에 넣어 계산한 추정값이며, 현장 측정기로 잰 값이 아닙니다"]},
+  {"attr": "freshness", "requirement": "20분 이내 간격 갱신", "status": "supports", "quotes": ["값은 10분 간격으로 새로 산출되어 갱신됩니다"]}
+], "note": ""},
+{"item_id": "item-029", "attributes": [
+  {"attr": "target", "requirement": "하늬솔해운 지속가능경영보고서", "status": "contradicts", "quotes": ["이 상품에 담긴 문서는 하늬솔해운이 거래소에 제출한 기업지배구조보고서 한 종입니다"]},
+  {"attr": "scope", "requirement": "보고서 전문(요약본·발췌본 아님)", "status": "supports", "quotes": ["파일은 첫 쪽부터 마지막 쪽까지 전체 58쪽을 원본 그대로 실은 전문입니다"]},
+  {"attr": "period", "requirement": "2026년 발간 판본", "status": "supports", "quotes": ["해당 문서는 2026년 5월에 발간되었습니다"]}
+], "note": ""},
+{"item_id": "item-030", "attributes": [
+  {"attr": "target", "requirement": "연간 경상수지 금액(경상수지 전체, 상품수지·무역수지 아님)", "status": "supports", "quotes": ["경상수지는 상품·서비스·본원소득·이전소득수지를 모두 합한 값으로 제공하며, 연간 합계 기준입니다"]},
+  {"attr": "scope", "requirement": "우리나라", "status": "supports", "quotes": ["우리나라 경상수지를 조회하는 통계 API입니다"]},
+  {"attr": "period", "requirement": "2025년", "status": "contradicts", "quotes": ["현재 조회할 수 있는 가장 늦은 연도는 2024년이며, 2025년 값은 확정 공표가 나온 뒤에 추가됩니다"]},
+  {"attr": "info_type", "requirement": "확정치(속보치·잠정치 아님)", "status": "supports", "quotes": ["수록된 금액은 모두 통계 당국이 최종 공표한 확정치입니다"]}
+], "note": ""},
+{"item_id": "item-031", "attributes": [
+  {"attr": "target", "requirement": "반려동물 영양제 시장을 다룬 시장조사 보고서", "status": "supports", "quotes": ["반려동물 영양제 시장을 분석한 시장조사 보고서의 전문을 판매합니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 전문(요약본 아님)", "status": "supports", "quotes": ["조사 대상은 국내 시장이며", "시장조사 보고서의 전문을 판매합니다"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["발행 시점은 2026년 4월입니다"]},
+  {"attr": "info_type", "requirement": "시장 규모 수치가 실제 판매 실적 집계값(전망치·추정치 아님)", "status": "contradicts", "quotes": ["보고서에 실린 시장 규모 수치는 모두 반려 가구 패널 3,000가구의 구매 응답에 가구 가중치를 적용해 통계 모형으로 산출한 추정치입니다"]}
+], "note": ""},
+{"item_id": "item-032", "attributes": [
+  {"attr": "target", "requirement": "별하소프트 희석 주당순이익(기본 EPS 아님), 연결 재무제표 기준", "status": "contradicts", "quotes": ["제공 지표는 기본주당순이익 한 가지이며", "순이익은 연결 재무제표 기준 금액을 씁니다"]},
+  {"attr": "period", "requirement": "2025 회계연도", "status": "supports", "quotes": ["대상 기간은 2025 회계연도입니다"]},
+  {"attr": "info_type", "requirement": "감사 끝난 확정치(추정치·잠정치 아님)", "status": "supports", "quotes": ["수록 값은 외부감사를 거쳐 사업보고서에 최종 기재된 확정치입니다"]}
+], "note": ""},
+{"item_id": "item-033", "attributes": [
+  {"attr": "target", "requirement": "아파트 매매 거래량(월간 거래 건수)", "status": "supports", "quotes": ["값은 2026년 10월 한 달 동안의 아파트 매매 거래 건수입니다"]},
+  {"attr": "scope", "requirement": "부산광역시 16개 구·군별", "status": "supports", "quotes": ["수록 범위는 부산광역시 16개 구·군 전체이고 구·군마다 한 행씩 값을 둡니다"]},
+  {"attr": "period", "requirement": "2026년 10월", "status": "supports", "quotes": ["2026년 10월 한 달 동안의"]},
+  {"attr": "info_type", "requirement": "실거래 신고 건 집계(표본 추정 아님)", "status": "supports", "quotes": ["표본을 뽑아 추정한 수치가 아니라 실거래 신고 건을 하나씩 세어 집계한 수치입니다"]}
+], "note": ""},
+{"item_id": "item-034", "attributes": [
+  {"attr": "target", "requirement": "단백질 음료 시장 규모, 소매 판매액 기준(출하량 아님)", "status": "supports", "quotes": ["단백질 음료 시장의 규모 지표를 연도별로 조회하는 유료 API입니다", "금액은 편의점·대형마트·온라인몰 등 소매 채널에서 소비자에게 팔린 판매액을 기준으로 집계합니다"]},
+  {"attr": "scope", "requirement": "국내", "status": "supports", "quotes": ["집계 대상은 대한민국 전역의 소매 채널입니다"]},
+  {"attr": "period", "requirement": "2025년", "status": "supports", "quotes": ["수록 연도는 2019년부터 2025년까지 7개 연도이며, 연도마다 1월부터 12월까지의 합계를 싣습니다"]},
+  {"attr": "info_type", "requirement": "실제 판매를 집계한 실적치(전망치 아님)", "status": "supports", "quotes": ["모든 연도의 값은 판매 시점 기록을 연말 마감 뒤에 합산한 실적치이고"]}
+], "note": ""},
+{"item_id": "item-035", "attributes": [
+  {"attr": "target", "requirement": "하늬솔해운 지속가능경영보고서", "status": "supports", "quotes": ["하늬솔해운이 펴낸 지속가능경영보고서를 PDF로 제공하는 문서 판매 상품입니다"]},
+  {"attr": "scope", "requirement": "보고서 전문(요약본·발췌본 아님)", "status": "not_stated", "quotes": []},
+  {"attr": "period", "requirement": "2026년 발간 판본", "status": "supports", "quotes": ["대상 판본은 2026년 7월에 발간된 것으로"]}
+], "note": ""},
+{"item_id": "item-036", "attributes": [
+  {"attr": "target", "requirement": "아파트 매매 거래량(월간 거래 건수)", "status": "supports", "quotes": ["아파트 매매 거래량을 구·군별 표로 제공하는 통계 데이터입니다", "거래량은 월간 거래 건수로 세며"]},
+  {"attr": "scope", "requirement": "부산광역시 16개 구·군별", "status": "supports", "quotes": ["부산광역시 16개 구·군의 아파트 매매 거래량을 구·군별 표로 제공하는"]},
+  {"attr": "period", "requirement": "2026년 10월", "status": "contradicts", "quotes": ["현재 수록된 자료는 2026년 8월분까지이며"]},
+  {"attr": "info_type", "requirement": "실거래 신고 건 집계(표본 추정 아님)", "status": "supports", "quotes": ["집계 원천은 실거래 신고 자료이고, 표본 추정 없이 신고 건을 모두 셉니다"]}
+], "note": ""},
+{"item_id": "item-037", "attributes": [
+  {"attr": "target", "requirement": "물류센터 임대시장을 분석한 시장 보고서", "status": "supports", "quotes": ["물류센터 임대시장의 임대료와 공실 흐름을 정리한 시장 보고서 상품입니다"]},
+  {"attr": "scope", "requirement": "수도권 / 전문(요약본·발췌본 아님)", "status": "contradicts", "quotes": ["분석 지역은 부산·울산·경남 3개 시도이고", "보고서 전문 172쪽 전체를 PDF 한 파일로 받게 됩니다"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["발행 시점은 2026년 5월입니다"]}
+], "note": ""},
+{"item_id": "item-038", "attributes": [
+  {"attr": "target", "requirement": "데이터센터 냉각 설비 시장을 다룬 시장조사 보고서", "status": "supports", "quotes": ["데이터센터 냉각 설비 시장 분석 보고서의 PDF 상품입니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 보고서 전문(요약본 아님)", "status": "supports", "quotes": ["집계 대상은 대한민국 영토 안에 구축된 데이터센터에 납품된 설비이며", "본 상품에는 1장부터 8장까지의 본문 전 장과 부록 통계표가 축약 없이 실려 있어, 인쇄본과 쪽 번호까지 같은 204쪽 완본입니다"]},
+  {"attr": "period", "requirement": "2026년 발행 판본", "status": "supports", "quotes": ["발행일은 2026.03.18.이며"]}
+], "note": ""},
+{"item_id": "item-039", "attributes": [
+  {"attr": "target", "requirement": "물류센터 임대시장을 분석한 시장 보고서", "status": "contradicts", "quotes": ["이 권은 물류센터 매매 거래와 투자 수익률을 분석한 투자시장 편이며, 임대료·공실률 같은 임대시장 분석은 싣지 않았습니다"]},
+  {"attr": "scope", "requirement": "수도권 / 전문(요약본·발췌본 아님)", "status": "supports", "quotes": ["지역 범위는 수도권으로", "요약본이 아닌 보고서 전문이며 본문 158쪽과 부록 통계표가 모두 들어 있습니다"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["발행 시점은 2026년 2월입니다"]}
+], "note": ""},
+{"item_id": "item-040", "attributes": [
+  {"attr": "target", "requirement": "제조업 평균가동률의 월별 값, 계절조정 계열 기준", "status": "supports", "quotes": ["제조업 평균가동률을 월 단위로 조회하는 유료 통계 서비스입니다", "산정 기준은 계절조정 계열입니다"]},
+  {"attr": "scope", "requirement": "전국", "status": "supports", "quotes": ["전국 제조업 평균가동률"]},
+  {"attr": "period", "requirement": "2026년 9월", "status": "supports", "quotes": ["이번 상품의 기준 월은 2026년 9월이고, 그 달의 월별 값 한 건을 제공합니다"]},
+  {"attr": "info_type", "requirement": "확정치(잠정치 아님)", "status": "supports", "quotes": ["해당 수치는 잠정 공표 이후 수정이 끝난 확정치입니다"]}
+], "note": ""},
+{"item_id": "item-041", "attributes": [
+  {"attr": "target", "requirement": "일사량(W/㎡) (일조시간 아님)", "status": "supports", "quotes": ["측정 항목은 전천 일사량(W/㎡)이고"]},
+  {"attr": "scope", "requirement": "충남 천안시", "status": "not_stated", "quotes": []},
+  {"attr": "info_type", "requirement": "관측 장비 실측값(위성 추정값·예보 아님)", "status": "supports", "quotes": ["수록 값은 장비가 직접 측정한 실측값이며 보간이나 추정으로 채운 값은 싣지 않습니다"]},
+  {"attr": "freshness", "requirement": "5분 이내 간격 갱신(현재값)", "status": "supports", "quotes": ["새 값은 2분 간격으로 발행됩니다"]}
+], "note": ""},
+{"item_id": "item-042", "attributes": [
+  {"attr": "target", "requirement": "물류센터 임대시장을 분석한 시장 보고서", "status": "supports", "quotes": ["물류센터 임대시장을 다룬 시장 보고서입니다"]},
+  {"attr": "scope", "requirement": "수도권 / 전문(요약본·발췌본 아님)", "status": "supports", "quotes": ["분석 지역은 수도권이며", "제공되는 파일은 요약본이 아닌 보고서 전문으로, 본문과 부록을 합쳐 204쪽입니다"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["발행일은 2026년 4월 20일입니다"]}
+], "note": ""},
+{"item_id": "item-043", "attributes": [
+  {"attr": "target", "requirement": "제조업 평균가동률의 월별 값, 계절조정 계열 기준", "status": "supports", "quotes": ["제조업 평균가동률을 월별로 제공하는 통계 조회 상품입니다", "계절조정 계열 기준의 값을 싣습니다"]},
+  {"attr": "scope", "requirement": "전국", "status": "supports", "quotes": ["집계 범위는 전국이고"]},
+  {"attr": "period", "requirement": "2026년 9월", "status": "not_stated", "quotes": []},
+  {"attr": "info_type", "requirement": "확정치(잠정치 아님)", "status": "supports", "quotes": ["이 상품은 확정치가 공표된 달 가운데 가장 최근 달의 값 한 건을 제공하며", "확정 전 단계의 잠정치는 이 상품에 싣지 않습니다"]}
+], "note": ""},
+{"item_id": "item-044", "attributes": [
+  {"attr": "target", "requirement": "벤젠 농도 1시간 평균값", "status": "supports", "quotes": ["지표는 벤젠 1시간 평균 농도이며"]},
+  {"attr": "scope", "requirement": "경북 구미시", "status": "contradicts", "quotes": ["현재 수록 지역은 김천시와 칠곡군 두 곳이며, 구미시 측정소 자료는 제공 대상에 들어 있지 않습니다"]},
+  {"attr": "info_type", "requirement": "측정소 실측값만(예보값·보정 추정값 제외)", "status": "supports", "quotes": ["수록 값은 전부 유해대기물질 측정소 장비로 잰 실측값이고, 예보나 보정 추정 자료는 섞여 있지 않습니다"]},
+  {"attr": "freshness", "requirement": "15분 이내 간격 갱신", "status": "supports", "quotes": ["새 값은 10분 간격으로 갱신됩니다"]}
+], "note": ""},
+{"item_id": "item-045", "attributes": [
+  {"attr": "target", "requirement": "미리내통신 보통주 일별 종가, 수정주가 기준, 정규장 종가만(시간외 제외)", "status": "not_stated", "quotes": []},
+  {"attr": "period", "requirement": "2026년 1월 2일 ~ 11월 30일", "status": "supports", "quotes": ["수록 기간은 2022년 1월 3일부터 2026년 12월 2일까지입니다"]},
+  {"attr": "freshness", "requirement": "갱신 간격 7일 이내", "status": "supports", "quotes": ["갱신은 하루에 한 번, 매일 오후 6시에 이루어집니다"]}
+], "note": ""},
+{"item_id": "item-046", "attributes": [
+  {"attr": "target", "requirement": "쌀 생산량", "status": "contradicts", "quotes": ["이 상품에 담긴 지표는 벼 재배면적 한 가지로"]},
+  {"attr": "scope", "requirement": "전라남도 22개 시·군별", "status": "supports", "quotes": ["지역 단위는 전라남도 22개 시·군별이고"]},
+  {"attr": "period", "requirement": "2025년산", "status": "supports", "quotes": ["기준은 2025년산이며"]},
+  {"attr": "info_type", "requirement": "수확 후 확정 생산량(수확 전 예상 생산량 아님)", "status": "supports", "quotes": ["수확 이후 공표된 확정 통계를 옮겼습니다"]}
+], "note": ""},
+{"item_id": "item-047", "attributes": [
+  {"attr": "target", "requirement": "공유주방 운영 실태조사 결과 보고서", "status": "supports", "quotes": ["공유주방 운영 실태조사 결과 보고서를 PDF로 판매합니다"]},
+  {"attr": "period", "requirement": "2025년 기준 조사 결과", "status": "supports", "quotes": ["조사 기준일은 2025년 12월 31일이고"]},
+  {"attr": "scope", "requirement": "보고서 전문(요약본 아님)", "status": "supports", "quotes": ["이 상품에는 발간본의 머리말부터 제6장과 부록 통계표까지 196쪽이 줄이지 않은 그대로 담겨 있습니다"]},
+  {"attr": "info_type", "requirement": "확정 결과(잠정 결과 아님)", "status": "supports", "quotes": ["수록 수치는 잠정 집계 공표 뒤 응답 검증과 가중치 보정을 마치고 확정한 결과입니다"]}
+], "note": ""},
+{"item_id": "item-048", "attributes": [
+  {"attr": "target", "requirement": "연간 산업재해 사고 재해자 수(업무상 질병 재해자 제외)", "status": "contradicts", "quotes": ["재해자 수는 업무상 사고 재해자와 업무상 질병 재해자를 합산한 값이며, 두 유형을 나누어 볼 수 있는 구분 항목은 제공하지 않습니다"]},
+  {"attr": "period", "requirement": "기준 연도 2025년", "status": "supports", "quotes": ["기준 연도는 2025년이고"]},
+  {"attr": "scope", "requirement": "전국 17개 시도별", "status": "supports", "quotes": ["전국 17개 시도별 산업재해 재해자 통계를 제공하는 데이터 상품입니다"]},
+  {"attr": "info_type", "requirement": "확정 통계(잠정 집계 아님)", "status": "supports", "quotes": ["수치는 최종 마감 뒤 공표된 확정 통계입니다"]}
+], "note": ""},
+{"item_id": "item-049", "attributes": [
+  {"attr": "target", "requirement": "데이터센터 냉각 설비 시장을 다룬 시장조사 보고서", "status": "supports", "quotes": ["데이터센터 냉각 설비 시장의 규모와 공급 구조를 분석한 시장조사 보고서입니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 보고서 전문(요약본 아님)", "status": "supports", "quotes": ["국내 데이터센터 냉각 설비 시장의", "제공 파일은 요약판이 아니라 본문 176쪽 전체를 담은 보고서 전문입니다"]},
+  {"attr": "period", "requirement": "2026년 발행 판본", "status": "supports", "quotes": ["발행 시점은 2026년 5월이고"]}
+], "note": ""},
+{"item_id": "item-050", "attributes": [
+  {"attr": "target", "requirement": "데이터센터 냉각 설비 시장을 다룬 시장조사 보고서", "status": "contradicts", "quotes": ["이 권의 분석 대상은 데이터센터 전력 설비 시장 한 분야이며, 무정전 전원장치와 배전반, 비상 발전기의 세 품목군으로 장을 구성했습니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 보고서 전문(요약본 아님)", "status": "supports", "quotes": ["조사 대상 지역은 국내이고", "제공 파일은 보고서 전문으로, 본문 158쪽과 부록 통계표가 모두 들어 있습니다"]},
+  {"attr": "period", "requirement": "2026년 발행 판본", "status": "supports", "quotes": ["발행 시점은 2026년 2월입니다"]}
+], "note": ""},
+{"item_id": "item-051", "attributes": [
+  {"attr": "target", "requirement": "아파트 매매가격 월평균", "status": "supports", "quotes": ["제공 값은 아파트 매매가격 월평균이며"]},
+  {"attr": "scope", "requirement": "광주 광산구", "status": "supports", "quotes": ["광주 광산구 아파트 가격 지표를 한 건 단위로 조회하는 유료 데이터 상품입니다"]},
+  {"attr": "period", "requirement": "2026년 9월", "status": "supports", "quotes": ["기준 월은 2026년 9월로"]},
+  {"attr": "info_type", "requirement": "실거래 신고 자료로 계산한 값(호가·추정 시세 아님)", "status": "supports", "quotes": ["평균은 실거래 신고 자료로 계산했고, 중개업소 호가나 자체 추정 시세는 계산에 넣지 않았습니다"]}
+], "note": ""},
+{"item_id": "item-052", "attributes": [
+  {"attr": "target", "requirement": "늘해랑 2차전지소재 ETF(일반형, 레버리지·인버스 아님)의 장중 가격", "status": "supports", "quotes": ["상장지수펀드의 장중 가격을 스트리밍으로 전달하는 시세 피드입니다", "이 채널의 종목은 기초지수를 1배로 따르는 일반형 상품인 늘해랑 2차전지소재 ETF 하나입니다"]},
+  {"attr": "info_type", "requirement": "실제 체결가(호가 아님)", "status": "supports", "quotes": ["가격 필드에는 거래소에서 매수와 매도 주문이 만나 실제로 성사된 가장 최근 거래의 체결가가 들어갑니다"]},
+  {"attr": "freshness", "requirement": "10초 이내 간격 갱신", "status": "supports", "quotes": ["새 메시지는 정규장 시간 동안 3초에 한 번씩 발행됩니다"]}
+], "note": ""},
+{"item_id": "item-053", "attributes": [
+  {"attr": "target", "requirement": "반려동물 영양제 시장을 다룬 시장조사 보고서", "status": "supports", "quotes": ["반려동물 영양제 시장을 분석한 시장조사 보고서입니다"]},
+  {"attr": "scope", "requirement": "국내 시장 / 전문(요약본 아님)", "status": "supports", "quotes": ["국내 반려동물 영양제 시장을", "제공 파일은 줄인 판이 아니라 본문 138쪽 전체와 부록을 담은 전문입니다"]},
+  {"attr": "period", "requirement": "2026년 발행", "status": "supports", "quotes": ["발행 시점은 2026년 6월입니다"]},
+  {"attr": "info_type", "requirement": "시장 규모 수치가 실제 판매 실적 집계값(전망치·추정치 아님)", "status": "not_stated", "quotes": []}
+], "note": ""}
+]}

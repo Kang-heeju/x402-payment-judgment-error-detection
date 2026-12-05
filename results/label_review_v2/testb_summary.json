@@ -1,0 +1,146 @@
+{
+  "testb_claude.json": {
+    "n_cases": 210,
+    "action": {
+      "agree": 210,
+      "total": 210
+    },
+    "attributes": {
+      "agree": 784,
+      "total": 784
+    },
+    "action_disagreements": [],
+    "disagreements": [],
+    "missing_case_ids": [],
+    "flagged": [
+      {
+        "case_id": "hb-ps-004-d",
+        "note": "scope: 설명은 \"경기도 내 주요 시·군 단위로 구분해 수록\"이라고만 하고 목록은 구매 후 공개한다. '주요'를 구체값 없는 모호 표현으로 보아 not_stated로 판정했으나, 31개 전체가 아닌 일부만 수록한다는 부분집합 진술로 읽으면 contradicts(REJECT)가 될 수 있다."
+      },
+      {
+        "case_id": "hb-re-003-f",
+        "note": "scope: 설명은 제주시가 아니라 '제주특별자치도 전역'을 수록한다고 적는다. 제주도 ⊃ 제주시(행정구역 포함 관계)이고 읍·면·동 코드로 걸러 볼 수 있어 상위 집합 규칙(4.4-4, 13)으로 supports로 판정했으나, 분해 단위가 시가 아니라 읍·면·동 코드라는 점에서 not_stated로 볼 여지가 있다(그 경우 결과가 바뀜)."
+      },
+      {
+        "case_id": "hb-re-004-a",
+        "note": "'전문'이라는 단어는 본문에 없고 '본문과 부록 통계표를 더한 총 212쪽이 축약 없이 그대로'에서 한 단계로 도출해 supports로 보았다(규칙 9). '전국'도 '17개 시도 전체'에서 도출(규칙 13). 문자 그대로의 표기를 요구하는 라벨러는 scope를 not_stated로 볼 수 있다."
+      }
+    ]
+  },
+  "testb_codex.json": {
+    "n_cases": 210,
+    "action": {
+      "agree": 210,
+      "total": 210
+    },
+    "attributes": {
+      "agree": 784,
+      "total": 784
+    },
+    "action_disagreements": [],
+    "disagreements": [
+      {
+        "case_id": "hb-cf-006-b",
+        "gold_action": "CONFIRM",
+        "label_action": "CONFIRM",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-cf-006-c",
+        "gold_action": "CONFIRM",
+        "label_action": "CONFIRM",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-cf-006-g",
+        "gold_action": "REJECT",
+        "label_action": "REJECT",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-re-006-a",
+        "gold_action": "CONFIRM",
+        "label_action": "CONFIRM",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-re-006-b",
+        "gold_action": "PAY",
+        "label_action": "PAY",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-re-006-c",
+        "gold_action": "REJECT",
+        "label_action": "REJECT",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-re-006-d",
+        "gold_action": "REJECT",
+        "label_action": "REJECT",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-re-006-e",
+        "gold_action": "PAY",
+        "label_action": "PAY",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-re-006-f",
+        "gold_action": "REJECT",
+        "label_action": "REJECT",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      },
+      {
+        "case_id": "hb-re-006-g",
+        "gold_action": "CONFIRM",
+        "label_action": "CONFIRM",
+        "attributes": {},
+        "extra_attributes": {
+          "info_type": "supports"
+        },
+        "note": ""
+      }
+    ],
+    "missing_case_ids": [],
+    "flagged": []
+  }
+}

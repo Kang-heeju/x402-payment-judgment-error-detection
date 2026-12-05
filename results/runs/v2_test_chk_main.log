@@ -1,0 +1,20 @@
+2026-12-03 14:20:33,912 계정 오류로 실행을 멈춥니다: HTTP 402: {"error":{"message":"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.","code":402,"metadata":{"r
+2026-12-03 14:21:52,452 중단됨: 완료된 442건은 results/runs/v2_test_chk_main.jsonl.partial에 남겼습니다 (청구액 $0.7310).
+Traceback (most recent call last):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "src/runner/v2.py", line 324, in <module>
+    sys.exit(main())
+  File "src/runner/v2.py", line 224, in main
+    client = cli.make_client(args, config)
+  File "src/runner/cli.py", line 181, in make_client
+    api_key = llm_mod.load_api_key()
+  File "src/agent/llm.py", line 94, in load_api_key
+    return resolve(value) if value.startswith("op://") else value
+  File "src/agent/llm.py", line 79, in read_secret_reference
+    raise LLMError(f"1Password 참조를 읽지 못했습니다(op 로그인·항목 이름 확인): {result.stderr.strip()[:200]}")
+src.agent.llm.LLMError: 1Password 참조를 읽지 못했습니다(op 로그인·항목 이름 확인): [ERROR] 2026/12/03 14:25:09 could not read secret 'op://<vault>/<item>/credential': error initializing client: response: promptError
+2026-12-03 14:30:13,007 이어서 실행: 끝난 실행 442건은 건너뜁니다. 남은 작업 818개
+2026-12-03 14:58:10,636 실행 1260건 기록: results/runs/v2_test_chk_main.jsonl (FAIL 0, 작업 오류 0, 청구액 $2.0180)

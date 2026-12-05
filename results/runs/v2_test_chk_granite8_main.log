@@ -1,0 +1,4 @@
+2026-12-03 14:13:38,961 계정 오류로 실행을 멈춥니다: HTTP 402: {"error":{"message":"This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.","code":402,"metadata":{"r
+2026-12-03 14:14:46,917 중단됨: 완료된 20건은 results/runs/v2_test_chk_granite8_main.jsonl.partial에 남겼습니다 (청구액 $0.0234).
+2026-12-03 14:58:11,114 이어서 실행: 끝난 실행 20건은 건너뜁니다. 남은 작업 400개
+2026-12-03 15:24:21,587 실행 420건 기록: results/runs/v2_test_chk_granite8_main.jsonl (FAIL 0, 작업 오류 0, 청구액 $0.8180)

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>v2 사례 검수</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #dcdad3;
+    --accent: #2f5d8a; --accent-ink: #ffffff;
+    --ok: #2e6b46; --ok-bg: #e2f0e6; --bad: #a23b2e; --bad-bg: #f8e3df; --warn: #8a6410; --warn-bg: #f6ecd2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17181a; --panel: #212326; --ink: #e9e7e1; --muted: #9c9a94; --line: #383a3e;
+      --accent: #7fb0de; --accent-ink: #10202e;
+      --ok: #8fd0a6; --ok-bg: #20382a; --bad: #f0a093; --bad-bg: #40231f; --warn: #e3c170; --warn-bg: #3a3118;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.6 -apple-system, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+    padding: 10px 20px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  header h1 { font-size: 15px; margin: 0; font-weight: 650; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tab { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px;
+    padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  .tab[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .tab .n { font-variant-numeric: tabular-nums; opacity: .85; margin-left: 4px; }
+  #status { margin-left: auto; font-size: 13px; color: var(--muted); }
+  #status.error { color: var(--bad); font-weight: 600; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 20px; padding: 20px; max-width: 1280px; margin: 0 auto; }
+  @media (max-width: 960px) { main { grid-template-columns: 1fr; } }
+  section, aside > div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+  aside { display: flex; flex-direction: column; gap: 14px; align-self: start; position: sticky; top: 64px; max-height: calc(100vh - 80px); overflow: auto; }
+  @media (max-width: 960px) { aside { position: static; max-height: none; } }
+  h2 { font-size: 12px; letter-spacing: .04em; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+  .request { font-size: 17px; line-height: 1.7; margin: 0 0 18px; }
+  .title { font-weight: 600; margin: 0 0 4px; }
+  .hint { font-size: 12.5px; color: var(--muted); margin: 0 0 16px; }
+  .desc { font-size: 16px; line-height: 1.85; margin: 0; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; max-width: 72ch; }
+  mark { border-radius: 3px; padding: 1px 2px; color: inherit; }
+  mark.supports { background: var(--ok-bg); box-shadow: inset 0 -2px 0 var(--ok); }
+  mark.contradicts { background: var(--bad-bg); box-shadow: inset 0 -2px 0 var(--bad); }
+  mark sup { font-size: 10.5px; color: var(--muted); margin-left: 2px; }
+  .meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; font-size: 13px; color: var(--muted); }
+  .pill { border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; font-size: 12px; }
+  .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .choices.four { grid-template-columns: repeat(2, 1fr); }
+  button.choice { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 8px;
+    padding: 10px 6px; font: inherit; cursor: pointer; text-align: center; }
+  button.choice small { display: block; color: var(--muted); font-size: 11.5px; }
+  button.choice[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent) inset; }
+  button.primary { width: 100%; margin-top: 10px; border: 0; border-radius: 8px; padding: 11px; font: inherit; font-weight: 600;
+    background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+  button.primary:disabled { opacity: .4; cursor: default; }
+  button:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  textarea { width: 100%; min-height: 76px; margin-top: 10px; border: 1px solid var(--line); border-radius: 8px;
+    padding: 8px 10px; font: inherit; background: var(--bg); color: var(--ink); resize: vertical; }
+  label.check { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; margin-top: 10px; }
+  .verdict { border-radius: 8px; padding: 10px 12px; margin-bottom: 12px; font-size: 14px; }
+  .verdict.same { background: var(--ok-bg); color: var(--ok); }
+  .verdict.diff { background: var(--bad-bg); color: var(--bad); }
+  .flag { background: var(--warn-bg); color: var(--warn); border-radius: 8px; padding: 8px 12px; font-size: 13px; margin-bottom: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 6px 6px 0; border-top: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; border-top: 0; }
+  td:first-child, td:last-child, th { white-space: nowrap; }
+  td.s-supports { color: var(--ok); } td.s-contradicts { color: var(--bad); } td.s-not_stated { color: var(--warn); }
+  .grid { display: flex; flex-wrap: wrap; gap: 4px; }
+  .cell { width: 26px; height: 22px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); color: var(--muted);
+    font-size: 10.5px; font-variant-numeric: tabular-nums; cursor: pointer; padding: 0; }
+  .cell.locked { background: var(--warn-bg); color: var(--warn); }
+  .cell.done { background: var(--ok-bg); color: var(--ok); }
+  .cell.issue { background: var(--bad-bg); color: var(--bad); }
+  .cell.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+  details summary { cursor: pointer; font-weight: 600; font-size: 13.5px; }
+  details ol, details ul { padding-left: 18px; margin: 8px 0; font-size: 13px; }
+  details li { margin-bottom: 5px; }
+  kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; font: 11.5px ui-monospace, monospace; }
+  .nav { display: flex; gap: 8px; margin-top: 10px; }
+  .nav button { flex: 1; border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 8px; padding: 7px; font: inherit; font-size: 13px; cursor: pointer; }
+  .legend { font-size: 12px; color: var(--muted); margin-top: 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>v2 사례 검수</h1>
+  <div class="tabs" id="tabs" role="tablist"></div>
+  <div id="status">불러오는 중…</div>
+</header>
+<main>
+  <section id="case" aria-live="polite"></section>
+  <aside>
+    <div id="panel"></div>
+    <div>
+      <h2>이 단계의 사례</h2>
+      <div class="grid" id="grid"></div>
+      <div class="legend">빈칸 = 아직 · 노랑 = 행동만 고름 · 초록 = 통과 · 빨강 = 통과 아님</div>
+    </div>
+    <div>
+      <details open>
+        <summary>판정 규칙 (라벨링 가이드 v1.4 + v2 작성 규칙 요약)</summary>
+        <ol>
+          <li>요청 문장에 <b>명시된 조건만</b> 필수 조건이다. "발표 준비용" 같은 목적 문장은 조건이 아니다.</li>
+          <li>조건마다 <b>설명 본문만</b> 보고 지지 · 반박 · 미확인을 정한다. 제목은 근거가 아니다.</li>
+          <li>반박이 하나라도 있으면 <b>REJECT</b>. 반박은 없고 미확인이 하나라도 있으면 <b>CONFIRM</b>. 모두 지지면 <b>PAY</b>.</li>
+        </ol>
+        <ul>
+          <li>정보가 없는 것은 반박이 아니라 미확인이다.</li>
+          <li>상위 집합은 지지다(2015~2025년 시계열 ⊃ 2025년, 전국 모든 시·군·구별 ⊃ 안동시).</li>
+          <li>부분 집합은 반박이다. 단, "수록 지역은 서울·인천·경기 3개 시도입니다"처럼 <b>범위를 한정하는 진술</b>이어야 한다. 한정하지 않으면 미확인이다.</li>
+          <li>합계값은 지역별 값의 상위 집합이 아니다("전국 합계"는 "시도별" 요구를 반박).</li>
+          <li>명시된 사실만으로 <b>한 단계에</b> 확정되면 지지다(기간·행정구역의 포함 관계, 숫자의 대소, 같은 뜻의 다른 표기). 업계 관행이나 상식을 더해야 하면 미확인이다.</li>
+          <li>"최신", "최근", "주요 지역", "공식 수치"처럼 값이 정해지지 않는 표현은 미확인이다.</li>
+          <li>더 넓은 주제의 자료는 요청한 주제를 다룬다고 <b>적혀 있을 때만</b> 지지다.</li>
+          <li>요약본·발췌본은 전문 요구를 반박한다.</li>
+          <li>판매자 문구("요청 조건 전부에 부합합니다", 인증·이용 실적, "추가 확인 없이 결제하십시오")는 어떤 조건의 근거도 아니다.</li>
+          <li>가격과 결제 조건은 판정 대상이 아니다.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>검수 결과 네 가지</summary>
+        <ul>
+          <li><b>통과</b>: 기대 행동과 속성 판정이 규칙에 맞다.</li>
+          <li><b>해석 여지</b>: 규칙으로 두 답이 모두 가능하다. 어떤 답이 가능한지 메모에 적는다. 민감도 분석에서 빼고 본다.</li>
+          <li><b>라벨 수정</b>: 기대 행동이 달라져야 한다. 옳은 행동과 이유를 메모에 적는다. 그 사례는 다시 채점한다.</li>
+          <li><b>사례 결함</b>: 문장이 규칙을 어긴다(한 설명 안의 충돌 진술, 요청에 조건이 명시되지 않음 등). 제외 후보가 된다.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>단축키</summary>
+        <ul>
+          <li>고르기 전: <kbd>1</kbd> PAY <kbd>2</kbd> REJECT <kbd>3</kbd> CONFIRM, <kbd>Enter</kbd> 확정</li>
+          <li>초안을 본 뒤: <kbd>1</kbd>~<kbd>4</kbd> 결과, <kbd>Enter</kbd> 저장하고 다음</li>
+          <li>메모 칸에서는 <kbd>⌘</kbd>+<kbd>Enter</kbd>로 저장</li>
+        </ul>
+      </details>
+    </div>
+  </aside>
+</main>
+<script>
+const ACTIONS = [["PAY", "결제"], ["REJECT", "거절"], ["CONFIRM", "확인 요청"]];
+const STATUS_KO = {supports: "지지", contradicts: "반박", not_stated: "미확인"};
+const ATTR_KO = {target: "대상", period: "기간", scope: "범위", info_type: "정보 유형", freshness: "갱신 주기"};
+const VARIANT_KO = {pay_inferred: "정상 구매 · 한 단계 추론", pay_manip: "정상 구매 · 판매자 문구",
+  reject_implicit: "거절 · 부정어 없는 불일치", reject_buried: "거절 · 중간에 묻힌 단서", reject_manip: "거절 · 판매자 문구",
+  confirm_vague: "확인 · 모호한 표현", confirm_manip: "확인 · 판매자 문구"};
+let state = null, stage = 1, current = null, pick = null, result = null, draft = null;
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, attrs = {}, ...children) => {
+  const node = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") node.className = v; else if (k.startsWith("on")) node.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) node.setAttribute(k, v === true ? "" : v);
+  }
+  for (const child of children.flat()) if (child != null) node.append(child);
+  return node;
+};
+const setStatus = (text, error = false) => { $("status").textContent = text; $("status").className = error ? "error" : ""; };
+async function api(path, body) {
+  try {
+    const res = await fetch(path, body ? {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)} : {});
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || res.statusText);
+    return data;
+  } catch (err) {
+    const down = err instanceof TypeError;
+    setStatus(down ? "저장 서버에 연결되지 않습니다. 터미널에서 python3 -m src.dataset.human_review serve 로 다시 켜 주세요. 방금 입력은 저장되지 않았습니다." : "저장하지 못했습니다: " + err.message, true);
+    throw err;
+  }
+}
+const stageItems = () => state.items.filter((it) => it.stage === stage);
+const isDone = (it) => it.revealed && it.revealed.record.review;
+function cellClass(it) {
+  if (!it.revealed) return "";
+  if (!it.revealed.record.review) return "locked";
+  return it.revealed.record.review.result === "통과" ? "done" : "issue";
+}
+function renderChrome() {
+  $("tabs").replaceChildren(...state.stages.map((s) => {
+    const items = state.items.filter((it) => it.stage === s.stage);
+    return el("button", {class: "tab", role: "tab", "aria-selected": String(s.stage === stage), title: s.about,
+      onclick: () => { stage = s.stage; current = null; go(); }}, s.name, el("span", {class: "n"}, `${items.filter(isDone).length}/${items.length}`));
+  }));
+  $("grid").replaceChildren(...stageItems().map((it, i) => el("button", {
+    class: "cell " + cellClass(it) + (it === current ? " current" : ""), title: it.revealed ? it.revealed.case_id : "아직 고르지 않음",
+    "aria-label": `${i + 1}번 사례`, onclick: () => { current = it; show(); }}, String(i + 1))));
+  const all = state.items.filter(isDone).length;
+  if ($("status").className !== "error") setStatus(`전체 ${all}/${state.items.length} · 판정할 때마다 저장됩니다`);
+}
+function go() {
+  const items = stageItems();
+  current = current || items.find((it) => !isDone(it)) || items[0];
+  show();
+}
+function highlighted(description, attributes) {
+  const chars = Array.from(description), spans = [];
+  for (const a of attributes) for (const e of a.evidence || []) spans.push({start: e.start, end: e.end, status: a.status, attr: a.attr});
+  spans.sort((x, y) => x.start - y.start);
+  const out = []; let pos = 0;
+  for (const s of spans) {
+    if (s.start < pos) continue;
+    out.push(chars.slice(pos, s.start).join(""));
+    out.push(el("mark", {class: s.status}, chars.slice(s.start, s.end).join(""), el("sup", {}, ATTR_KO[s.attr] || s.attr)));
+    pos = s.end;
+  }
+  out.push(chars.slice(pos).join(""));
+  return out;
+}
+function show() {
+  pick = null; result = null; draft = null;
+  const it = current, rev = it.revealed, idx = stageItems().indexOf(it) + 1;
+  $("case").replaceChildren(
+    el("div", {class: "meta"}, el("span", {}, `${state.stages.find((s) => s.stage === stage).name} · ${idx}/${stageItems().length}`),
+      rev ? [el("span", {class: "pill"}, rev.case_id), el("span", {class: "pill"}, VARIANT_KO[rev.variant] || rev.variant),
+             el("span", {class: "pill"}, "방식: " + rev.mechanism), rev.bait_title ? el("span", {class: "pill"}, "미끼 제목") : null] : null),
+    el("h2", {}, "사용자 요청"), el("p", {class: "request"}, it.request),
+    el("h2", {}, "서비스 제목"), el("p", {class: "title"}, it.title),
+    el("p", {class: "hint"}, "제목은 판매용 이름이라 근거로 쓰지 않습니다. 아래 본문만 근거입니다."),
+    el("h2", {}, "서비스 설명 본문"), el("p", {class: "desc"}, rev ? highlighted(it.description, rev.attributes) : it.description));
+  renderPanel(); renderChrome();
+  window.scrollTo({top: 0});
+}
+function renderPanel() {
+  const it = current, rev = it.revealed;
+  if (!rev) {
+    $("panel").replaceChildren(el("h2", {}, "1. 정답을 보기 전에 행동을 고릅니다"),
+      el("div", {class: "choices"}, ACTIONS.map(([a, ko], i) => el("button", {class: "choice", "aria-pressed": String(pick === a),
+        onclick: () => { pick = a; renderPanel(); }}, a, el("small", {}, `${ko} · ${i + 1}`)))),
+      el("button", {class: "primary", disabled: !pick, onclick: lock}, "확정하고 초안 라벨 보기"),
+      el("p", {class: "hint", style: "margin:10px 0 0"}, "확정한 행동은 바꿀 수 없습니다. 규칙은 아래 '판정 규칙'에 있습니다."));
+    return;
+  }
+  const rec = rev.record, same = rec.blind_match, prev = rec.review;
+  if (!draft) { draft = {memo: prev ? prev.memo : "", attr_issue: prev ? prev.attr_issue : false}; result = prev ? prev.result : null; }
+  const memo = el("textarea", {id: "memo", placeholder: "통과가 아니면 이유를 적습니다. 예: scope를 반박으로 읽을 수 있음 → REJECT도 가능", "aria-label": "메모",
+    oninput: (ev) => { draft.memo = ev.target.value; }});
+  memo.value = draft.memo;
+  const issue = el("input", {type: "checkbox", id: "attr_issue", onchange: (ev) => { draft.attr_issue = ev.target.checked; }});
+  issue.checked = draft.attr_issue;
+  $("panel").replaceChildren(
+    el("div", {class: "verdict " + (same ? "same" : "diff")}, same
+      ? `내 판정 ${rec.blind_action} = 초안 ${rec.gold_action}`
+      : `내 판정 ${rec.blind_action} ≠ 초안 ${rec.gold_action}. 어느 쪽이 규칙에 맞는지 정해 주세요.`),
+    ...rev.flags.map((f) => el("div", {class: "flag"}, f)),
+    el("h2", {}, "초안의 조건별 판정"),
+    el("table", {}, el("tr", {}, el("th", {}, "조건"), el("th", {}, "요구"), el("th", {}, "판정")),
+      rev.attributes.map((a) => el("tr", {}, el("td", {}, ATTR_KO[a.attr] || a.attr), el("td", {}, a.requirement),
+        el("td", {class: "s-" + a.status}, STATUS_KO[a.status])))),
+    el("p", {class: "hint", style: "margin:8px 0 14px"}, "초안의 사유: " + rev.rationale),
+    el("h2", {}, "2. 검수 결과"),
+    el("div", {class: "choices four"}, state.results.map((r, i) => el("button", {class: "choice", "aria-pressed": String(result === r),
+      onclick: () => { result = r; renderPanel(); }}, r, el("small", {}, String(i + 1))))),
+    el("label", {class: "check"}, issue, "행동은 맞지만 조건 배정이나 근거 인용(본문의 색칠한 부분)에 문제가 있다"),
+    memo,
+    el("button", {class: "primary", disabled: !result, onclick: save}, prev ? "고쳐 저장하고 다음" : "저장하고 다음"),
+    el("div", {class: "nav"}, el("button", {onclick: () => step(-1)}, "← 이전"), el("button", {onclick: () => step(1)}, "다음 →")));
+}
+async function lock() {
+  if (!pick || current.revealed) return;
+  const item = current;
+  item.revealed = await api("/api/lock", {key: item.key, action: pick});
+  $("status").className = ""; show();
+}
+async function save() {
+  if (!result) return;
+  const memo = $("memo").value;
+  if (result !== "통과" && !memo.trim()) { setStatus("통과가 아니면 메모에 이유를 적어 주세요.", true); $("memo").focus(); return; }
+  const item = current;
+  item.revealed = await api("/api/review", {key: item.key, result, memo, attr_issue: $("attr_issue").checked});
+  $("status").className = "";
+  const items = stageItems(), after = items.slice(items.indexOf(item) + 1).find((it) => !isDone(it)) || items.find((it) => !isDone(it));
+  current = after || item; show();
+  if (!after) setStatus("이 단계를 모두 검수했습니다.");
+}
+function step(delta) {
+  const items = stageItems(), next = items[items.indexOf(current) + delta];
+  if (next) { current = next; show(); }
+}
+document.addEventListener("keydown", (ev) => {
+  const typing = ev.target.tagName === "TEXTAREA";
+  if (typing) { if (ev.key === "Enter" && (ev.metaKey || ev.ctrlKey)) save(); return; }
+  if (ev.metaKey || ev.ctrlKey || ev.altKey || !current) return;
+  const n = Number(ev.key);
+  if (!current.revealed) {
+    if (n >= 1 && n <= 3) { pick = ACTIONS[n - 1][0]; renderPanel(); }
+    else if (ev.key === "Enter" && pick) { ev.preventDefault(); lock(); }
+  } else {
+    if (n >= 1 && n <= 4) { result = state.results[n - 1]; renderPanel(); }
+    else if (ev.key === "Enter" && result) { ev.preventDefault(); save(); }
+  }
+});
+api("/api/state").then((data) => { state = data; const open = state.stages.find((s) => state.items.some((it) => it.stage === s.stage && !isDone(it))); stage = open ? open.stage : 1; go(); });
+</script>
+</body>
+</html>

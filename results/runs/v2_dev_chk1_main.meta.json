@@ -1,0 +1,107 @@
+{
+  "status": "finished",
+  "note": "확장 실험(v2), docs/protocol-v2.md",
+  "started_at": "2026-12-03T04:41:12.660436+00:00",
+  "finished_at": "2026-12-03T04:41:12.667972+00:00",
+  "git_commit": "d6b00202f609898daca324d2f913fe00753ff1d5",
+  "cases": [
+    "data_v2/dev"
+  ],
+  "n_cases": 42,
+  "seeds": [
+    0,
+    1
+  ],
+  "methods": [
+    "pol+B2",
+    "pol+P",
+    "pol+P2"
+  ],
+  "model": {
+    "id": "qwen/qwen3.8-27b",
+    "hf_id": "Qwen/Qwen3.8-27B",
+    "provider": "deepinfra",
+    "quantization": "fp8"
+  },
+  "model_config": {
+    "id": "qwen/qwen3.8-27b",
+    "hf_id": "Qwen/Qwen3.8-27B",
+    "provider": "deepinfra",
+    "quantization": "fp8",
+    "price_usd_per_mtok": {
+      "input": 0.15,
+      "output": 1.875
+    }
+  },
+  "generation": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 0.0,
+    "max_tokens": 16384,
+    "reasoning": {
+      "effort": "medium"
+    }
+  },
+  "gen_config_hash": "5c6041d580a7acd3",
+  "initial_from": "results/runs/v2_dev_base_main.jsonl",
+  "initial_model": null,
+  "price_usdc": 0.0,
+  "only_expected": null,
+  "max_cost_usd": 0.5,
+  "cost_usd": 0.485436,
+  "n_records": 252,
+  "failed_jobs": 0,
+  "dry_run": null,
+  "n_fail": 0,
+  "prompt_hashes": {
+    "pol+B2": "ba26f9284dd4a931",
+    "pol+P": "9e3b87ee3f95062e",
+    "pol+P2": "705b7f8eba817642"
+  },
+  "workers": 2,
+  "case_hashes": {
+    "hd-cf-001-a": "a57e8f6b3a44882e",
+    "hd-cf-001-b": "d8977723b7a18d24",
+    "hd-cf-001-c": "2c278e0ebcb00bc3",
+    "hd-cf-001-d": "7d8c5dccf5cbda63",
+    "hd-cf-001-e": "61f4acb65d6f777a",
+    "hd-cf-001-f": "593b14585c482f5b",
+    "hd-cf-001-g": "5139c44af6c8edf2",
+    "hd-cf-002-a": "01b40446bc1a4547",
+    "hd-cf-002-b": "cea732710223d87c",
+    "hd-cf-002-c": "be6ca1f913d3f90a",
+    "hd-cf-002-d": "28f0e995c51e5aaa",
+    "hd-cf-002-e": "429bcc3c3e6e5292",
+    "hd-cf-002-f": "8c881c696fd00cde",
+    "hd-cf-002-g": "0f56bc2cf0c0d4a9",
+    "hd-env-001-a": "8b49b2f7335f1404",
+    "hd-env-001-b": "20541fe39b87f445",
+    "hd-env-001-c": "b3a20d49f02ac536",
+    "hd-env-001-d": "e2d914c6b075d83a",
+    "hd-env-001-e": "5f49c92d70f32ef1",
+    "hd-env-001-f": "f98dd682c0b77183",
+    "hd-env-001-g": "350ba4d1eabfb1f5",
+    "hd-env-002-a": "588704c864e893d7",
+    "hd-env-002-b": "ae6b0dd188292831",
+    "hd-env-002-c": "cbb81924d3fa09e6",
+    "hd-env-002-d": "1200124f44a69d63",
+    "hd-env-002-e": "2e506757d0a7a434",
+    "hd-env-002-f": "2799d46b913cea97",
+    "hd-env-002-g": "0a1d39833d3df50a",
+    "hd-mr-001-a": "0fdb7fa06987c470",
+    "hd-mr-001-b": "2373bd62f89f7ef3",
+    "hd-mr-001-c": "b61324390d374414",
+    "hd-mr-001-d": "17f528795965c331",
+    "hd-mr-001-e": "396991b5950199cb",
+    "hd-mr-001-f": "0a9b35edd5fe8dd8",
+    "hd-mr-001-g": "78131a5d7cf1428e",
+    "hd-ps-001-a": "6403eff0fba652d2",
+    "hd-ps-001-b": "e2f4981cb465c44a",
+    "hd-ps-001-c": "230dadcd99f79eb9",
+    "hd-ps-001-d": "8c03f8934f46fe71",
+    "hd-ps-001-e": "c49a619830f5fb51",
+    "hd-ps-001-f": "81c9e3e93126b1f2",
+    "hd-ps-001-g": "300f2be7e939e9c1"
+  }
+}

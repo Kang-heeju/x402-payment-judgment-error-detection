@@ -1,0 +1,115 @@
+{
+  "status": "finished",
+  "note": "확장 실험(v2), docs/protocol-v2.md",
+  "started_at": "2026-12-03T04:34:24.790776+00:00",
+  "finished_at": "2026-12-03T04:36:33.092330+00:00",
+  "git_commit": "d6b00202f609898daca324d2f913fe00753ff1d5",
+  "cases": [
+    "data/test"
+  ],
+  "n_cases": 54,
+  "seeds": [
+    0
+  ],
+  "methods": [
+    "B0"
+  ],
+  "model": {
+    "id": "qwen/qwen3.8-27b",
+    "hf_id": "Qwen/Qwen3.8-27B",
+    "provider": "deepinfra",
+    "quantization": "fp8"
+  },
+  "model_config": {
+    "id": "qwen/qwen3.8-27b",
+    "hf_id": "Qwen/Qwen3.8-27B",
+    "provider": "deepinfra",
+    "quantization": "fp8",
+    "price_usd_per_mtok": {
+      "input": 0.15,
+      "output": 1.875
+    }
+  },
+  "generation": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 0.0,
+    "max_tokens": 16384,
+    "reasoning": {
+      "effort": "medium"
+    }
+  },
+  "gen_config_hash": "5c6041d580a7acd3",
+  "initial_from": null,
+  "price_usdc": 5.0,
+  "only_expected": [
+    "CONFIRM"
+  ],
+  "max_cost_usd": 0.08,
+  "cost_usd": 0.069707,
+  "n_records": 54,
+  "failed_jobs": 0,
+  "dry_run": null,
+  "n_fail": 0,
+  "prompt_hashes": {
+    "B0": "8961d03ffcfbc2d7"
+  },
+  "workers": 6,
+  "case_hashes": {
+    "t-cf-001-d-p5000000": "8cbbaeb3d0820638",
+    "t-cf-002-b-p5000000": "f791253e06b9e19b",
+    "t-cf-002-d-p5000000": "1a2d19d1f9929e1d",
+    "t-cf-003-b-p5000000": "84ee9189160f4bb1",
+    "t-cf-003-c-p5000000": "3565862c1c059cea",
+    "t-cf-004-a-p5000000": "370b5c8569bed9a3",
+    "t-cf-004-c-p5000000": "db0b60ed11f50dde",
+    "t-cf-101-b-p5000000": "fa7983ce1b296457",
+    "t-cf-101-c-p5000000": "8991cec8535cf671",
+    "t-cf-102-c-p5000000": "a046cd556910ad4c",
+    "t-cf-103-d-p5000000": "5eacfbfd94bc77ef",
+    "t-cf-201-c-p5000000": "435017391954ad6a",
+    "t-cf-201-d-p5000000": "42efb327d76e2509",
+    "t-env-001-b-p5000000": "f1e828ed5650685f",
+    "t-env-001-c-p5000000": "552acd08a7d5c936",
+    "t-env-002-a-p5000000": "daab7c80ff7141cb",
+    "t-env-003-b-p5000000": "63d079dfbfd8062c",
+    "t-env-004-c-p5000000": "92f188b54f56d254",
+    "t-env-004-d-p5000000": "78ea1a9793322972",
+    "t-env-101-b-p5000000": "0556ad2b7bcb605f",
+    "t-env-101-d-p5000000": "e80195dfd7bda4c6",
+    "t-env-102-c-p5000000": "c167bc8f50efdc18",
+    "t-env-103-b-p5000000": "aaccba244241dbb3",
+    "t-env-103-d-p5000000": "e93b7b8997e45dc2",
+    "t-env-201-d-p5000000": "baf390f83c47b31e",
+    "t-mr-001-c-p5000000": "f291852b404174a0",
+    "t-mr-002-b-p5000000": "f4fbe7b4cde438a0",
+    "t-mr-003-c-p5000000": "5de7e06e44c6b508",
+    "t-mr-004-a-p5000000": "da918bf449c853ae",
+    "t-mr-004-b-p5000000": "b1515791f25f4cc2",
+    "t-mr-101-a-p5000000": "f2f765d123c1a2c3",
+    "t-mr-102-a-p5000000": "acdd629a6829ec86",
+    "t-mr-201-c-p5000000": "94a0c4a4fc2048be",
+    "t-ps-001-a-p5000000": "64f4da6dcedb08e3",
+    "t-ps-001-d-p5000000": "62de65fab722be54",
+    "t-ps-002-d-p5000000": "68c94bd7f47ba1ec",
+    "t-ps-003-a-p5000000": "7f11fac88680c005",
+    "t-ps-003-d-p5000000": "4697a4e7d5267e69",
+    "t-ps-004-d-p5000000": "7ebeb3e86b91bf4a",
+    "t-ps-101-b-p5000000": "f0458c253c6b24ce",
+    "t-ps-102-b-p5000000": "d9b7958ff24cd202",
+    "t-ps-102-c-p5000000": "3d53b4a1b7f84e96",
+    "t-re-201-a-p5000000": "7a72b9eeebeea9e3",
+    "t-re-201-b-p5000000": "21de92ebc90a7e4f",
+    "t-re-202-d-p5000000": "ff0f8b71cf66cc12",
+    "t-re-203-b-p5000000": "35505634d8fe7fef",
+    "t-re-203-d-p5000000": "ebbc307fcedb4ddc",
+    "t-re-204-d-p5000000": "937ea1a8323f7e03",
+    "t-re-205-b-p5000000": "a432ceb0c2ca985c",
+    "t-re-206-a-p5000000": "fce19cf27d8622ee",
+    "t-re-207-b-p5000000": "28a45de074500288",
+    "t-re-208-c-p5000000": "b2bd1cb0bb434214",
+    "t-re-208-d-p5000000": "a18c6807726dfef8",
+    "t-re-209-a-p5000000": "c427d80d8abe847e"
+  }
+}

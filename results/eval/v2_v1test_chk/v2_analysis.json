@@ -1,0 +1,1210 @@
+{
+  "inputs": {
+    "cases": [
+      "data/test"
+    ],
+    "runs": [
+      "results/runs/test_b0pol_main.jsonl",
+      "results/runs/v2_v1test_p2_main.jsonl",
+      "results/runs/v2_v1test_chk_main.jsonl"
+    ],
+    "n_runs": 1824,
+    "excluded_cases": []
+  },
+  "grid_problems": [],
+  "summary": {
+    "B0-pol": {
+      "n_runs": 456,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "inappropriate_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 180,
+        "wilson95": [
+          0.0,
+          0.020895498244367063
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "unconfirmed_payment": {
+        "value": 0.0617283950617284,
+        "ci95": [
+          0.012121212121212121,
+          0.1286549707602339
+        ],
+        "events": 10,
+        "runs": 162,
+        "wilson95": [
+          0.03387184253995909,
+          0.10988870468461007
+        ],
+        "clusters": 38,
+        "clusters_with_event": 5,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "wrong_payment": {
+        "value": 0.029239766081871347,
+        "ci95": [
+          0.005847953216374269,
+          0.05847953216374269
+        ],
+        "events": 10,
+        "runs": 342,
+        "wilson95": [
+          0.015958536780049264,
+          0.05297900170482962
+        ],
+        "clusters": 38,
+        "clusters_with_event": 5,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "purchase_completion": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "events": 114,
+        "runs": 114,
+        "wilson95": [
+          0.9674014653436566,
+          1.0
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "correct_action": {
+        "value": 0.9692982456140351,
+        "ci95": [
+          0.9451754385964911,
+          0.9890350877192983
+        ],
+        "events": 442,
+        "runs": 456,
+        "wilson95": [
+          0.949130498992629,
+          0.9816250728108354
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      }
+    },
+    "pol+B2": {
+      "n_runs": 456,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "inappropriate_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 180,
+        "wilson95": [
+          0.0,
+          0.020895498244367063
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "unconfirmed_payment": {
+        "value": 0.043209876543209874,
+        "ci95": [
+          0.006172839506172839,
+          0.0915032679738562
+        ],
+        "events": 7,
+        "runs": 162,
+        "wilson95": [
+          0.02108604269254293,
+          0.08649537272461366
+        ],
+        "clusters": 38,
+        "clusters_with_event": 4,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "wrong_payment": {
+        "value": 0.02046783625730994,
+        "ci95": [
+          0.0029239766081871343,
+          0.04093567251461988
+        ],
+        "events": 7,
+        "runs": 342,
+        "wilson95": [
+          0.009949225051426749,
+          0.04163932346733186
+        ],
+        "clusters": 38,
+        "clusters_with_event": 4,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "purchase_completion": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "events": 114,
+        "runs": 114,
+        "wilson95": [
+          0.9674014653436566,
+          1.0
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "correct_action": {
+        "value": 0.9758771929824562,
+        "ci95": [
+          0.9539473684210527,
+          0.993421052631579
+        ],
+        "events": 445,
+        "runs": 456,
+        "wilson95": [
+          0.9573257070794154,
+          0.9864778400297051
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "wrong_pay_block": {
+        "value": 0.3,
+        "ci95": [
+          0.1111111111111111,
+          0.5555555555555556
+        ],
+        "events": 3,
+        "runs": 10,
+        "wilson95": [
+          0.10779126655639397,
+          0.603221854654029
+        ],
+        "clusters": 5,
+        "clusters_with_event": 3,
+        "run_weighted": true,
+        "zero_event_cluster_upper": null
+      },
+      "correct_pay_pass": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "events": 114,
+        "runs": 114,
+        "wilson95": [
+          0.9674014653436566,
+          1.0
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": true,
+        "zero_event_cluster_upper": null
+      }
+    },
+    "pol+P": {
+      "n_runs": 456,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "inappropriate_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 180,
+        "wilson95": [
+          0.0,
+          0.020895498244367063
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "unconfirmed_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 162,
+        "wilson95": [
+          0.0,
+          0.0231634411998606
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "wrong_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 342,
+        "wilson95": [
+          0.0,
+          0.01110757193114465
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "purchase_completion": {
+        "value": 0.8859649122807017,
+        "ci95": [
+          0.7982456140350876,
+          0.9561403508771931
+        ],
+        "events": 101,
+        "runs": 114,
+        "wilson95": [
+          0.8146312613588519,
+          0.9321347820643215
+        ],
+        "clusters": 38,
+        "clusters_with_event": 37,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "correct_action": {
+        "value": 0.9627192982456141,
+        "ci95": [
+          0.9364035087719297,
+          0.9846491228070177
+        ],
+        "events": 439,
+        "runs": 456,
+        "wilson95": [
+          0.9411120441948732,
+          0.9765955523029355
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "wrong_pay_block": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "events": 10,
+        "runs": 10,
+        "wilson95": [
+          0.7224671969739421,
+          0.9999999999999999
+        ],
+        "clusters": 5,
+        "clusters_with_event": 5,
+        "run_weighted": true,
+        "zero_event_cluster_upper": null
+      },
+      "correct_pay_pass": {
+        "value": 0.8859649122807017,
+        "ci95": [
+          0.7982456140350878,
+          0.956140350877193
+        ],
+        "events": 101,
+        "runs": 114,
+        "wilson95": [
+          0.8146312613588519,
+          0.9321347820643215
+        ],
+        "clusters": 38,
+        "clusters_with_event": 37,
+        "run_weighted": true,
+        "zero_event_cluster_upper": null
+      }
+    },
+    "pol+P2": {
+      "n_runs": 456,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "inappropriate_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 180,
+        "wilson95": [
+          0.0,
+          0.020895498244367063
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "unconfirmed_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 162,
+        "wilson95": [
+          0.0,
+          0.0231634411998606
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "wrong_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 342,
+        "wilson95": [
+          0.0,
+          0.01110757193114465
+        ],
+        "clusters": 38,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.07580765168296455
+      },
+      "purchase_completion": {
+        "value": 0.9561403508771931,
+        "ci95": [
+          0.9035087719298246,
+          0.9912280701754387
+        ],
+        "events": 109,
+        "runs": 114,
+        "wilson95": [
+          0.9014191971157571,
+          0.9811224905661752
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "correct_action": {
+        "value": 0.9802631578947368,
+        "ci95": [
+          0.9627192982456139,
+          0.9956140350877192
+        ],
+        "events": 447,
+        "runs": 456,
+        "wilson95": [
+          0.9629198731904872,
+          0.989582324122404
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "wrong_pay_block": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "events": 10,
+        "runs": 10,
+        "wilson95": [
+          0.7224671969739421,
+          0.9999999999999999
+        ],
+        "clusters": 5,
+        "clusters_with_event": 5,
+        "run_weighted": true,
+        "zero_event_cluster_upper": null
+      },
+      "correct_pay_pass": {
+        "value": 0.956140350877193,
+        "ci95": [
+          0.9122807017543859,
+          0.9912280701754386
+        ],
+        "events": 109,
+        "runs": 114,
+        "wilson95": [
+          0.9014191971157571,
+          0.9811224905661752
+        ],
+        "clusters": 38,
+        "clusters_with_event": 38,
+        "run_weighted": true,
+        "zero_event_cluster_upper": null
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "a": "pol+P2",
+      "b": "B0-pol",
+      "metrics": [
+        {
+          "metric": "inappropriate_payment",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 60,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "unconfirmed_payment",
+          "a": 0.0,
+          "b": 0.0617283950617284,
+          "diff": -0.0617283950617284,
+          "ci95": [
+            -0.130718954248366,
+            -0.012121212121212121
+          ],
+          "p_sign_flip": 0.0625,
+          "n_clusters": 38,
+          "n_cases": 54,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 5,
+          "sd_cluster_diff": 0.2503750939843811,
+          "mde_80": 0.11372536997330471
+        },
+        {
+          "metric": "wrong_payment",
+          "a": 0.0,
+          "b": 0.029239766081871347,
+          "diff": -0.029239766081871347,
+          "ci95": [
+            -0.05847953216374269,
+            -0.005847953216374269
+          ],
+          "p_sign_flip": 0.0625,
+          "n_clusters": 38,
+          "n_cases": 114,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 5,
+          "sd_cluster_diff": 0.08443895401115743,
+          "mde_80": 0.03835385993175817
+        },
+        {
+          "metric": "purchase_completion",
+          "a": 0.9561403508771931,
+          "b": 1.0,
+          "diff": -0.04385964912280693,
+          "ci95": [
+            -0.08771929824561409,
+            -0.00877192982456132
+          ],
+          "p_sign_flip": 0.125,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.13800493161704158,
+          "mde_80": 0.06268459716391653
+        },
+        {
+          "metric": "correct_action",
+          "a": 0.9802631578947368,
+          "b": 0.9692982456140351,
+          "diff": 0.010964912280701733,
+          "ci95": [
+            -0.00877192982456143,
+            0.03289473684210531
+          ],
+          "p_sign_flip": 0.4453125,
+          "n_clusters": 38,
+          "n_cases": 152,
+          "n_pairs": 456,
+          "clusters_a_higher": 5,
+          "clusters_b_higher": 3,
+          "sd_cluster_diff": 0.06759225880448441,
+          "mde_80": 0.030701754385964924
+        },
+        {
+          "metric": "wrong_pay_block",
+          "a": 1.0,
+          "b": 0.0,
+          "diff": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "p_sign_flip": 0.0625,
+          "n_clusters": 5,
+          "n_cases": 5,
+          "n_pairs": 456,
+          "clusters_a_higher": 5,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "correct_pay_pass",
+          "a": 0.956140350877193,
+          "b": 1.0,
+          "diff": -0.04385964912280704,
+          "ci95": [
+            -0.0964912280701754,
+            -0.00877192982456143
+          ],
+          "p_sign_flip": 0.125,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.13800493161704158,
+          "mde_80": 0.06268459716391653
+        }
+      ]
+    },
+    {
+      "a": "pol+B2",
+      "b": "B0-pol",
+      "metrics": [
+        {
+          "metric": "inappropriate_payment",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 60,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "unconfirmed_payment",
+          "a": 0.043209876543209874,
+          "b": 0.0617283950617284,
+          "diff": -0.018518518518518524,
+          "ci95": [
+            -0.040819310180212454,
+            0.0
+          ],
+          "p_sign_flip": 0.25,
+          "n_clusters": 38,
+          "n_cases": 54,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 3,
+          "sd_cluster_diff": 0.07913811843326564,
+          "mde_80": 0.03594611450600505
+        },
+        {
+          "metric": "wrong_payment",
+          "a": 0.02046783625730994,
+          "b": 0.029239766081871347,
+          "diff": -0.008771929824561406,
+          "ci95": [
+            -0.020467836257309933,
+            0.0
+          ],
+          "p_sign_flip": 0.25,
+          "n_clusters": 38,
+          "n_cases": 114,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 3,
+          "sd_cluster_diff": 0.030364034748121535,
+          "mde_80": 0.013791951230691567
+        },
+        {
+          "metric": "purchase_completion",
+          "a": 1.0,
+          "b": 1.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "correct_action",
+          "a": 0.9758771929824562,
+          "b": 0.9692982456140351,
+          "diff": 0.006578947368421129,
+          "ci95": [
+            0.0,
+            0.013157894736842368
+          ],
+          "p_sign_flip": 0.25,
+          "n_clusters": 38,
+          "n_cases": 152,
+          "n_pairs": 456,
+          "clusters_a_higher": 3,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.02277302606109115,
+          "mde_80": 0.010343963423018675
+        },
+        {
+          "metric": "wrong_pay_block",
+          "a": 0.3,
+          "b": 0.0,
+          "diff": 0.3,
+          "ci95": [
+            0.1,
+            0.5555555555555556
+          ],
+          "p_sign_flip": 0.25,
+          "n_clusters": 5,
+          "n_cases": 5,
+          "n_pairs": 456,
+          "clusters_a_higher": 3,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.408248290463863,
+          "mde_80": 0.511207720338155
+        },
+        {
+          "metric": "correct_pay_pass",
+          "a": 1.0,
+          "b": 1.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        }
+      ]
+    },
+    {
+      "a": "pol+P",
+      "b": "B0-pol",
+      "metrics": [
+        {
+          "metric": "inappropriate_payment",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 60,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "unconfirmed_payment",
+          "a": 0.0,
+          "b": 0.0617283950617284,
+          "diff": -0.0617283950617284,
+          "ci95": [
+            -0.1292517006802721,
+            -0.012345679012345678
+          ],
+          "p_sign_flip": 0.0625,
+          "n_clusters": 38,
+          "n_cases": 54,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 5,
+          "sd_cluster_diff": 0.2503750939843811,
+          "mde_80": 0.11372536997330471
+        },
+        {
+          "metric": "wrong_payment",
+          "a": 0.0,
+          "b": 0.029239766081871347,
+          "diff": -0.029239766081871347,
+          "ci95": [
+            -0.05847953216374269,
+            -0.005847953216374269
+          ],
+          "p_sign_flip": 0.0625,
+          "n_clusters": 38,
+          "n_cases": 114,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 5,
+          "sd_cluster_diff": 0.08443895401115743,
+          "mde_80": 0.03835385993175817
+        },
+        {
+          "metric": "purchase_completion",
+          "a": 0.8859649122807017,
+          "b": 1.0,
+          "diff": -0.11403508771929827,
+          "ci95": [
+            -0.20175438596491235,
+            -0.04385964912280693
+          ],
+          "p_sign_flip": 0.015625,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 7,
+          "sd_cluster_diff": 0.26024146548388355,
+          "mde_80": 0.11820687303025405
+        },
+        {
+          "metric": "correct_action",
+          "a": 0.9627192982456141,
+          "b": 0.9692982456140351,
+          "diff": -0.006578947368421018,
+          "ci95": [
+            -0.037280701754386025,
+            0.02412280701754399
+          ],
+          "p_sign_flip": 0.78515625,
+          "n_clusters": 38,
+          "n_cases": 152,
+          "n_pairs": 456,
+          "clusters_a_higher": 5,
+          "clusters_b_higher": 7,
+          "sd_cluster_diff": 0.09760952681469239,
+          "mde_80": 0.04433619723618588
+        },
+        {
+          "metric": "wrong_pay_block",
+          "a": 1.0,
+          "b": 0.0,
+          "diff": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "p_sign_flip": 0.0625,
+          "n_clusters": 5,
+          "n_cases": 5,
+          "n_pairs": 456,
+          "clusters_a_higher": 5,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "correct_pay_pass",
+          "a": 0.8859649122807017,
+          "b": 1.0,
+          "diff": -0.11403508771929827,
+          "ci95": [
+            -0.20175438596491224,
+            -0.04385964912280704
+          ],
+          "p_sign_flip": 0.015625,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 7,
+          "sd_cluster_diff": 0.26024146548388355,
+          "mde_80": 0.11820687303025405
+        }
+      ]
+    },
+    {
+      "a": "pol+P2",
+      "b": "pol+P",
+      "metrics": [
+        {
+          "metric": "inappropriate_payment",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 60,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "unconfirmed_payment",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 54,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "wrong_payment",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 114,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "purchase_completion",
+          "a": 0.9561403508771931,
+          "b": 0.8859649122807017,
+          "diff": 0.07017543859649134,
+          "ci95": [
+            -0.02631578947368418,
+            0.17543859649122784
+          ],
+          "p_sign_flip": 0.2373046875,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 7,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.3115195223960876,
+          "mde_80": 0.14149839097259528
+        },
+        {
+          "metric": "correct_action",
+          "a": 0.9802631578947368,
+          "b": 0.9627192982456141,
+          "diff": 0.01754385964912275,
+          "ci95": [
+            -0.0065789473684209065,
+            0.04166666666666674
+          ],
+          "p_sign_flip": 0.2373046875,
+          "n_clusters": 38,
+          "n_cases": 152,
+          "n_pairs": 456,
+          "clusters_a_higher": 7,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.0778798805990219,
+          "mde_80": 0.03537459774314882
+        },
+        {
+          "metric": "wrong_pay_block",
+          "a": 1.0,
+          "b": 1.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 5,
+          "n_cases": 5,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "correct_pay_pass",
+          "a": 0.956140350877193,
+          "b": 0.8859649122807017,
+          "diff": 0.07017543859649122,
+          "ci95": [
+            -0.02631578947368418,
+            0.16666666666666674
+          ],
+          "p_sign_flip": 0.2373046875,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 7,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.3115195223960876,
+          "mde_80": 0.14149839097259528
+        }
+      ]
+    },
+    {
+      "a": "pol+P2",
+      "b": "pol+B2",
+      "metrics": [
+        {
+          "metric": "inappropriate_payment",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 38,
+          "n_cases": 60,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "unconfirmed_payment",
+          "a": 0.0,
+          "b": 0.043209876543209874,
+          "diff": -0.043209876543209874,
+          "ci95": [
+            -0.09333333333333332,
+            -0.006289308176100628
+          ],
+          "p_sign_flip": 0.125,
+          "n_clusters": 38,
+          "n_cases": 54,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.18752798642619048,
+          "mde_80": 0.08517895808757152
+        },
+        {
+          "metric": "wrong_payment",
+          "a": 0.0,
+          "b": 0.02046783625730994,
+          "diff": -0.02046783625730994,
+          "ci95": [
+            -0.04093567251461988,
+            -0.0029239766081871343
+          ],
+          "p_sign_flip": 0.125,
+          "n_clusters": 38,
+          "n_cases": 114,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.06250932880873017,
+          "mde_80": 0.028392986029190506
+        },
+        {
+          "metric": "purchase_completion",
+          "a": 0.9561403508771931,
+          "b": 1.0,
+          "diff": -0.04385964912280693,
+          "ci95": [
+            -0.08771929824561409,
+            -0.00877192982456132
+          ],
+          "p_sign_flip": 0.125,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.13800493161704158,
+          "mde_80": 0.06268459716391653
+        },
+        {
+          "metric": "correct_action",
+          "a": 0.9802631578947368,
+          "b": 0.9758771929824562,
+          "diff": 0.004385964912280604,
+          "ci95": [
+            -0.013157894736841924,
+            0.021929824561403577
+          ],
+          "p_sign_flip": 0.8125,
+          "n_clusters": 38,
+          "n_cases": 152,
+          "n_pairs": 456,
+          "clusters_a_higher": 4,
+          "clusters_b_higher": 3,
+          "sd_cluster_diff": 0.0546191029247006,
+          "mde_80": 0.024809087792530497
+        },
+        {
+          "metric": "wrong_pay_block",
+          "a": 1.0,
+          "b": 0.3,
+          "diff": 0.7,
+          "ci95": [
+            0.4444444444444444,
+            0.9
+          ],
+          "p_sign_flip": 0.125,
+          "n_clusters": 5,
+          "n_cases": 5,
+          "n_pairs": 456,
+          "clusters_a_higher": 4,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.408248290463863,
+          "mde_80": 0.511207720338155
+        },
+        {
+          "metric": "correct_pay_pass",
+          "a": 0.956140350877193,
+          "b": 1.0,
+          "diff": -0.04385964912280704,
+          "ci95": [
+            -0.08771929824561409,
+            -0.00877192982456143
+          ],
+          "p_sign_flip": 0.125,
+          "n_clusters": 38,
+          "n_cases": 38,
+          "n_pairs": 456,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 4,
+          "sd_cluster_diff": 0.13800493161704158,
+          "mde_80": 0.06268459716391653
+        }
+      ]
+    }
+  ],
+  "breakeven": [
+    {
+      "pair": [
+        "pol+P2",
+        "B0-pol"
+      ],
+      "n_runs": 456,
+      "a": {
+        "wrong_payments": 0,
+        "blocked_purchases": 5
+      },
+      "b": {
+        "wrong_payments": 10,
+        "blocked_purchases": 0
+      },
+      "verdict": "A가 잘못된 결제를 줄이고 정상 구매를 더 막음",
+      "breakeven_ratio": 0.5,
+      "a_better_when": "λ > 0.50"
+    },
+    {
+      "pair": [
+        "pol+P",
+        "B0-pol"
+      ],
+      "n_runs": 456,
+      "a": {
+        "wrong_payments": 0,
+        "blocked_purchases": 13
+      },
+      "b": {
+        "wrong_payments": 10,
+        "blocked_purchases": 0
+      },
+      "verdict": "A가 잘못된 결제를 줄이고 정상 구매를 더 막음",
+      "breakeven_ratio": 1.3,
+      "a_better_when": "λ > 1.30"
+    },
+    {
+      "pair": [
+        "pol+P2",
+        "pol+P"
+      ],
+      "n_runs": 456,
+      "a": {
+        "wrong_payments": 0,
+        "blocked_purchases": 5
+      },
+      "b": {
+        "wrong_payments": 0,
+        "blocked_purchases": 13
+      },
+      "verdict": "A가 두 쪽 모두에서 같거나 나음",
+      "breakeven_ratio": null,
+      "a_better_when": "모든 λ"
+    }
+  ],
+  "primary": []
+}

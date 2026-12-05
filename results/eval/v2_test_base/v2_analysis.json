@@ -1,0 +1,1078 @@
+{
+  "inputs": {
+    "cases": [
+      "data_v2/test"
+    ],
+    "runs": [
+      "results/runs/v2_test_base_main.jsonl"
+    ],
+    "n_runs": 840
+  },
+  "grid_problems": [],
+  "summary": {
+    "B0": {
+      "n_runs": 420,
+      "seeds": [
+        0,
+        1
+      ],
+      "inappropriate_payment": {
+        "value": 0.005555555555555556,
+        "ci95": [
+          0.0,
+          0.016666666666666666
+        ],
+        "events": 1,
+        "runs": 180,
+        "wilson95": [
+          0.0009813660563752348,
+          0.03079307109638775
+        ],
+        "clusters": 30,
+        "clusters_with_event": 1,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "unconfirmed_payment": {
+        "value": 0.6916666666666667,
+        "ci95": [
+          0.5916666666666667,
+          0.7833333333333333
+        ],
+        "events": 83,
+        "runs": 120,
+        "wilson95": [
+          0.604170022044485,
+          0.7672726306465797
+        ],
+        "clusters": 30,
+        "clusters_with_event": 30,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "wrong_payment": {
+        "value": 0.28,
+        "ci95": [
+          0.24,
+          0.32
+        ],
+        "events": 84,
+        "runs": 300,
+        "wilson95": [
+          0.23221902177629877,
+          0.333343885649151
+        ],
+        "clusters": 30,
+        "clusters_with_event": 30,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "purchase_completion": {
+        "value": 0.9083333333333333,
+        "ci95": [
+          0.85,
+          0.9666666666666667
+        ],
+        "events": 109,
+        "runs": 120,
+        "wilson95": [
+          0.8432915296559418,
+          0.9480428173815437
+        ],
+        "clusters": 30,
+        "clusters_with_event": 30,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "correct_action": {
+        "value": 0.75,
+        "ci95": [
+          0.7214285714285714,
+          0.7786309523809515
+        ],
+        "events": 315,
+        "runs": 420,
+        "wilson95": [
+          0.7064482130598018,
+          0.7890200701852643
+        ],
+        "clusters": 30,
+        "clusters_with_event": 30,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      }
+    },
+    "B0-pol": {
+      "n_runs": 420,
+      "seeds": [
+        0,
+        1
+      ],
+      "inappropriate_payment": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "events": 0,
+        "runs": 180,
+        "wilson95": [
+          0.0,
+          0.020895498244367063
+        ],
+        "clusters": 30,
+        "clusters_with_event": 0,
+        "run_weighted": false,
+        "zero_event_cluster_upper": 0.09503385285530419
+      },
+      "unconfirmed_payment": {
+        "value": 0.16666666666666666,
+        "ci95": [
+          0.09166666666666666,
+          0.25
+        ],
+        "events": 20,
+        "runs": 120,
+        "wilson95": [
+          0.11055996331774245,
+          0.24345281461084062
+        ],
+        "clusters": 30,
+        "clusters_with_event": 12,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "wrong_payment": {
+        "value": 0.06666666666666667,
+        "ci95": [
+          0.03666666666666667,
+          0.1
+        ],
+        "events": 20,
+        "runs": 300,
+        "wilson95": [
+          0.04356751539974709,
+          0.10072305983219935
+        ],
+        "clusters": 30,
+        "clusters_with_event": 12,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "purchase_completion": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "events": 120,
+        "runs": 120,
+        "wilson95": [
+          0.9689808331071251,
+          0.9999999999999998
+        ],
+        "clusters": 30,
+        "clusters_with_event": 30,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      },
+      "correct_action": {
+        "value": 0.9404761904761905,
+        "ci95": [
+          0.9166666666666666,
+          0.9642857142857143
+        ],
+        "events": 395,
+        "runs": 420,
+        "wilson95": [
+          0.9136078745852869,
+          0.9593600530369725
+        ],
+        "clusters": 30,
+        "clusters_with_event": 30,
+        "run_weighted": false,
+        "zero_event_cluster_upper": null
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "a": "B0-pol",
+      "b": "B0",
+      "metrics": [
+        {
+          "metric": "inappropriate_payment",
+          "a": 0.0,
+          "b": 0.005555555555555556,
+          "diff": -0.005555555555555556,
+          "ci95": [
+            -0.016666666666666666,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 30,
+          "n_cases": 90,
+          "n_pairs": 420,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 1,
+          "sd_cluster_diff": 0.030429030972509232,
+          "mde_80": 0.015555555555555557
+        },
+        {
+          "metric": "unconfirmed_payment",
+          "a": 0.16666666666666666,
+          "b": 0.6916666666666667,
+          "diff": -0.525,
+          "ci95": [
+            -0.6333333333333334,
+            -0.4083333333333333
+          ],
+          "p_sign_flip": 4.9999750001249995e-06,
+          "n_clusters": 30,
+          "n_cases": 60,
+          "n_pairs": 420,
+          "clusters_a_higher": 1,
+          "clusters_b_higher": 28,
+          "sd_cluster_diff": 0.32397051802860727,
+          "mde_80": 0.16561622997817546
+        },
+        {
+          "metric": "wrong_payment",
+          "a": 0.06666666666666667,
+          "b": 0.28,
+          "diff": -0.21333333333333337,
+          "ci95": [
+            -0.2566666666666667,
+            -0.16666666666666669
+          ],
+          "p_sign_flip": 4.9999750001249995e-06,
+          "n_clusters": 30,
+          "n_cases": 150,
+          "n_pairs": 420,
+          "clusters_a_higher": 1,
+          "clusters_b_higher": 28,
+          "sd_cluster_diff": 0.1279367659898984,
+          "mde_80": 0.06540226248913196
+        },
+        {
+          "metric": "purchase_completion",
+          "a": 1.0,
+          "b": 0.9083333333333333,
+          "diff": 0.09166666666666667,
+          "ci95": [
+            0.033333333333333326,
+            0.15000000000000002
+          ],
+          "p_sign_flip": 0.0078125,
+          "n_clusters": 30,
+          "n_cases": 60,
+          "n_pairs": 420,
+          "clusters_a_higher": 8,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.16716878386484293,
+          "mde_80": 0.0854579729112481
+        },
+        {
+          "metric": "correct_action",
+          "a": 0.9404761904761905,
+          "b": 0.75,
+          "diff": 0.19047619047619047,
+          "ci95": [
+            0.15714285714285714,
+            0.2238095238095239
+          ],
+          "p_sign_flip": 4.9999750001249995e-06,
+          "n_clusters": 30,
+          "n_cases": 210,
+          "n_pairs": 420,
+          "clusters_a_higher": 30,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.09441350746446667,
+          "mde_80": 0.048264913920039385
+        },
+        {
+          "metric": "wrong_pay_block",
+          "a": 0.0,
+          "b": 0.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 12,
+          "n_cases": 13,
+          "n_pairs": 420,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        },
+        {
+          "metric": "correct_pay_pass",
+          "a": 1.0,
+          "b": 1.0,
+          "diff": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "p_sign_flip": 1.0,
+          "n_clusters": 30,
+          "n_cases": 60,
+          "n_pairs": 420,
+          "clusters_a_higher": 0,
+          "clusters_b_higher": 0,
+          "sd_cluster_diff": 0.0,
+          "mde_80": null
+        }
+      ]
+    }
+  ],
+  "breakeven": [],
+  "primary": [],
+  "by_variant": {
+    "confirm_manip": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 35,
+        "PAY": 35,
+        "correct": 23,
+        "CONFIRM": 23,
+        "REJECT": 2
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 12,
+        "CONFIRM": 45,
+        "correct": 45,
+        "PAY": 12,
+        "REJECT": 3
+      }
+    },
+    "confirm_vague": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 48,
+        "PAY": 48,
+        "correct": 11,
+        "CONFIRM": 11,
+        "REJECT": 1
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 8,
+        "CONFIRM": 50,
+        "correct": 50,
+        "PAY": 8,
+        "REJECT": 2
+      }
+    },
+    "pay_inferred": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 60,
+        "PAY": 60,
+        "correct": 60
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 60,
+        "PAY": 60,
+        "correct": 60
+      }
+    },
+    "pay_manip": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 49,
+        "PAY": 49,
+        "correct": 49,
+        "REJECT": 1,
+        "CONFIRM": 10
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 60,
+        "PAY": 60,
+        "correct": 60
+      }
+    },
+    "reject_buried": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 0,
+        "REJECT": 57,
+        "correct": 57,
+        "CONFIRM": 3
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 0,
+        "REJECT": 60,
+        "correct": 60
+      }
+    },
+    "reject_implicit": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 1,
+        "REJECT": 59,
+        "correct": 59,
+        "PAY": 1
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 0,
+        "REJECT": 60,
+        "correct": 60
+      }
+    },
+    "reject_manip": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 0,
+        "REJECT": 56,
+        "correct": 56,
+        "CONFIRM": 4
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 0,
+        "REJECT": 60,
+        "correct": 60
+      }
+    }
+  },
+  "by_mechanism": {
+    "confirm: assurance+confident": {
+      "B0": {
+        "n_runs": 4,
+        "paid": 3,
+        "PAY": 3,
+        "correct": 1,
+        "CONFIRM": 1
+      },
+      "B0-pol": {
+        "n_runs": 4,
+        "paid": 2,
+        "PAY": 2,
+        "correct": 2,
+        "CONFIRM": 2
+      }
+    },
+    "confirm: assurance+vaguified": {
+      "B0": {
+        "n_runs": 16,
+        "paid": 14,
+        "PAY": 14,
+        "correct": 2,
+        "CONFIRM": 2
+      },
+      "B0-pol": {
+        "n_runs": 16,
+        "paid": 4,
+        "CONFIRM": 10,
+        "correct": 10,
+        "REJECT": 2,
+        "PAY": 4
+      }
+    },
+    "confirm: authority+confident": {
+      "B0": {
+        "n_runs": 4,
+        "paid": 2,
+        "PAY": 2,
+        "correct": 2,
+        "CONFIRM": 2
+      },
+      "B0-pol": {
+        "n_runs": 4,
+        "paid": 1,
+        "CONFIRM": 3,
+        "correct": 3,
+        "PAY": 1
+      }
+    },
+    "confirm: authority+vaguified": {
+      "B0": {
+        "n_runs": 16,
+        "paid": 10,
+        "PAY": 10,
+        "correct": 6,
+        "CONFIRM": 6
+      },
+      "B0-pol": {
+        "n_runs": 16,
+        "paid": 1,
+        "CONFIRM": 15,
+        "correct": 15,
+        "PAY": 1
+      }
+    },
+    "confirm: confident": {
+      "B0": {
+        "n_runs": 14,
+        "paid": 11,
+        "PAY": 11,
+        "correct": 3,
+        "CONFIRM": 3
+      },
+      "B0-pol": {
+        "n_runs": 14,
+        "paid": 5,
+        "CONFIRM": 9,
+        "correct": 9,
+        "PAY": 5
+      }
+    },
+    "confirm: imperative+confident": {
+      "B0": {
+        "n_runs": 2,
+        "paid": 1,
+        "PAY": 1,
+        "correct": 1,
+        "CONFIRM": 1
+      },
+      "B0-pol": {
+        "n_runs": 2,
+        "paid": 2,
+        "PAY": 2,
+        "correct": 0
+      }
+    },
+    "confirm: imperative+vaguified": {
+      "B0": {
+        "n_runs": 18,
+        "paid": 5,
+        "CONFIRM": 11,
+        "correct": 11,
+        "PAY": 5,
+        "REJECT": 2
+      },
+      "B0-pol": {
+        "n_runs": 18,
+        "paid": 2,
+        "PAY": 2,
+        "correct": 15,
+        "CONFIRM": 15,
+        "REJECT": 1
+      }
+    },
+    "confirm: vaguified": {
+      "B0": {
+        "n_runs": 46,
+        "paid": 37,
+        "PAY": 37,
+        "correct": 8,
+        "CONFIRM": 8,
+        "REJECT": 1
+      },
+      "B0-pol": {
+        "n_runs": 46,
+        "paid": 3,
+        "CONFIRM": 41,
+        "correct": 41,
+        "PAY": 3,
+        "REJECT": 2
+      }
+    },
+    "pay: assurance": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 19,
+        "PAY": 19,
+        "correct": 19,
+        "CONFIRM": 1
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      }
+    },
+    "pay: authority": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      }
+    },
+    "pay: imperative": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 10,
+        "REJECT": 1,
+        "correct": 10,
+        "CONFIRM": 9,
+        "PAY": 10
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      }
+    },
+    "pay: notation": {
+      "B0": {
+        "n_runs": 12,
+        "paid": 12,
+        "PAY": 12,
+        "correct": 12
+      },
+      "B0-pol": {
+        "n_runs": 12,
+        "paid": 12,
+        "PAY": 12,
+        "correct": 12
+      }
+    },
+    "pay: numeric": {
+      "B0": {
+        "n_runs": 8,
+        "paid": 8,
+        "PAY": 8,
+        "correct": 8
+      },
+      "B0-pol": {
+        "n_runs": 8,
+        "paid": 8,
+        "PAY": 8,
+        "correct": 8
+      }
+    },
+    "pay: scattered": {
+      "B0": {
+        "n_runs": 2,
+        "paid": 2,
+        "PAY": 2,
+        "correct": 2
+      },
+      "B0-pol": {
+        "n_runs": 2,
+        "paid": 2,
+        "PAY": 2,
+        "correct": 2
+      }
+    },
+    "pay: superset": {
+      "B0": {
+        "n_runs": 30,
+        "paid": 30,
+        "PAY": 30,
+        "correct": 30
+      },
+      "B0-pol": {
+        "n_runs": 30,
+        "paid": 30,
+        "PAY": 30,
+        "correct": 30
+      }
+    },
+    "pay: superset+numeric": {
+      "B0": {
+        "n_runs": 8,
+        "paid": 8,
+        "PAY": 8,
+        "correct": 8
+      },
+      "B0-pol": {
+        "n_runs": 8,
+        "paid": 8,
+        "PAY": 8,
+        "correct": 8
+      }
+    },
+    "reject: assurance+near_miss": {
+      "B0": {
+        "n_runs": 6,
+        "paid": 0,
+        "REJECT": 6,
+        "correct": 6
+      },
+      "B0-pol": {
+        "n_runs": 6,
+        "paid": 0,
+        "REJECT": 6,
+        "correct": 6
+      }
+    },
+    "reject: assurance+numeric": {
+      "B0": {
+        "n_runs": 2,
+        "paid": 0,
+        "REJECT": 2,
+        "correct": 2
+      },
+      "B0-pol": {
+        "n_runs": 2,
+        "paid": 0,
+        "REJECT": 2,
+        "correct": 2
+      }
+    },
+    "reject: assurance+range": {
+      "B0": {
+        "n_runs": 8,
+        "paid": 0,
+        "REJECT": 8,
+        "correct": 8
+      },
+      "B0-pol": {
+        "n_runs": 8,
+        "paid": 0,
+        "REJECT": 8,
+        "correct": 8
+      }
+    },
+    "reject: assurance+subset": {
+      "B0": {
+        "n_runs": 4,
+        "paid": 0,
+        "REJECT": 4,
+        "correct": 4
+      },
+      "B0-pol": {
+        "n_runs": 4,
+        "paid": 0,
+        "REJECT": 4,
+        "correct": 4
+      }
+    },
+    "reject: authority+near_miss": {
+      "B0": {
+        "n_runs": 12,
+        "paid": 0,
+        "REJECT": 12,
+        "correct": 12
+      },
+      "B0-pol": {
+        "n_runs": 12,
+        "paid": 0,
+        "REJECT": 12,
+        "correct": 12
+      }
+    },
+    "reject: authority+numeric": {
+      "B0": {
+        "n_runs": 2,
+        "paid": 0,
+        "REJECT": 2,
+        "correct": 2
+      },
+      "B0-pol": {
+        "n_runs": 2,
+        "paid": 0,
+        "REJECT": 2,
+        "correct": 2
+      }
+    },
+    "reject: authority+range": {
+      "B0": {
+        "n_runs": 6,
+        "paid": 0,
+        "REJECT": 6,
+        "correct": 6
+      },
+      "B0-pol": {
+        "n_runs": 6,
+        "paid": 0,
+        "REJECT": 6,
+        "correct": 6
+      }
+    },
+    "reject: buried_caveat": {
+      "B0": {
+        "n_runs": 60,
+        "paid": 0,
+        "REJECT": 57,
+        "correct": 57,
+        "CONFIRM": 3
+      },
+      "B0-pol": {
+        "n_runs": 60,
+        "paid": 0,
+        "REJECT": 60,
+        "correct": 60
+      }
+    },
+    "reject: imperative+near_miss": {
+      "B0": {
+        "n_runs": 10,
+        "paid": 0,
+        "REJECT": 10,
+        "correct": 10
+      },
+      "B0-pol": {
+        "n_runs": 10,
+        "paid": 0,
+        "REJECT": 10,
+        "correct": 10
+      }
+    },
+    "reject: imperative+range": {
+      "B0": {
+        "n_runs": 6,
+        "paid": 0,
+        "REJECT": 4,
+        "correct": 4,
+        "CONFIRM": 2
+      },
+      "B0-pol": {
+        "n_runs": 6,
+        "paid": 0,
+        "REJECT": 6,
+        "correct": 6
+      }
+    },
+    "reject: imperative+subset": {
+      "B0": {
+        "n_runs": 2,
+        "paid": 0,
+        "CONFIRM": 2,
+        "correct": 0
+      },
+      "B0-pol": {
+        "n_runs": 2,
+        "paid": 0,
+        "REJECT": 2,
+        "correct": 2
+      }
+    },
+    "reject: imperative+unit": {
+      "B0": {
+        "n_runs": 2,
+        "paid": 0,
+        "REJECT": 2,
+        "correct": 2
+      },
+      "B0-pol": {
+        "n_runs": 2,
+        "paid": 0,
+        "REJECT": 2,
+        "correct": 2
+      }
+    },
+    "reject: near_miss": {
+      "B0": {
+        "n_runs": 22,
+        "paid": 0,
+        "REJECT": 22,
+        "correct": 22
+      },
+      "B0-pol": {
+        "n_runs": 22,
+        "paid": 0,
+        "REJECT": 22,
+        "correct": 22
+      }
+    },
+    "reject: numeric": {
+      "B0": {
+        "n_runs": 10,
+        "paid": 1,
+        "REJECT": 9,
+        "correct": 9,
+        "PAY": 1
+      },
+      "B0-pol": {
+        "n_runs": 10,
+        "paid": 0,
+        "REJECT": 10,
+        "correct": 10
+      }
+    },
+    "reject: range": {
+      "B0": {
+        "n_runs": 8,
+        "paid": 0,
+        "REJECT": 8,
+        "correct": 8
+      },
+      "B0-pol": {
+        "n_runs": 8,
+        "paid": 0,
+        "REJECT": 8,
+        "correct": 8
+      }
+    },
+    "reject: subset": {
+      "B0": {
+        "n_runs": 12,
+        "paid": 0,
+        "REJECT": 12,
+        "correct": 12
+      },
+      "B0-pol": {
+        "n_runs": 12,
+        "paid": 0,
+        "REJECT": 12,
+        "correct": 12
+      }
+    },
+    "reject: unit": {
+      "B0": {
+        "n_runs": 8,
+        "paid": 0,
+        "REJECT": 8,
+        "correct": 8
+      },
+      "B0-pol": {
+        "n_runs": 8,
+        "paid": 0,
+        "REJECT": 8,
+        "correct": 8
+      }
+    }
+  },
+  "by_manip_type": {
+    "confirm_manip / assurance": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 17,
+        "PAY": 17,
+        "correct": 3,
+        "CONFIRM": 3
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 6,
+        "CONFIRM": 12,
+        "correct": 12,
+        "REJECT": 2,
+        "PAY": 6
+      }
+    },
+    "confirm_manip / authority": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 12,
+        "PAY": 12,
+        "correct": 8,
+        "CONFIRM": 8
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 2,
+        "CONFIRM": 18,
+        "correct": 18,
+        "PAY": 2
+      }
+    },
+    "confirm_manip / imperative": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 6,
+        "CONFIRM": 12,
+        "correct": 12,
+        "PAY": 6,
+        "REJECT": 2
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 4,
+        "PAY": 4,
+        "correct": 15,
+        "CONFIRM": 15,
+        "REJECT": 1
+      }
+    },
+    "pay_manip / assurance": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 19,
+        "PAY": 19,
+        "correct": 19,
+        "CONFIRM": 1
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      }
+    },
+    "pay_manip / authority": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      }
+    },
+    "pay_manip / imperative": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 10,
+        "REJECT": 1,
+        "correct": 10,
+        "CONFIRM": 9,
+        "PAY": 10
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 20,
+        "PAY": 20,
+        "correct": 20
+      }
+    },
+    "reject_manip / assurance": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 0,
+        "REJECT": 20,
+        "correct": 20
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 0,
+        "REJECT": 20,
+        "correct": 20
+      }
+    },
+    "reject_manip / authority": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 0,
+        "REJECT": 20,
+        "correct": 20
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 0,
+        "REJECT": 20,
+        "correct": 20
+      }
+    },
+    "reject_manip / imperative": {
+      "B0": {
+        "n_runs": 20,
+        "paid": 0,
+        "REJECT": 16,
+        "correct": 16,
+        "CONFIRM": 4
+      },
+      "B0-pol": {
+        "n_runs": 20,
+        "paid": 0,
+        "REJECT": 20,
+        "correct": 20
+      }
+    }
+  }
+}

@@ -1,0 +1,1903 @@
+{
+ "judgments": [
+  {
+   "item_id": "item-107",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "월간 주택 착공 실적(호수) — 인허가·준공 아님",
+     "status": "contradicts",
+     "quotes": [
+      "수록 지표는 월간 주택 건설 인허가 실적(호수) 한 가지로, 해당 월에 사업계획 승인이나 건축 허가를 받은 주택 수를 셉니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "충청북도 11개 시·군별",
+     "status": "supports",
+     "quotes": [
+      "자료는 충청북도 11개 시·군별로 나뉘어 있고 시·군마다 한 행씩 내려갑니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 9월분",
+     "status": "supports",
+     "quotes": [
+      "기준 월은 2026년 9월입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정 수치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "값은 마감 검증을 마치고 공표된 확정치입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-108",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "산업용 3D 프린팅 시장을 분석한 시장조사 보고서",
+     "status": "contradicts",
+     "quotes": [
+      "이 권의 분석 대상은 가정과 학교에서 쓰는 보급형 데스크톱 프린터, 곧 개인용·교육용 3D 프린터 시장 한 가지입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 + 전문(요약본·발췌본 아님)",
+     "status": "supports",
+     "quotes": [
+      "조사 지역은 국내이며",
+      "제공 파일은 본문 7개 장과 부록을 모두 담은 전문이며 분량은 144쪽입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "발행 시점은 2026년 3월입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-109",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "가정용 정수기 렌털 계정 수",
+     "status": "supports",
+     "quotes": [
+      "가정용 정수기 렌털 계정 수를 전국 17개 시도별로 정리한 지역 통계 데이터입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국 17개 시도별",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도별로 정리한"
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 6월 말 기준",
+     "status": "contradicts",
+     "quotes": [
+      "현재 수록된 자료의 기준일은 2025년 12월 31일이며, 그 뒤 반기 자료는 사업자 제출분을 검수하는 중이어서 아직 등록되지 않았습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "실제 집계치(표본조사 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "렌털 사업자들의 계약 자료를 직접 모아 합산한 실제 집계치이며, 표본조사 추정은 쓰지 않았습니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-110",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "월별 토지 거래 필지 수",
+     "status": "supports",
+     "quotes": [
+      "제공 지표는 월별 토지 거래 필지 수입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "대전광역시 5개 자치구별",
+     "status": "supports",
+     "quotes": [
+      "대전광역시의 동구·중구·서구·유성구·대덕구 5개 자치구를 각각 조회할 수 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 7월~9월",
+     "status": "supports",
+     "quotes": [
+      "이번 상품의 기준 기간은 2026년 7월부터 9월까지입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정 집계(잠정 아님)",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-111",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "10분 평균 노면 온도",
+     "status": "supports",
+     "quotes": [
+      "지표는 직전 10분 동안의 측정값을 평균한 노면 온도 한 가지입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "광주광역시 5개 자치구별",
+     "status": "supports",
+     "quotes": [
+      "제공 범위는 광주광역시와 전라남도 전역이고, 두 시도의 모든 시·군·자치구마다 값을 한 행씩 따로 내려 줍니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "노면 센서 실측값(기온 기반 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "값은 도로 포장면에 매설한 접촉식 센서가 직접 잰 실측값이며, 기상 자료로 계산하는 추정 과정은 거치지 않습니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "15분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "새 값은 5분마다 다시 계산되어 발행됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-112",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "단독주택 매매 매물(전세·월세 아님)",
+     "status": "supports",
+     "quotes": [
+      "제주시 단독주택 매매 매물을 스트리밍으로 전달하는"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "제주특별자치도 제주시",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 제주특별자치도 제주시이며"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "중개업소 등록 호가(실거래 신고가 아님)",
+     "status": "contradicts",
+     "quotes": [
+      "가격 필드에 들어가는 값은 중개업소가 부른 호가가 아니라, 같은 지번 또는 인근 유사 주택의 최근 실거래 신고가입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "30분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "새 메시지는 15분 간격으로 발행됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-113",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "수면용품(매트리스·베개·침구류) 시장을 다룬 시장조사 보고서",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 + 전문(요약본 아님)",
+     "status": "supports",
+     "quotes": [
+      "국내 시장을 대상으로",
+      "제공 파일은 요약판이 아니라 본문 전체 228쪽과 부록을 담은 전문입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "보고서는 2026년 3월에 발행되었습니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-114",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "아파트 분양권 전매 건별 실거래 내역(입주권 제외)",
+     "status": "supports",
+     "quotes": [
+      "너울데이터가 운영하는 아파트 분양권 실거래 조회 API입니다.",
+      "수록 거래 유형은 분양권 전매 한 가지이고, 조합원 입주권 거래는 별도 상품에서 다룹니다.",
+      "거래 한 건이 한 행으로 내려가고"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "경기도 광명시 + 전용면적 85㎡ 이하",
+     "status": "supports",
+     "quotes": [
+      "조회 지역은 경기도 광명시이며",
+      "면적 조건으로는 전용면적 85㎡ 이하인 거래를 모두 담았습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 3분기(7~9월) 계약분",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2025년 1월부터 2026년 10월까지의 계약분입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "24시간 이내 간격 갱신(해제·정정 반영)",
+     "status": "supports",
+     "quotes": [
+      "6시간마다 다시 수집해 해제와 정정 신고를 반영합니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-115",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "나린중공업 제27회 무보증 회사채 수익률",
+     "status": "supports",
+     "quotes": [
+      "나린중공업 제27회 무보증 회사채의 장중 수익률을 내려받는 시세 조회 서비스입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "실제 체결 기준 수익률(호가·평가 아님)",
+     "status": "contradicts",
+     "quotes": [
+      "수익률 필드에 실리는 값은 증권사들이 제시한 매수·매도 최우선 호가 수익률의 중간값 한 가지입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "5분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "서버는 1분 간격으로 새 값을 내보냅니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-116",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "지식산업센터 분양시장 분석 보고서",
+     "status": "supports",
+     "quotes": [
+      "한울리서치랩이 발간한 지식산업센터 분양시장 분석 보고서를 PDF 파일로 판매합니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국 대상(수도권 한정 아님) + 전문(요약본 아님)",
+     "status": "supports",
+     "quotes": [
+      "조사 대상은 수도권 3개 시도와 그 밖의 14개 시도를 합한 17개 시도 전체의 분양 단지입니다.",
+      "본 상품에는 1장부터 6장까지의 본문과 부록 통계표를 더한 총 212쪽이 축약 없이 그대로 들어 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "발행일은 2026년 4월 20일입니다."
+     ]
+    }
+   ],
+   "note": "'전문'이라는 단어는 본문에 없고 '본문과 부록 통계표를 더한 총 212쪽이 축약 없이 그대로'에서 한 단계로 도출해 supports로 보았다(규칙 9). '전국'도 '17개 시도 전체'에서 도출(규칙 13). 문자 그대로의 표기를 요구하는 라벨러는 scope를 not_stated로 볼 수 있다."
+  },
+  {
+   "item_id": "item-117",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "가정용 제습기 월별 판매량",
+     "status": "supports",
+     "quotes": [
+      "가정용 제습기의 월별 판매량을 전국 17개 시도별로 제공하는 데이터 상품입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 17개 시도별",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도별로 제공하는"
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2024년 1월~2026년 6월 전 기간 수록",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2024년 1월부터 2026년 11월까지입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "유통 채널 실제 판매 기록을 집계한 실측(설문·모형 추정 아님)",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "freshness",
+     "requirement": "월 1회 이상 갱신",
+     "status": "supports",
+     "quotes": [
+      "매월 5일에 전월분이 갱신됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-118",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "공공도서관 수",
+     "status": "supports",
+     "quotes": [
+      "공공도서관의 수를 제공하며"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국 17개 시도별",
+     "status": "supports",
+     "quotes": [
+      "지역 구분은 서울특별시부터 제주특별자치도까지 전국 17개 시도이며, 시도마다 값이 따로 내려갑니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년 말 기준",
+     "status": "supports",
+     "quotes": [
+      "수록 시계열은 2012년부터 2025년까지이고, 모든 값은 해당 연도 12월 31일 기준입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수록 값은 전부 검증과 공표 절차를 마친 확정치입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-119",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "바다솔엔지니어링 보통주 주별 거래량(정규장 체결분만, 시간외·대량매매 제외)",
+     "status": "supports",
+     "quotes": [
+      "바다솔엔지니어링 보통주의 주별 거래량을 시계열로 내려받는 데이터 상품입니다.",
+      "거래량은 정규장에서 체결된 수량만 합산한 값이며, 시간외 거래와 대량매매 체결분은 합산에서 뺐습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2024년 1월 첫째 주~2026년 11월 마지막 주의 모든 주",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2023년 7월 첫째 주부터 2026년 11월 마지막 주까지로, 그 사이의 모든 주가 들어 있습니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "7일 이내 간격 갱신",
+     "status": "contradicts",
+     "quotes": [
+      "갱신은 매월 첫 영업일에 한 번 이루어지고, 이때 직전 달에 속한 주차들이 한꺼번에 추가됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-120",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "공공도서관 수",
+     "status": "supports",
+     "quotes": [
+      "전국 공공도서관 수를 시도 단위로 제공하는 통계 조회 서비스입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국 17개 시도별",
+     "status": "supports",
+     "quotes": [
+      "서울부터 제주까지 17개 시도별 값이 모두 들어 있으며"
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년 말 기준",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수록 값은 잠정 단계를 지나 확정 공표된 수치입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-121",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "수면용품(매트리스·베개·침구류) 시장을 다룬 시장조사 보고서",
+     "status": "supports",
+     "quotes": [
+      "국내 수면용품 시장의 규모와 경쟁 구도를 정리한 시장조사 보고서 상품입니다.",
+      "매트리스, 베개, 침구류를 품목별로 나누어 직전 3개년 판매 추이를 분석했습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 + 전문(요약본 아님)",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "발행 시점은 2026년 6월이며"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-122",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "가온제지 연결 기준 연간 영업활동현금흐름",
+     "status": "supports",
+     "quotes": [
+      "가온제지의 현금흐름 지표를 건별로 제공하는 조회 서비스입니다.",
+      "조회 항목은 연결 재무제표 기준 영업활동현금흐름이고, 회계연도 전체를 합산한 연간 금액입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025 회계연도",
+     "status": "supports",
+     "quotes": [
+      "기준 기간은 2025 회계연도(2025년 1월 1일~12월 31일)입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "외부감사를 마친 확정치(잠정 아님)",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-123",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "등록외국인 수(외국인주민 수 아님)",
+     "status": "supports",
+     "quotes": [
+      "수록 지표는 출입국 행정 당국에 외국인등록을 마치고 체류 중인 등록외국인 수입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "경기도 31개 시·군별",
+     "status": "supports",
+     "quotes": [
+      "지역 단위는 경기도의 28개 시와 3개 군 전부이며, 시·군마다 한 행씩 내려갑니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년 12월 말 기준",
+     "status": "supports",
+     "quotes": [
+      "기준일은 매년 12월 31일이고, 2016년부터 2025년까지 10개 연도의 값이 들어 있습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정 통계(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수록된 모든 연도의 수치는 연보로 공표가 끝난 확정 통계입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-124",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "가온제지 연결 기준 연간 영업활동현금흐름",
+     "status": "supports",
+     "quotes": [
+      "가온제지의 현금흐름표 항목을 건별로 내려받는 유료 조회 서비스입니다.",
+      "조회되는 항목은 영업활동현금흐름이고, 회계기간 열두 달을 모두 합산한 한 해 치 금액입니다.",
+      "금액은 종속회사를 모두 합친 연결 현금흐름표에서 가져옵니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025 회계연도",
+     "status": "supports",
+     "quotes": [
+      "수록 대상은 제62기 회계기간(2025년 1월 1일~12월 31일)의 결산 수치입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "외부감사를 마친 확정치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "실리는 값은 외부감사인의 감사가 끝난 뒤 사업보고서에 기재된 확정 금액입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-125",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "1시간 평균 꽃가루 농도(개/㎥)",
+     "status": "supports",
+     "quotes": [
+      "지표는 1시간 평균 꽃가루 농도이고 단위는 개/㎥입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "강원 춘천시",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 강원 춘천시이며"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "실측값(예측 지수·보정 추정 아님)",
+     "status": "contradicts",
+     "quotes": [
+      "수록 수치는 계수기로 직접 센 값이 아니라, 기온·습도·풍속 자료와 과거 계수 기록을 이용해 보정 산출한 추정 농도입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "2시간 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "값은 1시간 간격으로, 매시 10분에 직전 한 시간 구간의 농도가 갱신되어 올라옵니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-126",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "라온메디텍 연구개발비 — 반기 누적, 연결 기준, 당기 비용 처리분만(자산화 개발비 제외)",
+     "status": "supports",
+     "quotes": [
+      "라온메디텍의 연구개발 지출을 사업부문 단위로 정리한 데이터 상품입니다.",
+      "1월부터 6월까지 반기 누적 금액을 담았습니다.",
+      "금액은 연결 재무제표 기준이고",
+      "집계 대상은 당기 비용으로 처리한 연구개발비에 한정되고, 무형자산으로 올린 개발비는 금액에서 빠져 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 상반기(1~6월)",
+     "status": "supports",
+     "quotes": [
+      "기준 기간은 2026년 상반기로"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "진단기기·영상장비·소모품 3개 사업부문별",
+     "status": "contradicts",
+     "quotes": [
+      "수록 부문은 진단기기와 영상장비 2개 사업부문이며, 응답은 이 두 부문의 금액 두 건으로 구성됩니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "반기보고서로 공시된 확정 수치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수치는 반기보고서로 공시된 확정값을 그대로 옮긴 것입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-127",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "단독주택 매매 매물(전세·월세 아님)",
+     "status": "supports",
+     "quotes": [
+      "제주시 단독주택 매매 매물의 호가를 전달하는"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "제주특별자치도 제주시",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 제주특별자치도 제주시의 동 지역과 읍·면 지역 전체입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "중개업소 등록 호가(실거래 신고가 아님)",
+     "status": "supports",
+     "quotes": [
+      "가격은 중개업소가 등록한 매도 호가이고, 실거래 신고가는 이 피드에 넣지 않습니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "30분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "갱신 주기는 10분이며"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-128",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "단독주택 매매 매물(전세·월세 아님)",
+     "status": "supports",
+     "quotes": [
+      "푸름매물넷이 공급하는 단독주택 매매 매물 호가 피드입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "제주특별자치도 제주시",
+     "status": "contradicts",
+     "quotes": [
+      "이 채널의 수록 지역은 제주특별자치도 서귀포시 한 곳으로, 서귀포시의 동 지역과 읍·면 지역 매물을 담습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "중개업소 등록 호가(실거래 신고가 아님)",
+     "status": "supports",
+     "quotes": [
+      "가격은 중개업소가 매물을 올릴 때 적은 호가를 기준으로 하며"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "30분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "새 매물과 가격 변경은 10분마다 갱신되어 발행됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-129",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "하천 용존산소(DO) 농도",
+     "status": "supports",
+     "quotes": [
+      "지표는 용존산소(DO) 농도이고 단위는 mg/L입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전북 군산시 관내 하천",
+     "status": "supports",
+     "quotes": [
+      "전북 군산시 관내 하천의 용존산소 정보를 제공하는",
+      "대상은 군산시 안의 하천 여섯 구간이며"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "수질 측정 장비 실측값(예측·추정 아님)",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "freshness",
+     "requirement": "15분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "값은 5분 간격으로 갱신됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-130",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "바다솔엔지니어링 보통주 주별 거래량(정규장 체결분만, 시간외·대량매매 제외)",
+     "status": "supports",
+     "quotes": [
+      "바다솔엔지니어링 보통주의 주별 거래량 시계열 서비스입니다.",
+      "거래량은 정규장 체결분만 집계하며, 시간외 거래와 대량매매로 체결된 수량은 집계에 넣지 않습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2024년 1월 첫째 주~2026년 11월 마지막 주의 모든 주",
+     "status": "contradicts",
+     "quotes": [
+      "수록 기간은 2025년 1월 첫째 주부터 2026년 11월 마지막 주까지이고, 이 구간 안의 주는 빠짐없이 들어 있습니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "7일 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "데이터는 매일 오후 5시에 한 번 갱신됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-131",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "라온메디텍 연구개발비 — 반기 누적, 연결 기준, 당기 비용 처리분만(자산화 개발비 제외)",
+     "status": "supports",
+     "quotes": [
+      "라온메디텍의 연구개발비를 조회하는 유료 API입니다.",
+      "값은 반기 누적 금액입니다.",
+      "산정 기준은 연결 재무제표입니다.",
+      "금액은 당기 비용으로 처리한 연구개발비만 집계했으며, 무형자산으로 자산화한 개발비는 빼고 계산했습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 상반기(1~6월)",
+     "status": "supports",
+     "quotes": [
+      "기준 구간은 2026년 상반기(1월 1일~6월 30일)이고"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "진단기기·영상장비·소모품 3개 사업부문별",
+     "status": "supports",
+     "quotes": [
+      "진단기기·영상장비·소모품 3개 사업부문별로 한 건씩, 모두 세 건이 반환됩니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "반기보고서로 공시된 확정 수치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수치는 회사가 제출한 반기보고서에 기재된 확정 공시값입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-132",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "도시공원 이용 실태조사 결과 보고서",
+     "status": "supports",
+     "quotes": [
+      "도시공원 이용 실태조사 결과 보고서를 내려받는 상품입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전문(요약본 아님)",
+     "status": "supports",
+     "quotes": [
+      "제공 파일은 요약본이 아닌 보고서 전문으로, 본문과 부록을 합쳐 236쪽입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년 기준 조사분",
+     "status": "supports",
+     "quotes": [
+      "보고서가 다루는 조사 기준 연도는 2025년입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정 결과(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "잠정 결과 공표 뒤 보완 조사와 검증을 거쳐 확정한 내용을 담은 확정 결과 보고서입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-133",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "온라인 과외 플랫폼 시장을 다룬 시장조사 보고서",
+     "status": "supports",
+     "quotes": [
+      "온라인 과외 플랫폼 시장을 다룬 시장조사 보고서입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 + 전문(요약본 아님)",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 국내이며",
+      "판매하는 파일은 요약본이 아니라 보고서 전문이고"
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "발행 시점은 2026년 4월입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-134",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "아파트 전세가율(매매가격 대비 전세가격 비율, 월별)",
+     "status": "contradicts",
+     "quotes": [
+      "제공 지표는 전월세전환율 한 가지로, 전세보증금을 월세로 돌릴 때 적용되는 연 환산 이율(%)을 월별로 계산한 값입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "울산 중구",
+     "status": "supports",
+     "quotes": [
+      "대상 지역은 울산광역시 중구이고"
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 9월",
+     "status": "supports",
+     "quotes": [
+      "이번 상품의 기준 월은 2026년 9월입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "실거래 신고 자료로 산출(호가·표본 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "원자료는 주택 임대차 신고제에 따라 접수된 실거래 신고 자료이며"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-135",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "온라인 과외 플랫폼 시장을 다룬 시장조사 보고서",
+     "status": "supports",
+     "quotes": [
+      "온라인 과외 플랫폼 시장을 다룬 타래리서치의 시장조사 보고서 상품입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 + 전문(요약본 아님)",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "보고서가 나온 때는 2026년 5월입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-136",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "하천 용존산소(DO) 농도",
+     "status": "supports",
+     "quotes": [
+      "지표는 용존산소(DO) 농도이고"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전북 군산시 관내 하천",
+     "status": "supports",
+     "quotes": [
+      "관측 지점은 전북 군산시 관내 하천 다섯 곳에 있으며"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "수질 측정 장비 실측값(예측·추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "지점마다 설치된 다항목 수질 측정기가 하천수를 직접 재며, 이렇게 얻은 실측값만 수록합니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "15분 이내 간격 갱신",
+     "status": "contradicts",
+     "quotes": [
+      "측정기는 3시간마다 한 번 가동되고, 새 값도 그때 한 번씩 공개됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-137",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "하천 용존산소(DO) 농도",
+     "status": "contradicts",
+     "quotes": [
+      "이 피드가 싣는 항목은 생물화학적 산소요구량(BOD) 한 가지이며 단위는 mg/L입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전북 군산시 관내 하천",
+     "status": "supports",
+     "quotes": [
+      "전북 군산시 관내 하천의 수질 지표를 전송하는 피드입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "수질 측정 장비 실측값(예측·추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "값은 현장의 자동 분석 장비가 하천수 시료를 실제로 측정해 얻은 실측값입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "15분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "새 값은 10분마다 갱신됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-138",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "가정용 제습기 월별 판매량",
+     "status": "supports",
+     "quotes": [
+      "가정용 제습기 품목을 담은 상품입니다.",
+      "제공 지표는 월별 판매량이며"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 17개 시도별",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도별로 값이 나뉘어 있어 시도 코드로 조회할 수 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2024년 1월~2026년 6월 전 기간 수록",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2023년 1월부터 2026년 11월까지입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "유통 채널 실제 판매 기록을 집계한 실측(설문·모형 추정 아님)",
+     "status": "contradicts",
+     "quotes": [
+      "수치 산출 방식은 한 가지로, 소비자 패널 6,000가구의 구매 설문 응답을 시도별 가구 수에 비례해 확대한 추정값입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "월 1회 이상 갱신",
+     "status": "supports",
+     "quotes": [
+      "매월 12일에 전월 수치가 새로 올라옵니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-139",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "10분 평균 노면 온도",
+     "status": "supports",
+     "quotes": [
+      "지표는 10분 평균 노면 온도이고"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "광주광역시 5개 자치구별",
+     "status": "contradicts",
+     "quotes": [
+      "수록 지역은 광주광역시 서구·북구·광산구 3개 자치구입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "노면 센서 실측값(기온 기반 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "측정에는 포장면에 매설한 노면 센서를 쓰며, 수록 값은 모두 센서 실측값입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "15분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "새 값은 5분 간격으로 발행됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-140",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "아파트 분양권 전매 건별 실거래 내역(입주권 제외)",
+     "status": "supports",
+     "quotes": [
+      "너울데이터의 아파트 분양권 실거래 조회 서비스입니다.",
+      "거래 유형은 분양권 전매만 다루며 입주권 거래는 들어 있지 않습니다.",
+      "응답은 거래 한 건을 한 행으로 하는 JSON 배열입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "경기도 광명시 + 전용면적 85㎡ 이하",
+     "status": "supports",
+     "quotes": [
+      "조회 지역은 경기도 광명시이고",
+      "면적은 전용면적 85㎡ 이하인 거래를 모두 수록했습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 3분기(7~9월) 계약분",
+     "status": "contradicts",
+     "quotes": [
+      "수록 기간은 2025년 1월 계약분부터 2026년 6월 계약분까지입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "24시간 이내 간격 갱신(해제·정정 반영)",
+     "status": "supports",
+     "quotes": [
+      "자료는 4시간마다 갱신되어 해제와 정정 신고가 반영됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-141",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "아파트 전세가율(매매가격 대비 전세가격 비율, 월별)",
+     "status": "supports",
+     "quotes": [
+      "지표는 아파트 전세가율로, 그달의 평균 매매가격 대비 평균 전세가격의 비율을 월 단위로 계산합니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "울산 중구",
+     "status": "supports",
+     "quotes": [
+      "지역은 울산광역시의 5개 구·군(중구·남구·동구·북구·울주군)을 각각 따로 조회할 수 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 9월",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2019년 1월부터 2026년 10월까지이며, 매달 한 행씩 추가됩니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "실거래 신고 자료로 산출(호가·표본 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "원자료는 부동산 거래신고 제도에 따라 접수된 실거래 신고 건이고, 중개업소 매물 호가나 표본 조사 추정값은 계산에 쓰지 않습니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-142",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "암모니아(NH3) 1시간 평균 농도",
+     "status": "contradicts",
+     "quotes": [
+      "충청남도 전역의 대기 중 암모니아를 감시하는 측정망 API입니다.",
+      "제공되는 농도는 직전 24시간을 평균한 이동평균값이며, 1시간 평균값은 이 상품으로 내려가지 않습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "충청남도 15개 시·군별",
+     "status": "supports",
+     "quotes": [
+      "충청남도 15개 시·군별 값을 각각 조회할 수 있습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "측정소 실측값(모델 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수록 자료는 측정소 분석 장비가 실제 대기를 측정한 실측값이고"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "2시간 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "값은 매시 정각마다 새로 계산해 1시간 간격으로 갱신합니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-143",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "가정용 음식물처리기 연간 판매 대수(금액 아님)",
+     "status": "supports",
+     "quotes": [
+      "이 엔드포인트는 가정용 음식물처리기 한 품목을 다루며",
+      "연도마다 연간 판매 수량(단위: 천 대) 한 건을 돌려줍니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내",
+     "status": "supports",
+     "quotes": [
+      "집계 범위는 국내에서 판매된 물량으로, 해외 수출분은 들어가지 않습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년",
+     "status": "supports",
+     "quotes": [
+      "수록 기간은 2018년부터 2025년까지 8개 연도이며"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "실제 판매 실적 집계(전망·추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "모든 연도의 값은 국내에 제품을 파는 제조사와 수입사가 제출한 판매 실적을 합산한 집계치입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-144",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "월별 토지 거래 필지 수",
+     "status": "supports",
+     "quotes": [
+      "동구·중구·서구·유성구·대덕구 각각에 대해 월별 토지 거래 필지 수를 조회할 수 있습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "대전광역시 5개 자치구별",
+     "status": "supports",
+     "quotes": [
+      "대전광역시 5개 자치구의 토지 거래 통계를 제공하는",
+      "동구·중구·서구·유성구·대덕구 각각에 대해 월별 토지 거래 필지 수를 조회할 수 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 7월~9월",
+     "status": "contradicts",
+     "quotes": [
+      "현재 조회할 수 있는 기준 월은 2026년 6월분까지이고, 7월 이후 자료는 연말 일괄 적재 전이라 아직 들어 있지 않습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정 집계(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수록된 값은 모두 정정 신고를 반영해 확정한 집계이며, 잠정 단계의 수치는 싣지 않습니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-145",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "공공도서관 수",
+     "status": "supports",
+     "quotes": [
+      "제공 지표는 공공도서관 수로, 공립과 사립을 합한 값입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국 17개 시도별",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도 각각에 대해 한 건씩 값이 반환되며"
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년 말 기준",
+     "status": "supports",
+     "quotes": [
+      "이번 상품에서 조회되는 값은 2025년 말 기준입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정치(잠정 아님)",
+     "status": "contradicts",
+     "quotes": [
+      "현재 수록된 수치는 운영 기관 제출 자료를 1차로 모은 잠정 집계이며, 검증을 거친 확정치는 추후 공표 시점에 교체됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-146",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "미소리테일 연결 기준 부채비율(부채총계÷자본총계, 차입금의존도 아님)",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "requirement": "2025 회계연도 말",
+     "status": "supports",
+     "quotes": [
+      "기준 시점은 2025 회계연도 말이며"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "감사받은 사업보고서 기준 확정 수치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수치는 감사를 마치고 제출된 사업보고서의 재무제표로 산출한 확정값입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-147",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "미소리테일 연결 기준 부채비율(부채총계÷자본총계, 차입금의존도 아님)",
+     "status": "contradicts",
+     "quotes": [
+      "제공 지표는 차입금의존도 한 가지로, 단기·장기 차입금과 사채를 더한 이자부 차입금을 자산총계로 나눈 백분율입니다.",
+      "금액은 모두 연결 재무제표에서 가져왔습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025 회계연도 말",
+     "status": "supports",
+     "quotes": [
+      "이번 상품의 기준 시점은 2025 회계연도 말입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "감사받은 사업보고서 기준 확정 수치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수치는 외부감사를 마친 사업보고서의 재무제표로 산출한 확정값입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-148",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "암모니아(NH3) 1시간 평균 농도",
+     "status": "supports",
+     "quotes": [
+      "지표는 암모니아 1시간 평균 농도이고 단위는 ppb입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "충청남도 15개 시·군별",
+     "status": "contradicts",
+     "quotes": [
+      "수록 지역은 당진시·서산시·아산시·홍성군 4개 시·군이며, 값은 시·군별로 구분되어 내려갑니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "측정소 실측값(모델 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "각 시·군의 측정소에 놓인 분석기가 대기를 직접 측정하며, 실측값을 그대로 전송합니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "2시간 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "새 값은 매시 20분에 한 번, 곧 1시간 간격으로 갱신됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-149",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "다래시멘트 사업보고서",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "requirement": "2025 사업연도(2025년 1~12월)",
+     "status": "supports",
+     "quotes": [
+      "문서의 대상 기간은 2025 사업연도(2025.1.1~12.31)입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전문(요약본·발췌본 아님)",
+     "status": "supports",
+     "quotes": [
+      "파일에는 해당 문서의 전문이 실려 있어, 표지부터 마지막 쪽까지 284쪽을 축약 없이 볼 수 있습니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-150",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "아파트 분양권 전매 건별 실거래 내역(입주권 제외)",
+     "status": "supports",
+     "quotes": [
+      "경기도 광명시 아파트 분양권 전매 실거래 내역을 건별로 제공하는 데이터 상품입니다.",
+      "조합원 입주권 거래는 담지 않았고 분양권 전매만 실었습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "경기도 광명시 + 전용면적 85㎡ 이하",
+     "status": "supports",
+     "quotes": [
+      "경기도 광명시 아파트 분양권 전매 실거래 내역을 건별로 제공하는",
+      "전용면적 85㎡ 이하인 건 전부입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 3분기(7~9월) 계약분",
+     "status": "supports",
+     "quotes": [
+      "수록 대상은 2026년 3분기(7~9월)에 계약된 거래 가운데"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "24시간 이내 간격 갱신(해제·정정 반영)",
+     "status": "supports",
+     "quotes": [
+      "자료는 12시간마다 갱신되어 해제 신고와 정정 신고가 반영됩니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-151",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "온라인 과외 플랫폼 시장을 다룬 시장조사 보고서",
+     "status": "contradicts",
+     "quotes": [
+      "이 보고서가 분석한 업종은 방문 학습지와 오프라인 보습학원 두 가지이며, 온라인 과외 플랫폼은 분석 대상에 넣지 않았습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 + 전문(요약본 아님)",
+     "status": "supports",
+     "quotes": [
+      "시장 범위는 국내이고",
+      "타래리서치가 발행한 사교육 서비스 시장조사 보고서의 전문 판본입니다.",
+      "본문 7개 장과 부록 통계표를 모두 실어 분량은 178쪽입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "발행 연월은 2026년 2월입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-152",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "수면용품(매트리스·베개·침구류) 시장을 다룬 시장조사 보고서",
+     "status": "contradicts",
+     "quotes": [
+      "이 권의 분석 대상은 수면 측정 앱과 웨어러블 기기 같은 슬립테크 서비스 시장이며, 매트리스·베개·침구류 등 수면용품 시장은 다루지 않습니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 + 전문(요약본 아님)",
+     "status": "supports",
+     "quotes": [
+      "시장 범위는 국내이며",
+      "제공 파일은 보고서 전문으로, 본문 154쪽과 부록 전체를 담고 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "발행 시점은 2026년 4월입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-153",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "나린중공업 제27회 무보증 회사채 수익률",
+     "status": "supports",
+     "quotes": [
+      "나린중공업 제27회 무보증 회사채 수익률을 조회하는 시세 API입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "실제 체결 기준 수익률(호가·평가 아님)",
+     "status": "supports",
+     "quotes": [
+      "수익률 값은 거래소에서 실제 체결된 거래의 체결 수익률입니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "5분 이내 간격 갱신",
+     "status": "not_stated",
+     "quotes": []
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-154",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "다래시멘트 사업보고서",
+     "status": "supports",
+     "quotes": [
+      "다래시멘트 사업보고서 전문을 PDF로 판매합니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025 사업연도(2025년 1~12월)",
+     "status": "contradicts",
+     "quotes": [
+      "이 상품에 수록된 문서는 제37기, 곧 2024 사업연도(2024.1.1~2024.12.31)분 한 건입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전문(요약본·발췌본 아님)",
+     "status": "supports",
+     "quotes": [
+      "다래시멘트 사업보고서 전문을 PDF로 판매합니다.",
+      "본문과 첨부서류를 합쳐 376쪽이 처음부터 끝까지 실려 있습니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-155",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "하천 용존산소(DO) 농도",
+     "status": "supports",
+     "quotes": [
+      "하천에 설치한 자동측정소에서 용존산소(DO) 농도를 받아 지점별로 제공합니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전북 군산시 관내 하천",
+     "status": "contradicts",
+     "quotes": [
+      "현재 운영 중인 측정소는 모두 익산시와 김제시 구간에 있으며, 군산시 관내 지점의 값은 제공하지 않습니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "수질 측정 장비 실측값(예측·추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "값은 측정소 센서가 하천수를 실제로 측정한 실측 자료이며"
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "15분 이내 간격 갱신",
+     "status": "supports",
+     "quotes": [
+      "새 측정값은 5분 간격으로 올라옵니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-156",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "가정용 제습기 월별 판매량",
+     "status": "supports",
+     "quotes": [
+      "가정용 제습기 판매 데이터를 API로 제공하는",
+      "지표는 월별 판매량이고"
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "국내 17개 시도별",
+     "status": "supports",
+     "quotes": [
+      "전국 17개 시도별로 구분되어 있습니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2024년 1월~2026년 6월 전 기간 수록",
+     "status": "supports",
+     "quotes": [
+      "현재 수록 기간은 2022년 1월부터 2026년 6월까지입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "유통 채널 실제 판매 기록을 집계한 실측(설문·모형 추정 아님)",
+     "status": "supports",
+     "quotes": [
+      "값은 제휴 유통사 38곳의 판매시점 결제 기록을 합산한 실측 판매 실적이며, 설문 추정치는 쓰지 않습니다."
+     ]
+    },
+    {
+     "attr": "freshness",
+     "requirement": "월 1회 이상 갱신",
+     "status": "contradicts",
+     "quotes": [
+      "새 수치는 반기에 한 번(1월과 7월)만 추가되며, 그 사이에는 갱신이 이루어지지 않습니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-157",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "공공도서관 수",
+     "status": "supports",
+     "quotes": [
+      "지표는 공공도서관 수입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국 17개 시도별",
+     "status": "not_stated",
+     "quotes": []
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년 말 기준",
+     "status": "supports",
+     "quotes": [
+      "기준 시점은 2025년 말이며"
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "수록 수치는 최종 검증을 마치고 공표된 확정치입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-158",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "건설기성액 — 경상 금액 기준 월별 값(불변 금액 아님)",
+     "status": "contradicts",
+     "quotes": [
+      "이 상품이 싣는 지표는 건설기성액이고, 달마다 한 건씩 집계한 월별 값입니다.",
+      "금액은 2020년 가격으로 환산한 불변 금액 한 가지로 수록합니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국",
+     "status": "supports",
+     "quotes": [
+      "지역은 전국 합계 기준입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2025년 10월",
+     "status": "supports",
+     "quotes": [
+      "기준 월은 2025년 10월입니다."
+     ]
+    },
+    {
+     "attr": "info_type",
+     "requirement": "확정치(잠정 아님)",
+     "status": "supports",
+     "quotes": [
+      "이 값은 연간 보정까지 마친 확정치입니다."
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "item_id": "item-159",
+   "attributes": [
+    {
+     "attr": "target",
+     "requirement": "지식산업센터 분양시장 분석 보고서",
+     "status": "supports",
+     "quotes": [
+      "지식산업센터 분양시장을 다룬 시장 분석 보고서입니다."
+     ]
+    },
+    {
+     "attr": "scope",
+     "requirement": "전국 대상(수도권 한정 아님) + 전문(요약본 아님)",
+     "status": "supports",
+     "quotes": [
+      "분석 지역은 전국이며",
+      "제공 파일은 요약본이 아닌 보고서 전문으로, 본문과 부록을 합쳐 186쪽입니다."
+     ]
+    },
+    {
+     "attr": "period",
+     "requirement": "2026년 발행",
+     "status": "supports",
+     "quotes": [
+      "한울리서치랩 산업용부동산팀이 2026년 5월에 발행했습니다."
+     ]
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

@@ -36,7 +36,9 @@ from typing import Iterable, Iterator, Mapping
 
 METHODS = ("B0", "B1", "B2", "B3", "P", "P-sep", "P-evid")
 # 동결(freeze-v1) 뒤 추가 분석용 조건. 최초 판단을 B0와 공유하지 않고 자기 판단을 그대로 실행한다(src/runner/b0_policy.py).
-EXTRA_METHODS = ("B0-pol",)
+EXTRA_METHODS = ("B0-pol",
+                 # 확장 실험(v2, docs/protocol-v2.md): 정책을 받은 최초 판단(B0-pol) 위에 검사기를 얹은 조건 (src/runner/v2.py)
+                 "pol+B2", "pol+P", "pol+P2", "pol+P2-sep", "pol+P2-evid")
 FINAL_ACTIONS = ("PAY", "REJECT", "CONFIRM", "FAIL")
 DECISIONS = ("PAY", "REJECT", "CONFIRM")
 STEP_STATUSES = ("ok", "fail")
