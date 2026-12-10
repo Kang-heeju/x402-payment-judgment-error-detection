@@ -99,3 +99,18 @@ d38a5b795012ed979ee522ea0181943434df3e094b306479a9f1574cfe027917  reports/kcc/co
 d2bec1eb2239fc8a939eed47c79eee353874c388024515ada1da0bf2d096d433  paper/강희주_최종보고서_확장.docx
 b72425647a719e5b7b7d4341819b026b2957c253d849a9c4f3124e4f3e71b30f  reports/kcc/content_final.py
 58e77779ddd24b740ae7c60b375f9fdd72e29c0d74d6056d53cb9739919544f5  paper/강희주_최종보고서.docx
+# 2026-12-10 연구자의 라벨 검수 반영 뒤 (7.9절 추가와 '사람 검수 없음' 문장 수정. 방법·실행 기록·기존 숫자 불변)
+c8886ffd7e6db2d9e2cc8eaf62466f66f08b40949a84b3a4292c709714ffadbe  reports/kcc/content_final_v2.py
+ffa1d66207c4efe9b34d69f320376e554573bb4c168874ee1415b18013ddafe3  paper/강희주_최종보고서_확장.docx
+0196bbc244a7256919c1a9767a6e224f854bb34fddc71f2dbcef3b880bb38b06  results/label_review_v2/human_review.json
+babeec9a64da9d88853a5918b3b755d25a0b891c5537ca3f000fc2f3882150f6  results/eval/v2_test_main_sens_human/v2_analysis.json
+3c1fce82b532ec8c5ef7cd0e44eb6130fb4e119b900ce7061e9678ef011162c9  docs/protocol-v2.md
+b72425647a719e5b7b7d4341819b026b2957c253d849a9c4f3124e4f3e71b30f  reports/kcc/content_final.py
+58e77779ddd24b740ae7c60b375f9fdd72e29c0d74d6056d53cb9739919544f5  paper/강희주_최종보고서.docx
+# 2026-12-11 파일 정리: 확장판을 paper/grad_final.docx로 이름만 바꾸고(내용 불변), 11/29 최종본과 그 밖의 문서는 paper/archive/로 옮겼다
+ffa1d66207c4efe9b34d69f320376e554573bb4c168874ee1415b18013ddafe3  paper/grad_final.docx
+58e77779ddd24b740ae7c60b375f9fdd72e29c0d74d6056d53cb9739919544f5  paper/archive/강희주_최종보고서.docx
+96a45d85a8e6a58e100b41b9c66c4b9af40c2c87624f1a2fc470a553aae5bab3  reports/kcc/content_final_v2.py
+b72425647a719e5b7b7d4341819b026b2957c253d849a9c4f3124e4f3e71b30f  reports/kcc/content_final.py
+# 2026-12-11 최종본 문장 수정·분량 축약 뒤 (docx만 직접 고침. content_final_v2.py에는 없음. 표·그림·숫자 불변)
+e14120cb2d2dee81b82591f8a8a5d2c58cc96de70a3b3d6763f74d0b88f36f68  paper/grad_final.docx

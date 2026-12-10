@@ -67,7 +67,7 @@ python3 -m src.eval.budget --runs results/runs/dev_b0.jsonl --price-in 0.15 --pr
 | 경로 | 내용 |
 |------|------|
 | `docs/v2-authoring.md` | 어려운 사례 작성 규칙(기본 시나리오 하나 → 변형 7개) |
-| `specs/v2/`, `data_v2/` | v2 명세와 생성된 사례(dev 42개, test 210개), 검수 기록 `REVIEW.md`(언어모델 블라인드 재판정, 사람 검수 아님) |
+| `specs/v2/`, `data_v2/` | v2 명세와 생성된 사례(dev 42개, test 210개), 검수 기록 `REVIEW.md`(언어모델 블라인드 재판정. 연구자 검수는 실험 뒤인 12월 10일에 추가) |
 | `src/dataset/generate_v2.py` | v2 생성기와 작성 감사(`--audit`) |
 | `src/dataset/human_review.py` | v2 사례의 사람 검수 화면. `python3 -m src.dataset.human_review serve`로 켜고 <http://127.0.0.1:8811/>에서 검수한다. 기록은 `results/label_review_v2/human_review.json` |
 | `src/agent/proposed_v2.py` | P2: 요구별 근거 검색 + 인용 확인 |
@@ -111,7 +111,7 @@ python3 -m src.runner.v2 --cases data/test --methods pol+P2 --seeds 0 1 2 --mode
     --initial-from results/runs/test_b0pol_main.jsonl --out results/runs/v2_v1test_p2_main.jsonl
 uv run --with matplotlib python reports/figures/make_v2_figure.py results/eval/v2_test_main/v2_analysis.json \
     -o reports/figures/fig3_v2_main.png
-python3 reports/kcc/build_docx.py reports/kcc/content_final_v2.py -o "paper/강희주_최종보고서_확장.docx"
+python3 reports/kcc/build_docx.py reports/kcc/content_final_v2.py -o "paper/grad_final.docx"
 ```
 
 - 실행이 중간에 멈추면 기록은 `<out>.partial`에 남고 `--resume`으로 이어서 실행한다. 업체의 요청 제한으로 실패한 실행만 다시 돌리려면 `--resume --retry-transport-fails`.
