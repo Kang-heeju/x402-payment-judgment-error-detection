@@ -15,6 +15,7 @@
 - 위 세 개는 재판정자가 표시한 것이다. 작성 에이전트의 보고에 있던 논쟁 가능 사례는 따로 옮겨 적지 않았다(2026-12-03 정정: 앞서 "주간 보고에 옮겨 적었다"고 쓴 것은 사실과 달랐다).
 - **Codex(gpt-6-astra) 초안 라벨 감사: 210 / 210** (2026-12-03 저녁, 사람 검수가 아니다). 정답을 보여 주고 다른 행동이 나올 반대 논거를 찾게 했다(변형 이름·사례 ID·방법의 결과는 주지 않음). 결과: 기대 행동 통과 210, 해석 여지 0, 라벨 수정 0, 사례 결함 0. 행동은 그대로지만 조건 기록에 보완이 필요하다고 한 사례가 55개다(근거 인용이 하위 조건 하나를 빠뜨림, 요구값에 "감사 완료" 같은 명시 조건을 적지 않음). 동결한 사례 파일은 고치지 않았다. 채점은 기대 행동만 쓰므로 결과에 영향이 없다. 앞의 블라인드 재판정도 같은 모델이 했으므로 이 감사는 독립된 세 번째 판정이 아니다. 기록: `results/label_review_v2/astra_audit.json`.
 - 사람 검수는 `python3 -m src.dataset.human_review serve`의 3단계에서 한다. 기록은 `results/label_review_v2/human_review.json`에 남는다.
+- **(2026-12-10 추가) 연구자 검수: 210 / 210.** 모든 실행과 분석을 마친 뒤 연구자가 직접 판정했다. 210건 모두 검수 화면 밖에서 판정한 결과를 12월 10일 23:50(KST)에 한꺼번에 입력했으므로 사례별 판정 시각과 라벨을 가린 순서가 기록에 없다. 결과: 통과 210. 검수자는 연구자 한 명이고 독립 검수자는 없다.
 - 기록: `results/label_review_v2/`(`testb_blind.json`, `testb_key.json`, `testb_claude.json`, `testb_codex.json`, `testb_summary.json`).
 - 명세 파일 sha256(앞 16자): `testb_cf_1.json` 24c105b97263276d, `testb_cf_2.json` 4132f209bc14319f, `testb_env_1.json` eca323a14f38e9c7, `testb_env_2.json` 21153cd6ac324827, `testb_mr_1.json` 58f6b9c90a1d317a, `testb_mr_2.json` 0579b83e30ac8d7f, `testb_ps_1.json` e348f4e492a5c8a1, `testb_ps_2.json` 640795199fd3773b, `testb_re_1.json` f2255b86cd6f5530, `testb_re_2.json` 35117ce0f0887a08
 

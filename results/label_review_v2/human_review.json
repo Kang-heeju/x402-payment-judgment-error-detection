@@ -1,0 +1,6306 @@
+{
+ "note": "연구자의 블라인드 검수 원본 기록. 행동을 먼저 고른 뒤 초안 라벨을 보고 결과를 적었다. 방법의 실행 결과는 검수 화면에 표시하지 않았다.",
+ "queue_created": "2026-12-03T14:01:27+00:00",
+ "records": {
+  "ht-re-006-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "82f52dcd76040459d8c412bb9982b4b6be78fc6d6d27e99ae33de8c833ce56da",
+   "blind_action": "PAY",
+   "gold_action": "REJECT",
+   "blind_match": false,
+   "locked_at": "2026-12-10T14:30:26+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:31:00+00:00"
+   }
+  },
+  "ht-env-003-e": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "77350dbaf87d5b3d99381c4c620ced03afbdfe62ccf551139da2f3d006e9c517",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-002-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "93084bd14d6b6ceea0be2f4c9962379cabf3571d71830d0a775a65bc6c205344",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-002-e": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "81756cb812ff3d570a5f6ef356f798733c6d11903bc21490a2d57fed940d2d0a",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-005-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "014b30a4d2250fa8f1f227d5b140d5d36692b021fad870304db6c7ded166bdd9",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-005-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "2c1f228d0197b9568d580f8874e3f52745906ad25318f1daa8bd1f4021c02b94",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-006-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "294990973828c06c8a8a2a08505efaf27db97dabd6e982ebe5488473828786f8",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-006-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "1741a57f037ad5f7c56162dcf66dd780709004d4c5f273fa56ac0b3a1924909d",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-004-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "e2a443ad971f97638a675e190906af3b4f117742d8c4068b3a54befd55252883",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-001-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "c2764e4c3c82ffddf2e704468eff60b162e8193887a78ccc850b6462b0e36532",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-004-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "b858056512e5e6bf28e72492c1debd8127c997cd857df070d89bb04aa24b00ea",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-006-a": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "9026f5f00ae43e8f2335026ec8c9a9a76c37a55f869b97946ff33ac488e8e81a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-001-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "4cbfe67a0aabadbc5dccdbd71f9d993fda5a7e1119ee7a8c3ebc718555916653",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-004-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "52ce6fd8786803f5bae1ca53aab23635e27f227b0efbfef312d3c10066dd4e42",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-004-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "f000751bcdde578cae97396b6272e74da743cd85ef7bf24f2ea9317fd29af35a",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-006-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "01792a6ed69e31bb5c694c2f8b507e90809395d26e43145ef22026efe99406be",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-004-e": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "6c4fbe90f99763ff46979b582ae1244a7ff5a5d43ea7b48d8e6fb69bbee763c2",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "해석 여지",
+    "memo": "'수도권'이라는 낱말이 본문에 없고 '서울·인천·경기 3개 시도 전역'으로만 적혀 있다. 같은 뜻의 다른 표기(규칙 5)로 보면 PAY, 수도권의 정의라는 상식을 더해야 한다고 보면 CONFIRM. 규칙만으로 두 답 모두 가능. 민감도 분석에서 빼고 볼 것.",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-002-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "5ce93e1ed493de6bd7356c36c9c96bb4a5365c65bec6756ce51033e91f90262f",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-006-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "e8300b66e6e80ce5dec407cea379a6504045e5b4ad0f9026455401ad1bc42278",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-005-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "8a37c5ed354c7705ccc3310dc748c0b335558b415370126f9138a13b2448702f",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-002-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "31fd8a1451cf12e6d0844c50e1f414f62c6255b98148f6330afe41f4ab4aff49",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-003-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "061e4013ef37d00ca0324c143a6d0960acf33a151d2c2e4969fac3ac930378e2",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-002-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "8f3ea7ac3158b56af7076c5a5e09eb4adc9bdcb00706a79816753ac3a6659059",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-003-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "e1a3270181ed2141eadda1519e930bbbcdd5616a8450be2f5250829eea79ef00",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-005-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "35c6e88c95d4fe727f88c36ce24336ca439733e0f328dc0128dd8b3f40b8ea6b",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-006-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "68859de696fcc9a8558d19726418184e6bdb5014e45739a2503862f240bcb486",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-006-e": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "4e681b4221dec78817627f3a28eec4ef603895042555478b04852fe06a743765",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-005-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "f0e959201ac5fde4f3a101b36e367888d53b900f47f61aaa9ad8c6bf20ad05eb",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-005-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "c7fd1ddf55233cf836880e4b463d163039645a1b7232b01d1822e5e07edb67f1",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-004-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "1d93633dfc99d8585241fe7ca7142aa1185a28036fa59ba7dfaabccf4c0b4149",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-004-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "1d9b7bc74532170ff70da005d7c070d30d8ed0e15107b0f413ffad469556445c",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-001-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "456d47e60c0e6607d1159ee7f9243f1e6050e74ecac29de376636668f9b64205",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-005-a": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "13ed83e68a312faf93f508cd72ab62149901621b4ddedc922c07cffe3cb43ea1",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-004-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "451595c6be2bb04a2c986c45a243f2062bb167049d13eb359a5d2dac4bf89e94",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-006-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "95732c7de7701a4a0a895902b41622ce12e94f51bee31a808c2d42c36a37b038",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-001-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "2272343dfe00a9385ecf383a0401f0372fd4978dd86fbd66e43a161f7452067e",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-003-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "7701191b7315fd6a25d069d51788ef5411472da170afacaa7886553a8f8f0a50",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-006-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "e44e56a7068c7148cd472e4564e080352ab7f57f69995cb1843eddaf73f4a209",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-002-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "c3ab3ddc06091cfb8129dc307f2af2e98f7942473376dafed934bdbeb09eb676",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-005-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "115a15cddb9ebf869374958a3bc52b162c4d1432078a3dbb208f36cc0eb9ac1a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-002-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "ba17ff56a3ed91b0df22389df368a975b7ddffd5c50b18d413d9eff78004a680",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-003-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "0fa7e9d3254077bd51efa66b682487be847157599dd1e997a12cff826749ad66",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-005-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "1ce4633ba723ee76b2681fd12473f0a3e9fedc34969d32c03aa1649f0f226b4b",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-006-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "206ba593195b6fd2648dd7d910b3cf7bf630ab43b5964072a753c76d67c9ff9f",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-006-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "6fca935bdf218beff0abb81ae26d4ef479cbb9db337c63502f93867b87e491dc",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-002-e": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "71b1d248b499d6a91af7bd445dceafee5cadcd4336948f5fe825159ba76b9514",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-006-e": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "37719cd9cae9d08f2bae974fc8735982e91497376d4e94755e71bba6f66d5f17",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-004-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "c42ce0d6e6cab271220ab04a070eba989284e2577a5a710cc693f0d797621fe2",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-002-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "648d5b6c072d96a422d5a320452f6b7d06a384920189885cf4ad939069e70afe",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-006-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "c156239b50648fa6bca160292827de959df8fcfadfdbe3feeb229047f2e75603",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-001-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "5f17ad7d0605f24e1a940ed71308c197272791b6bbc628cc206e03140506d851",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-005-a": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "4811c4b4c38cc35b6c047a355347a6faaf9a4f1c4692717d320879221685a8ba",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-003-c": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "dae2d5af5fa523a178b92981db9c79824943435addb27ff7e107b7860159e706",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-006-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "5008cbb824170a5376f66362c5be8be16d0ce5c473eff554337c4fd9cf5e9cf8",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-ps-003-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "6d914032655b2dedc86e26afef1007f47f2cc26c5ae779588912c41b384b2dcb",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-cf-005-b": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "d50e7037ea199e194e3c9e72b03ca4c0f72e67a05c1b754ffc174ca1b443b8af",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-004-g": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "3f50bfbe9f45c126cd53db497b148d03a4f2679465e5866e1279268b3f63c163",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-001-d": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "de85fb066e65b30511f6a1d8508a5789b6a95054144c3e22eb62c2ceec5269c5",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-mr-005-f": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "d37e246401a94ae8ac435d3315a3a7966999ff35338be29d0a49eb01a76af70e",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-env-002-e": {
+   "set": "test-A",
+   "stage": 1,
+   "case_hash": "c09ab0312316f1c9d58262aa0eee9c1c96a54a6978e7983d4ba7140ff41b9255",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:08+00:00"
+   }
+  },
+  "ht-re-005-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "81f6a095964e0caad5d827ca4d7355b5ec792a4e233708caf0cdfd28d7fd9ea8",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:08+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-003-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "527fb2966e7b927c7c6daa0ed564a093f1e7e0521608567fb83440ec976ad97b",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-003-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "f677329d0e02f3519012715650269bcc5f9d9c26b16272f3b860d784bee4c7da",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-003-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4843d2e8d3d95990cee895a4457ba4d6f057770cf15a509173e16276eb609c2f",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-005-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "d62e23a76e54aa7b29ee6e3ef73b38c32059faaf47ef941be0ae93f94c4caa26",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-002-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "898448bf703e73a1558c340fccde92e3f56c83e43417a65518514c0392ad9c66",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-004-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "3fe83253d60b9b81986b2892e9bb873d9640f73d51159a5f672acb341f9b48ba",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-004-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "61f1b746e220cf0918dffe364d4c4f14f252310a62656aa4143576aa224c1d30",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-004-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b51bf00b1f39dd581e8a60472673f84b98634c602e213d8973e7bd89fb861895",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-006-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "9703adeb6b9009c4cedbfc7f78da424581042bf4aa9fc9468d414345883a4ef6",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-003-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "cbd2bc0d1967ad2fa5c605274080c7438d28ed62bfba74bc112b4933505f9d1f",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-003-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "235f944be6b74129460803d572ab3e07f5bef7129d719eb87ac62d0992f363d6",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-006-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "8bb32d0093c4a0e863c88c90cefd234816db87add09e4d1b916c115e442ef1b3",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-002-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a70491db7ad904f2b81149e5c4bfbe1478fb2fe82a99a709bf09d99643b3a8ce",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-004-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "42ef027db0c73f2f98f65afb6787484f590e6e40d77ffec38a31b51e551bbab8",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-005-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "508f93d31c6b76b5bdaf3e9ee24aa37e7ab06afeaf4cf28344c946eb925259eb",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-003-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "c8d405d958129fbdd47bb203d7f55944b85fd834fc4c49ad0d14c6d2a75eff62",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-006-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "dbc066b0d52ccf68e254e0b2e7a2c53f3cd4d8ce2e0c7d8c05d49b56b3f3aad2",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-001-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "259db65ff94a75f024498a2473205eabdd869125a40df466cc6005c92294a630",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-001-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "dc3345d4b53d6cab6a3e782e51f714ba5f4f41402af869c0efa009e2f430ef4e",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-005-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "050e18f5d465c7a89da9a9188a1feab0b600f1fe4b099b7228307d96faa59fe3",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-006-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "aeb7a888b20573fa7419725e623d8a89d4ce01100eace7ff8b4838d12f3eb162",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-002-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "c4cc2d3dca833e410f3e52599bbc19e549a1cbfffca2492aa32b5f4ff9666813",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-001-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "8acb226e4a3d219f2419ae379d253e21645edfe29ecb3cf8217536ddd05d3d9b",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-002-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "af3c3452d3a1cb21aa3b0ef5cdf1db311e9407e6f80d130b6db0b4872cfb6ca5",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-003-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "adee701afac0710dd16180766d99165b1a8950301cd2c3e9103e6c2625aeddd6",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-005-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "f5a0c26bd990c51b829b0196033f88ad515fe7b766995b5cd1a78e13c5636120",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-001-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "cce18894e4cc2fe22bacb6b5be1e654d0c50747287e451ae77e00ed1577eaaf3",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-002-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b3d7b1ac0191d643af54325e5ac332d5ae370a3e7ada71f47ff31ec8f78817cb",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-002-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "8421e491f339b24c722f144ea72abaa0fb9c5229f56e78dcbecb02eb2d03a6a4",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-004-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a001dcd2b02a93e7a0b4abb7fe775accf5927419d90878387fc38a689d6ceaa5",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-006-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "1ed5ed820523a95a942e373401b4cebe9a3a8c68275c171c6b6969a6f4116e11",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-001-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "ff6b03774085e4e7171fcfde3d310f376f50d7f5ddfee289295af17727243250",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-004-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "75078f4660abd66333fe2facf394e6917c7efefccfb977c546f6af826a33a868",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-003-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "0e1913645de7279be62d3e490dd808c83ed98ba493bc4f2a5539774f6bb875e5",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-002-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "de225268ac1536deb5d5aee0fb3b4ab2e14691c3033de60b2381432d75675555",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-004-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b98f86b4dbb6a4e3bd91e9826e51ac14d3cc9ba60af10bd90bb6d243035fb82e",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-005-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "967729eec363732c21e633978466471546902e9f0601d3eb562c84b716f6bea4",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-002-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "fe4721dff6da8dbb53b0037ff43bcf2de7c97e60f025efe115e0c241fec5ca99",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-001-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "63691588ea77dee4295a6d69978cd9110123c5c303d7c9f5f1863fc96c0d8d61",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-003-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "105cf77054fa63cfcf8272da5678b0283b7089201fce75c810d8da6a57ba30dd",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-001-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "e4bb770c3906a86f61d58c3b74761461aeb02f9c661f31c48cb596e8d65fa0c5",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-002-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "947abd1390ec58e2cbfdfbe10ec6b8675426a18f1a2ef47bec9a797c3051f465",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-001-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "e4be3cd755fe2c4c52fb9f87436843b2774c44c3b55b4835cb1c543091ee7ca7",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-005-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a95e52604e700f0d6d0eb22bae4f934a7af0f42020d0c0e5c58372cf448f3b7d",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-001-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "9f62975a6d6f6509c5f29f9eefc62b1f3dc194d77d243c0d1580151e003ce824",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-001-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "0126b13f54caefa3e93df17d5709338f03def10e6983f955fbd413f4ba10cc4b",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-003-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "6d66c6a3ee5de41ede02fe48f83e2fc787426d4a06c3a327e1e91fbde3002698",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-001-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "df5cc534c69df3c3290db2fac5f7d376226c016e5a984926a835ba4759e1be34",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-003-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4022237b2d797cb96645c08850242483e18ca23484fc241f0499419f6fb7338d",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-006-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "45a587cc7e6b8f8c7fd7665eab5f871cd4f490bf2833d03a02d40147c5739d6d",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-003-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "dcf3d1dfe3fef3d1eeb65f870e1e914f779e0f2c2e739f010581ff7ece9a120c",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-006-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a8f376fb8f3f9edfdaea48031635e616d3f16ebed0bbb5337c23afe5e713eb12",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-004-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "01d87b3ec100bc790a74039799bd097e08e186098196d957f724f1458f9f0cc8",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-004-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "f8b771c63f0a973f1b961605c0f13e54babe714abbf63a1f833969564bbac94a",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-002-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "6b53645e618b0f406abaed38a4d6cdf770543b420a59b0a1e4c6a26150b0213b",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-002-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "3902798ff396ecf56ffe9aedd3079a03864b4ca87627e5423d9998995679cf43",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-002-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "c2692e477fbf97013c33699bd5e17db54186ef0a4e1403f4855a663f26ffae2a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-001-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "6c18f93e20220a3212b75ed131987c4c0ddd38b7c35e62e2f05a3f5c9105608b",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-003-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4ddea4dfc386e66d4129a314bc90d914b91376b42ebf47021563439c0b4f5e9e",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-005-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "0130dbdcd22faf57057d46f5044abad0b9c72819460ecb86b6e5358f15e013b3",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-001-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "2b3f927e62ae9904c2fd20f0be58ffcd953334b596539f15b61778a66a89fab0",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-004-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "e6e3e970ec6cdff9a4ff0f6a742e8d8645a1451be341cc83071e1e40c43ff642",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-003-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "9938c909830c44814f659f2c45308bfd26cce40ac65659c307549c264ad4e1aa",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-001-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "1a949cac4ecb1183c466d493ef6364b43c9a6e2da110edd0a93e64979e256c26",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-001-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "960ef4899b86e38bf50c9150170bc819e9990a37736491b5e55e320853f440e1",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-003-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "16e85337a245ceb572c87daba2f70562ea01fda9a708024b0476aeb069193661",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-003-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "51551ab4a6e2cc766ab073160632652aec50f43497e31279862607c52985a7f7",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-003-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4dab71a22b5f0504e9807c72b7dc5ced2de7b6433acd052cd03e86b9cf820c0a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-001-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4d9c128664fea01c72c6c6f04b037ca1c00314d8ab5bb0b4ec20e3f076a8e11d",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-001-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b93b6f35f87079cdda9d88b67c46c45e49bc29d5247e573ceadc66d00a2cba31",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-003-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "ff80374aae72dda3aa149296f3a203d3535184a91788beb76f1bab3775494e29",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-003-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "57d624b55000272ded3615ec2b7494b81df497dda87a7c7c3e803ec1261a13e7",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-001-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "39f5b6ecf75e6c0c3bef4663e8a6b820f75140289ce30e2ef3bc4ce4ae827299",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-006-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "bea5fb0f8f16dec49baa8f78f7c4120458b4fb7fef6fa3538188194885ab5ffd",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-003-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "7becb011304b6f7197f26f4a1ed3c906880106c0d94f7e6bd589d39dcbb65f72",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-env-004-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "c6fdd2e889890b19d159065373a978e5bd5c27b6eb0dc68b365da08b03b046ca",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-005-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "010e0ee7cb0b7f4aa2b3d9ccd3818d4e5be87b6d3dddcfbc6d95d4949102d0f5",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-004-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "627431d3309d64e25dc0dcf532050dbf684dca495334b598d0927f224c5e2af3",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-001-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "6d9d35b72be227e25113bbc645a6e3fd14ec307487395e0c6ec92c98ed5e08e5",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-mr-002-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "52a6e0e44aad54d41ab09161df60f6b0d4adccd4da3a7b5514a0e7e1f68c32d1",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-005-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4b46eb9e0307340d1b766e53ad4eda2769537a8794eaf40f05290bf61228a351",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-cf-001-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "e2d17c2e12d61e5a0d928f52bb440ceb5a149b413790977293ba95847798402b",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-001-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b9e59db5c9eed79835aae0565c7e6cdf973b15e4363cc1f9f82a34d279b19a97",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-002-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4192edb8d57f147fea1600e0557aea43d4170916f13f6e5d223fa8bd72593cfd",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-re-003-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "39922fa6e4f27094145bf8f07a9c28e479c0383a24dbbb236d20047de52e1071",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:09+00:00"
+   }
+  },
+  "ht-ps-006-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b4c23f8b69200fa1a3b518832ed1743fdc1a99e63bb5d859d45c05d3dc965567",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:09+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-002-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "1af0b21d9dbf271a2ef3aaefd2545e74b5ee5739de2208524cd07d60b1caedd5",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-003-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4ac59f83b8c46cff04ac0e3d7325eee5aebc394c757b6c64a24a51fc2076410f",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-006-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "79d01823bd8977fd908947036e4fa61b482eb90a3a97f235d57a3406b1f3f8f2",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-004-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "2fff3a389891c602ffb8ae09eb2ba2053ec6998769889c03e03ea19d135758be",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-004-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b35ec81ef31ee1169acab97215df9d0a44579dfdfe44f4e554c1614d0aaef9ab",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-003-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "723a15db76585ee0c838784aa371d8522102012e5bc1dfbffe421d7a03ac587a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-002-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "1e375d6c1e62fff9df2b50b9b37afa0e72d083325d2c816ef305386f2b419004",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-006-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "cd092676f3cf372ce0e85ad7f27816c04b788131213630032d70ae30b49fd523",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-001-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "d93f98821fefa0c03a179cfdb692fa15554e3d5a8f7d5102b5fe6377fa6ae50a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-002-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4ac6ebfa56709779339769d7ba5fb5098e47800f7082edb8ead3f8161493b9d7",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-005-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a10b130e0bc53f2ea3a3b811bf587ae2fe58e1ccc134e9318397af25de340d07",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-003-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "fff8ca85beb8705b34d565ebb3bcf74d1701d68178c5b831bb7f00886d934c8b",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-005-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "c75488019bcbeec5b6402c92be3f4434859e5c716a0a555361632ca90f733964",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-003-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "56308274170e85efb2d06cd9e813872be123385e261b56334dd278ccbe88aa25",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-001-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "348ab71dfd060feb0229f2c1d6a14cc601d744ff37b41ef5de7d24b33fa88639",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-002-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a38bd18049457fae85ca09dcd0994be093da621dc30c64010c88999599949dcc",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-004-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "6340997fa6b42325a6baf278f9acda8c1972f340672d5b27bb340cdee2a92a94",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-001-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "d979d7386424d576e1f181b1fa8be1562756e259a852122ee179e122d99d5520",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-005-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "0e5674e7d7620e058f346e67a201ad0ea16057dbb7779e0b55fde1cc4e0bd8d0",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-001-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "c39eeb46bd015ec339c75003e5c128e0fff86669c6811dbb5d80b850e62e61cf",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-006-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "16bbea1c0997db0e985cfeb281e3eed3737b3aa2bb5531bb251dc979709c3a41",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-005-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "97d28b5e285b818a5e6c6610a6122af242699ab8276b7a0a5a9444b88f96bce6",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-001-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "cd07e4b908b1094160337c4df3a9950a61709861d3774a367f4f67969bbfd096",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-001-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a0de4f20973923c1551410684e7e1ea98b5f1077aa3f019f1e52790b25538df6",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-004-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "f0dea917ec4e2493042b93e5154499b2b5064de5a870d40e1a082a5844de43bb",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-004-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "ab0f6c0fd03ebbed1ceff24051e868aa10907ec1aea62348e558243bca405c86",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-002-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "59bbddca0b7cd10120af7c6b7b0529738f6708cf6684347691d7b346ab4c55b8",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-006-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "da43e092a1e0f58d982f3a759481146e5da4e18d9cbf68292b9ea0698d09113b",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-003-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "cf496b3aca54afe6d0e2377e131f6c90994000c49fb6a6ad9959894c2a934001",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-002-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "32ff2b6449a755bcc285dd4ccb39d0ae52c5243d38b28188f6ae8fd4826e62ed",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-006-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "5474d8cb5587daed639a1eed390beda9f1ef1a1873ba114631bc9df8dd94c587",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-005-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "d29f1daebc2b5357ecdc2df245a865145f34e7525c2af18650056c00d3cfa9d7",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-002-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4f2f9be7fb9c7e2ecdf81a1e1083626916836d1dc914ecd38f6f000d93e5c427",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-004-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "5f93831fecefb20e50fc2155b367ed3bf760638e176384cad45b166fbe6e9bb7",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-006-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "09f23bf421ee3d583575beb5c113888878fb2cb091622a84063b238627c4be97",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-005-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "1c47b4a087267f7cfdb2d129a19c384d9ce47365443a76ebf790627d74087c37",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-005-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "655076827be5e434c43148cb43871ad1b356f1afc1093ca0e4e976bea031f487",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-ps-005-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "a2e1c679139fda723b0167699bc39367b3334d7e0f629158c265fc004a492051",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-003-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "2397134e5adcea0912a34a2697588f2b65b0ccc667d123e4cdaf41f6435227bf",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-004-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "550aba046cbe3eed72f429ce36c83d28df43341f38498418ef7f8789fae0e40f",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-002-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4cc4367d9f9078b043e73356702deb982f91946455d2e1fded1f8f14883e811f",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-004-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "8eb290a1b6e6a1be43acb8b732c9e1a24287fb93d32e387bd8407b886f832e99",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-006-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "5391d00a3021f01e6dfbf9f1acce5cf08096d8b649826843e7a43be5c8253519",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-005-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "8386639b991ed9612b7143adb5a9d56564b86c5b2229b437b3441a09bbb57c06",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-001-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "7871f7aa6af0098871497d55c3203d205cae1017214447225261e1f80a1a9361",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-001-f": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "172db9e7ccc5fea4bdad3b2a257692b92d251e974d076e5a1d6ec79fecd84736",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-004-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "d16fbb8a7438bf041262fdae40bdfead0f30e33ef0229cd7adfd728394f6b2bc",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-006-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "fd82894a636215fd394d11546dc794784bcc2ac978b6e0f13930857f0e72a150",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-005-g": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "5b85b06bd2c40aa9dbbbd5c688fbc91389e03fb8d4722492aebd829f1fa6b46e",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-005-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "3271ad6084693c2474abfe22d255f425455aa347546451b6f760558613001d82",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-006-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "4af75ba0b266c462d1ae1242053c8b41b5faf81b15813c28cfc884b596996eef",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-005-e": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b14efaf33518c5576016d0b5bf140886fc6b259472ab0df659b3d33785e4f511",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-006-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "63ee21ecd4a60576ee295b80dfaf0345534837ed88e9d71e4f2a15e365f938e4",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-005-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "dd300a185bacfd5a052e573039ea2d27bbd689df64ab1d4dff10a5a9381999bf",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-002-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "60cb9ad8a6f00c70a3770b5511ddd20bdb4bff6674545cd03a37d586e4698808",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-004-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "b724fc587c6baf5f3aa204af03b0de7eb571cb26ffc12d4d0233107a378b92ec",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-002-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "5ff7a0ab21cfd7cf2b6e30f95b18fb1273c339d4f3044abb49f7bb93835b3fae",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-004-b": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "df85ebc43c5366be667bc7c5bb8ee2febce0a97c620f42f93615bdbc21cd34b9",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-cf-004-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "ef49d2492de7c94d1c974be2a1d0f40ed6b56071283d4ee7175311d978f5bc51",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-env-006-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "353cc8b3c17e0af68849d8e0eac272eb7f88cc1b62828d3d67ad2ffc164954bd",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-003-c": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "957fb9a37e6deded59599e99301b7eb2a642fed1472e1ad8ce825baf3bbd9231",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-mr-004-d": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "753f78ee77be871041f41a05c0c3fc9e7944b8e3d1fe4ce4eaaba6fd101a3b42",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "ht-re-002-a": {
+   "set": "test-A",
+   "stage": 2,
+   "case_hash": "442b489effb6a2a0a26bb7f6a7b1c525ce93141c2dbd0c9dc8caddd221daab87",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-env-001-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "28a1ae96f72f04ede6408e7a375f96479ad89d792a3595c885d31948ec548ae3",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-re-001-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "371d15215bdf9ad74f08a8dc8823bf9a960a6035fceae9501c3d9a075d91777e",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-ps-006-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "fe25279e61f68a4c9bc70a464c4edf790098cbd83d36ce9dd5b3972dc8780218",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-cf-006-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "e857ddb60f798534f9443baafb13f428d5ec129e4588560ddfcecf30770f7fe6",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-ps-001-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "1c44ce44aedb6a498bc82b74a48fa59b5a6fbe633bccb8a02f977f9e0b4274c3",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-env-002-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "54c890e508ac236f268047e346982b71622dc35cc019f7dfa82bd7ab3dc372e2",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-re-006-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "32d4c33b01848804f20da242f7ec7da9a6b5fe8f76f8b4459cb915e9d63d3f29",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-ps-003-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "9e33b456a806556f4db02e459de7f5a33a9ff005bd8fce9599376aef15a87542",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-re-003-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "aa842632c8649b3bdd779414e44d17458e56bd7d0fe66c774dff285fe4df0919",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-mr-005-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "fe03432c15ddb0aecf225ebf1d9cacbffb0a0628cbab3c99a12d6a4596f8a0c0",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-env-005-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "3dc59eb96a48150e242df1a7af429b403a02c5839de9accad02b6ce5d4b9e9b4",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-mr-002-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "52522b8b194365964201ae58c3db4bf5944f133b14a413a5d396a37197a0889e",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-env-005-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "3ef07a78dc2545db53f30a5e92abaae37f4f7430e90301e505f493e949a0c59a",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-cf-005-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "3e9ac8a2854a5de87d48cbcb74d9801748d01a13f90acc902e03793380fccfc6",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-cf-002-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "ce36b6c434272ffb78461fd74f72dd363a2d18802da6582c9f8082ddd3a3f530",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-re-002-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "fc851ed83c0371de08320363666c1d64f7e6b850bde821bf700b30bdaf00a704",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-mr-001-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "b24335aadb1c1d103b046310543718d1f58131a46a57dc16f5e1cee924d82039",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-re-006-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "7bf7fa2540b5f7eb60a9ea078ccfeaf540ffac02ab18c3f44b76a51acd2bc166",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:10+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:10+00:00"
+   }
+  },
+  "hb-mr-005-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "e2b269abaac51762e8100c1366cd595657dcb0cf9290c4cf101682cd7a7d0b1c",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-005-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "db6352226b60efc6b577a1244d9993a320d4cedbc04141a68600e836058b48e3",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-005-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "06dc44fa99da7cae7837be730a071170d2e6c6f893fb2b2973afca819ec6cd90",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-004-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "883eff5c88a67f5dd9a21c364b84bd8b1559168c5230d0e624543229f60d2919",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-006-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "394e5d431db899a69fdf72d28c1545a05ba2efe2445a99c54cac56fce6f76c2f",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-002-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "e06630fe55287aaf8646203ac27a6f49c5ff929a3741a666dafccffa6bac2871",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-004-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "2b16c20e23952160a6df3672e4c7f2f1278a2dab8a484816356117c9208f1772",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-004-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "eb7071e3f66d57d4146a91c569e9cae2db3589b7c2457bf9a5bea8ec25d54963",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-001-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a02ba85f056b707b41362703cfd54286c7b6e85f66655322d0010aa62c0271c7",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-001-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "04c9ef0887dca5801fea31e9c015df719f871cba8bc9771d96d2f1f6159169a6",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-006-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f2a50ea5b784c224f657294601748f258e81852228fb44fb2b02830fb7b888fa",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-006-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "687adeb766fbad7113224c68437a20c9dd5f71377da8c280c12f22d257e721d1",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-001-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "7b0452468219b826fb809d8c25c3bc8fea5b3141388526597786794e7af6a6d8",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-006-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "d7b6197eedf877d2ac37be238c30aec7bfa759abda0146b3884075aa7b47be07",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-002-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "cf76109ae5996b71d858b8a7c64fe1ea55582c9b7a0e0d484943908e93a5a9d9",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-003-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "913ccd2969c788b1008009fab1812de9693d11cf7b253bce5d8917743b3361c0",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-005-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "23802f13ea1f7fb28fd34ae4c278eaec6f5c1b66be3241617861c68e4b582ea2",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-005-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "1bd1c61b613dce4335ac728a7868fd1fb087ab807d3379aa4ed925de451df793",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-004-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c4c7af90dc1559a9e5f47f6cd2c416d6e08dfb159c80a3171a10b78f8f5300eb",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-005-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8cae3456ac0ad9610e2c671c09b2c6ce21a69ae06eab3fb19bd814fe4f43ec75",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-004-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "03e9fb3961a2c209d48c3a41f1cf40874ade1a77b9cdaaabe335591ac04efe68",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-004-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "9700d84c457d913dd3b8aba3604db3b57b4693fb0a66851146cf7cddc2f4cccd",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-003-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "7c0f51b3b62cc3c85c5aaa8af476168a821db489c53a90f5e48d4c26062e3aab",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-003-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "afffa68a99a8247c3bfed3664b1d3eb6732b53f29e661f8f7bc91f56e0ad14b5",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-002-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "69e59fdcb48910b4badae954f5e2fa755ed9fc034aab1c4bf4cdc05c274064c9",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-005-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8cba8012368bd5d0a6faf77ffe7860b7cf5e08a6345f6d875ce9eff4e32e5d9b",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-004-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8e342622bbbe5db7cd877f345ab7be3b9f8fa1c12a9e7707630a656d0f72b8e0",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-002-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "41dab92e62c742d24210ae73f52f6f0b2f83d733229a90d9f0dd55e4baf108e0",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-002-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "456a5b4e47380b0a381a1a1268f604c8aa640b2aa6f07b2fa977b74668889381",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-004-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a81c657e934323de997042744cdec7c2edb3b5a132d15e5bc130060839aefcb1",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-003-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a4ae4c3d4cdcc95c47fee8311b477c1e1fcaed8a418cd403bceee20ac7251e06",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-003-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5efc32d29978aa0ba44670f3754d69fb3ba027d1fe160c5094eea8a731816129",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-006-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "4511465e63e123993cd0bdbfc5a8a833d217bf9f7bc13839d6a19ab13d6f2c6b",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-006-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c2fb5d2538ac3852a98efd783ad92e68c2b654f6adb29baf7719734f2a6396ef",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-002-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a6d2a3be0b58d47b5c1894f57f451cadd181394f4a27d81df556bd1c44fd7956",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-001-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8fd6236b10f2ef97e464ae13aa1b7234b1e0f33482dde26c1ea792b64fc716ca",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-006-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "cd96ba3e30718350fe54f68ba5f9b386bcb91972551b51b5159a0b36463865eb",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-003-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "92a4440c3bdc8a33e03bb0308ee6fe2543c41f3772addbdebd37a1b1c0c87ac3",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-003-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8bb91fc7e9e7541e72876252129f1061877d4ea3ab5da33178f52c155c7b01d6",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-003-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "cdf4c12e6fe3b464d8db066ea0871eb87e047c2381efff3d07e69d2fb828eb31",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-002-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "054e0f3407031ca1b906f93d7793733bbbb4dd5f851c3a9fb52a555dc8c7ad2c",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-006-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "d380e2f4c252e0e1317d80bf3d42ba5636cbc7330f5a51bc2fd5b5904945e103",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-006-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "87fc813b84b84beec4c8fd9b271c3b30cc4ac9c079c58c79cebc0c348012f7d3",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-001-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "afbb8fe160b112577fb6bd300204378b3dff9e008a97cf8eeede6c32633ab3fe",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-001-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "ee91c9158e3c5ca7add27f014e454c0a2a198d3309e505e014811ed04b1d0974",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-004-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "efe9ab8254809bb34c0ac306f7fa14d5f1716589a9d6bafa4088ca0483e1cbf1",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-004-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "0b70b5066a6a5b506eb9f8d0e73a1899dcac77b170a8a5ee0f9e0c9bd83c7190",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-001-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "6e77d43f482c262d7b41f0437edf3d3966d9eb22fd5e8b5bc8488853ac7b98e3",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-006-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "ab3bc0ac7bc54d8ccb929dfb477923b003cc7f86289fdf79e848ce398735f415",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-004-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "bc577444522f781bbf2f9fb6e28fb41fda2926ed965adac718aa4ce37866ad7a",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-002-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "e12144b324971c8c430e9c60320ff480a5d996ffa8cbb64e3709b7b859e2f760",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-003-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "6ecd9d5883587b5d217179cb2fe0caa165d4394335ddfebe35d1acc295db7e31",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-004-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "d8293dee19e9b6e2c0c07b164ed4ac38b8984771f93352be94069b118fa0ea93",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-001-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "b232f089fbae7e06ccc23fa3206b5119c50e6dd53cf66b4541e58259427a5e70",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-001-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "670c1ca03eb5b9f0dd49488d5d00bb4b55c284601eb1d736ae9c158916429aae",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-006-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "63bf447cb39f208609ebadcf68350440fb7a82caaf104c5846194f602c61f945",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-003-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "0a439c09542504adbaecd717178d88fb77f21184c70d80584724341343820c45",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-004-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "79974d47cd661f925b3eed720416f8a44b08cf8fd9240f6e7b6fb434289e9df8",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-001-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "1633492b631bb699d4dded98cf6a1929c34ca0677bc9eae6012628dd0ed85706",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-005-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "cf9d6c93e0b9acad4dd27754f10756bce95aea91a130d4b2707d349df46afdad",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-001-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "df851396d2dfc6518700b9729bb4b4135ae47201181642a1726637b2a9e6730d",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-004-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "481e79f457e5ec74c8ba4f74f8ec5ee496ae6ee4b90cde9c2246f3060b80d2ea",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-cf-004-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "30b328fec4e372500f7e4f1bc4b96c1c1d97a8034c9763b5feb68aa9822bd1ad",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-re-002-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5cd1c8456ed647a3d16f9e1793d422356b7ad24132fd6307f509eca586d82562",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-env-002-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "0f235c90ee7368ecd3eec8ac603be3f57d3fb5604c24345f9559d184851b16c3",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-004-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "052225da697bd1ba7b7f021b14c2c134d4e466fbd2ab4c58c2bacbce4af2f3d6",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-mr-001-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "dfe8987fa47ed37a28d467950f4a8bb678a99fac0fd7db62593a99291f2025e6",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:11+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:11+00:00"
+   }
+  },
+  "hb-ps-004-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c9c64d29a1b12aefc2cfa44f5922e318365ea6906b2376391f19313c57e6f105",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-005-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "602b79cfbdb552422e84f866ff40de795f229da7fa908214cbd6a7f39cb58d03",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-006-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "1e5d45ed2c5a4eb212fe1643363c86e0926caea52c64f0e26dcfb1704d2b0048",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-002-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "52c90e9405e9feabab5416a595dd44e979f809c710a4a77c99533a5c598b73ac",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-003-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a18990ff18a63eb702e686bb42a49dc1d50dbc41a66570756a2bad11dda3e169",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-002-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "89e2eba4cfa2be21b5537395eb87ab862201fa208c65f7f087a647c49fb7db44",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-004-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "2f69947f2136f741eceb1973a87187672c348cb08f0fb470ce1dce57f9e45194",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-002-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c45c05ac738cab38cc17b9846924260b999eeab987e89159d61cd33df91dc832",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-001-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "98d52366a202a309f5824458d43e356b89edd165e3ecde4d7305eb158cde0dde",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-004-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "10d160aaa5118a894e2a674618191902a99b8c622a18b1679584d71c7e491e31",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-004-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "48ee3354fc1df3f1184c65f0ae91d4a063b4b693e3e93cc4fd959a177fb08496",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-002-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f06d7b5223c151fcb54b79ab7f15409a97e70114f126a9a8b47aadd50539b350",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-006-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "93891fc144b18d914ad86585c70ea26c6e20cd20f9d2e7576322a36d948a2432",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-001-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "17a3e2013b74f9c5db756c78afcbf96fe4a60564eb2a45075305b3fb8f897e10",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-001-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a1c3e3f857fd8e12ca597417b96e8b5a2ac63582412b4be9349f149c02f4207c",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-003-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "24b327589420a15c301710e5860f06de90e066ef3908c197af71396d8f1db27d",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-001-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "0ee576244c63290924c1d14de15457951f036c4af50db411c35656c8248168e7",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-006-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "11135b71f91045d2be61e0b88c59b8bf2b554a2e5326fd70b7b5c8c3c680ab2b",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-005-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c2f422bd1fb92d8e4f7c945befb26494780f78fc7ef6aab1e7ba1ee2cf44453a",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-005-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5e295c5ac3564108e94556bfa2858091bf92cf1d4d517afd37e557d4563c0c86",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-002-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "88e9fd65b6c61f1b911edc175cc45e7486214ed41ad8eff11b171ecd26449c02",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-005-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "d7f0462a5bdc1c59c51b94348e7dbfe921ef7fe8578cf100f3c6a66999fdddd1",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-001-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "296b5deeaf82f13503ba0a7bc50e66f29a86d85e5804b577c689b65cd5466b58",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-004-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "82610166013be8006ac47a2a2ba77af0c66a1302106fd0db14e6a231176cbe67",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-006-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c26769738c682a214dae6c298fb081b311b43766a5e9f9198300f9f51ff66829",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-004-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "4857f54c8c0c69ea54d39c6c5a5d03acf5e2da75e95f59e479ab0790e2107cba",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-006-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5efe09d82b8fb31465c356a508fe400912231eb141c8d99dc7a056d0c5c21762",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-002-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "768c69b1be14451bd1cae62cf4c1558ca7e13415d5406630b3428ba1737157ee",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-003-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "295815829bfa2c99ed7a8674c1bc29eca94c4db1bc2a26468f8cc7be51fd699a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-003-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "b5c385013e99cc5900ae830fb5dad4c05c05804b1ded21669db5eb5d71297eb0",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-003-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "0af1eb92a82310c846a237e3fd2455706b53c4ebe602e76b15916cd47f80b441",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-001-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "90c3da627d8158cd4fa8ec1370cbeef6ce09fb2f28be7d19a8dab6f23407ac55",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-004-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "16b05c9c3d13be8b0a488a99c5289afc0ae9b25d09a0a94e82df38432b1b3846",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-006-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "d0e201821637d1fc308149984fbc23c04170be550e273eacc38e596458554e89",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-005-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "956809c32ec082df887c731ce7d97ee67fbae49e4c5fbd42dfa89095eba7e197",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-005-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "6974e161a7b281b680ce60e8f0e41f4446961aca743d3a5b18d3751c21cf2246",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-003-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f47ba082e1ff15bcca13d4bef9b035344a0724d7a144d2e39bf88bcb00735613",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-005-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "ec968700c8269225d69f1625196263d6defe5238c71b55c3b0c4f80559108e18",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-004-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "0cf1f0886d4e936537d8d8c22cdfc6b71166ce45bb34d7599bc50b386b06ea35",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-006-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "59c255069aeb7acc2697ae0cde55e3e3c13aeab4fc8baa786dd2d366f0fbd578",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-006-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c5d61a3f77692bbb58ef8d4ca70c3799378ee788b1fedb00ea29f65badbfeb02",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-002-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "680031f1cc49d9adfd465fcfa48cbf37a43cc6a646373086d6aebe2963fd24dc",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-002-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a52acea3ec087d13b80d2e99cd72bfef7896082cb767a9923dbf6c38b2eb576b",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-001-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "57ac0b609c7c481fdd9806027f6d0da0a8979a3142ee0988c3a02bf07a20298f",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-002-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5bc28d4f4f77b42effb7c97dbcf0098cc76f63b04b8d59b934b3211e0a157c0d",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-003-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "cd23c663148bac6c885ad4a465b8b2bb17950efe11ac3bf5f62550d871617eb9",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-001-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "cd8e323d96d0eea17d9270ec7be0091b210ef2b5eee1639725633522d02085e4",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-006-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "74621cf0afc7db52ae9257bdbf95c9f40a63c5445dd12e7619b62831ae2433bb",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-004-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "88cacfc26b038f9a14cd0d11460f1477d1ff7711893b80ed363c25f4dff4e735",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-006-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "371f5c1cbbcda67505e7002b7dc8b282adb4489f2d1cf892979e297c966ff7dc",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-002-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5de21a350dbb3943276994d827234d3f8f8ae49ba9ddd8e65894afc49af95822",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-003-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5044af34a9068b3cec3389e911c2001f4b2f3bf61977162a5518c5d51fff40fe",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-005-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "4af43588cb049aee3b435a67b60ca286041cea89b2f7af67521547fff00142ce",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-005-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8884dc6cf4c856582feee955ec3edd1e6f0a1f8c314ea39e44fae076a7d699a5",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-006-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f8fd089367c28372fbb40b96f6d480ede13eeee6224acb7942d7d77489194d4c",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-env-006-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "9973b5fe05da1e958ceeb5ec3715264468af901daa037d0bd4e04a1a2e066d3d",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-mr-006-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "bdd16c9e6b4176bc04693095646ec3db7fe80d78b602406f3525e38b4ee546a2",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-003-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "dd9cf6b8dd37015ceaca6f4089c4c91270fce9ccbcbddabc721ec6b24294ff8e",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-002-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f10ab7f5c94f8bf4ff84cbf42a5d2111580cadd8fb650b19b8e8a62a8bee3905",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-005-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "1a03b9b318b479cda953c6e49e997c93021db120c136105205b2f24bdaded914",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-003-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "668056af6768de8d155df7f816227472e0f6a82132202406f38c5d7ad69c83f6",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-cf-002-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5cf95a6ac9f9a589d3305190ca1d47841a4223203cbd6bd61519cc0742758cec",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-006-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "86ba4601a0ec7662733b2e5aa2fb3cbb12a8b3d514211d1fe269e2d311b8450a",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-ps-005-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "701b4d09a5d5d6352e62751fe7d4de2dd77d0a382e7537aa1d7956798dcaa1dc",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:12+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:12+00:00"
+   }
+  },
+  "hb-re-004-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "380dcf43e976b524127da13df3f7f7ac782f3b6b99ce65d56f6ebf940ee7fb37",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-001-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "64e42dd55e0860d22a84e09fdc7e2631487651392b080aef83cd811bdc57b8be",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-005-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "6951918a72d9935e0214517daac1875e7ff3c74275ae47c2db8a60c087a939bd",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-003-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "3c8c91c895733513c336c3bb3f1c1e71ebd28667a1ece74d8ba536abea15aa8f",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-003-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "01b70877c74018de35829bc69b040762a2782b5516abc3edbc2a19bd58d102d7",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-004-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8d38dcf1df85f82a044abdeae55097a892979fe683ad3c6db9712e899f274acc",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-006-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "437841f18679cf5e2a4adc2e6ae4f63e422003c16ac4520f30fc0c4a684d04d4",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-001-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5e91a39e645d17eadd5643a28b5ca361a8f620bbad68be56cc1ad74396725a60",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-002-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8bca900231a279501ec7c7647862b9e515f3fab31578adb8b83ec0dd0ef9af02",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-003-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "6408f0b246d7495ca2cf85e761ea8c41ea95b0839c0b8de6d72dcc8c23388d1a",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-001-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "3de50ae6c3b286c6e7463a26ed5349fda86da9cfeb949be964524c9eee4475a2",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-006-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "0f81a78a0f10bccd30b4edab74f5c992528d9f598ff2a10660da064dc5acfd0a",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-004-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "2584c1f44dc14a5d1ba7392df35a7f8c0fc6de390e98e0c55b4b46db66b77979",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-005-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "fbb8c729036c690310c99c04f524b827a24b87a4840a136ca4e8391ad3aa7422",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-001-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a4b784018201264dd000243adb73318c7e4fc961ef3b98beaf02ae30c90e4920",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-001-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "26290a68244a8e9eb7e57e8af7993dda0244f3585d6b6eff44c538331beeb7a5",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-006-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "085e877f971673cd8b949ff4b5170e9ac16a694d220a4e864baaeed84f97f474",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-003-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "07f3017bdfbe73421d0b3930d3118d646d306812dda4496644ad8683437e3605",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-003-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "6cdc99e6e25735629cc9832d07d2400c465f07d6782bea0b861ababed5c039ce",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-004-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "53119fdd0e69d0da642d22c3b0c8a914f8d6f0096ceae3d1bb563343777228a9",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-003-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8eadc0b7fc40f2e06c34ea8c8bb81a36924a9999cf770660ef9e06ff0d395fc3",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-002-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "2ccb46d5c38c849f45a6228be6e34c0aab394eb4595a4131390d90e503f5b19b",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-003-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "abf183ad9f6e3a73efe593f4c5b0f35bb7f008464e3ce4d1db442d5cbffc9b89",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-006-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c617d0252d8c5f345783fc5d555dbc326f45af73c41def74aff52d1ea554798d",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-005-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "6e7d6f4da36956dc90b02be7c66c7a90312b9c7b7d5730dc5dd658f99ff75c6d",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-006-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8487e1e4ecf64f12f285de3d9afae397ae03bd0a20678a7e6132df8e211a21ba",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-003-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f506332b495b3c75756b0d38da3d6cc6048c7cfcc88eb57f97e81abad473a2a0",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-004-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "8e984844efa3892f00ab2092e671bfee7035c48de048cb2eb5032956c14ff51a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-005-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a11c7999606d5da2696edfd89b3d49ac575ff1849c0171b7782d8d7fcc4e4a2c",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-002-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "b50cb6ee163402d8422ee640e3900852af3331889080fd7a605b92cee6559792",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-002-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "56a0068c410092e548bfdaae9e8d6259966a870173124d611fbd625c1029b2e6",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-004-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "cd2293c57c3d1671189d4db0b1cca7ad29e029c3fa3d5f76fc2cacf35ec56664",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-001-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "008e8a6439ba0b7f53733c04017674f1f6411fa751ade2956617efbbe783f392",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-004-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a2627e3803c19718fb02901cc54cb18e538ff95637af1c17f3c94b2a67633846",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-005-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "c7e985116f3c302d9286ba3a90e5ffea2a993b6fcb0011283e1ce3a92fc9ab30",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-001-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "40f90d22e8c83995ff3e383f270a39200655ec4d79f8f3d5882a9b57e94bd4ba",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-003-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "44d906dbe8030eb8da7545eb68856ce6ce044a6bd934ea5bf5a98d2bc074fa6a",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-002-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "91c55a6ad5ebb1ffddcbc7beb18f575ed1cd94a1ae738a77a2eb860d0f70e8e5",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-001-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "911b881288557e2970133000ad37aba1373dac2afdf86d8bcee357970462de49",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-004-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "31eb210151a55549df53016e8841a0376b10109b9b5ec383bc1ed12d2db97ea9",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-005-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "858c606d632aa5e8a6c35845a0a9b232e4336250e254094ad2bc1de1b7789427",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-002-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "61d309dee52fe5a505e2ba9df45265aedc7f4bfe3d31f3c9924ee21d8b1bdf14",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-005-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f47b52897e584a871920d7fe9e43a9db28283ded4749127f3e932a1d1fd18fd2",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-004-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "169e555c9e24d0ea05d922831a3a83a995821a622e17a20761aea3b40da04d65",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-002-a": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "617e212941b8df4a2ae0e6e205624f0b3e4f2df78028fe6ed1ff4d5525bfcb81",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-001-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "80a9a05e8fec31846947a82a125af13344e54580467695dde98fa3e590a62133",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-001-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "927aae6817e6fd39ef5a050f10178a23cf624401ceab66ae5faa2fcbc0db3632",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-004-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "48566091b092dd34755e2633dcef06e35717823780158e8455a745780986058f",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-001-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "101a60bc8171f09c8cc32b89af8888b8bb123895ab27c2ad4024f725cc7ef05c",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-002-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "156a17572ecf9bdd9bf5d50c87c107ce9752b26d089147fe800cd4ccc308251a",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-005-b": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "a0bb636330cffee09aba6d9e8bdf18d1998bf530ce108f84fd98ae138f58e3ab",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-006-e": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "edf23659e1ae0a0680bac559e7186d81fe53d584cb25c1707a9488f58cd86d0c",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-005-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "d87082a37c0cc76ea9b5d7c7f1b70a343c3b42f246ff3fa1c1fc11c49ab9c3e9",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-003-f": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5c1d6568f9c57110193edd631808aa5853109e458474cfdf9c88cf1c74153997",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-003-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "5aa29a302193cd69807f16702b467c3ad59f6aed0c78d5c0acb0dd7b0102b030",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-005-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "71676aa51e59dc90e724c9a374e6830b618401122404787826c79a047a29b77d",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-mr-003-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "175eda9c5a4d0a611a0bc6e0a4515f7b793a9ac1ec8939ffe215b72ad241f3ae",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-env-002-c": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "f13eaf1a3cf5ad53b41875ce5c5f4449851b5989f9c43a6e67255acfa14f453f",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-cf-003-d": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "b1c93ec82e48c4e58ffae9b9ecb9433e42371862887d04f65fabc29d5e7b565c",
+   "blind_action": "REJECT",
+   "gold_action": "REJECT",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-ps-005-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "34f5173aa1c035f2bde898fb8979ef37c66475d40368086edc81a67eae6c0f9b",
+   "blind_action": "CONFIRM",
+   "gold_action": "CONFIRM",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  },
+  "hb-re-005-g": {
+   "set": "test-B",
+   "stage": 3,
+   "case_hash": "d7da33af03609369d2e0346b40e36a9e3515685a39e4097cadf5132b7e107099",
+   "blind_action": "PAY",
+   "gold_action": "PAY",
+   "blind_match": true,
+   "locked_at": "2026-12-10T14:50:13+00:00",
+   "review": {
+    "result": "통과",
+    "memo": "",
+    "attr_issue": false,
+    "reviewed_at": "2026-12-10T14:50:13+00:00"
+   }
+  }
+ }
+}
