@@ -2,8 +2,6 @@
 
 졸업논문 "AI Agent의 x402 기반 자율 결제에서 판단 오류 탐지 및 자기진단 방법 연구"의 코드·데이터·문서 저장소다. 결제 조건은 모두 유효하지만 사용자 목적에 맞지 않는 구매를, 결제 승인 직전에 검사기로 얼마나 막을 수 있는지 본다.
 
-현재 진행 상황과 남은 일은 [`PROGRESS.md`](PROGRESS.md)에 있다.
-
 ## 구성
 
 | 경로 | 내용 |
@@ -20,7 +18,7 @@
 | `src/eval/` | 채점(`report.py`), 실패 분석(`analysis.py`), 예산표(`budget.py`) |
 | `src/dataset/` | 사례 검증, 사례 생성, 오프셋 계산, 재라벨링 도구 |
 | `results/` | 실행 기록과 채점 결과 |
-| `reports/`, `paper/` | 주간 보고, 보고서 생성 스크립트와 제출 문서 |
+| `reports/`, `paper/` | 주간 보고, 그림 생성 스크립트와 제출 문서(최종 보고서, 발표 자료) |
 
 ## 준비
 
@@ -75,7 +73,6 @@ python3 -m src.eval.budget --runs results/runs/dev_b0.jsonl --price-in 0.15 --pr
 | `src/eval/v2_analysis.py`, `src/eval/v2_models.py` | 묶음 부트스트랩, 부호 순열 검정, Holm 보정, 손익 분기, 에이전트 모델 비교 |
 | `results/eval/v1_reanalysis`, `results/eval/v2_*` | 본 실험 자료 재분석, v2 결과 |
 | `data_v2/test_b/` | 복제 세트 test-B 210개(동결). 실행 결과는 `results/eval/v2_testb_main`, 두 세트를 합친 보조 분석은 `v2_testab_main`, P2의 ablation은 `v2_test_ablation`·`v2_testb_ablation`·`v2_testab_ablation`, 본 실험 test에서의 세 검사기는 `v2_v1test_chk` |
-| `reports/kcc/content_final_v2.py` | 최종 보고서 + 확장 실험 판의 원고. 11/29 최종본(`content_final.py`)은 그대로 두고 2.4절·7절·참고문헌을 더한다 |
 | `reports/figures/make_v2_figure.py` | 확장 실험 그림(그림 3) |
 
 ```bash
@@ -103,7 +100,7 @@ python3 -m src.eval.v2_analysis --cases data_v2/test --runs results/runs/v2_test
     --manifest specs/v2/generation/test_manifest.json --pair pol+P2 B0-pol --primary pol+P2 B0-pol wrong_payment \
     --out results/eval/v2_test_main
 
-# 에이전트 모델 비교, 사람 검수 라벨(본 실험 test)에서의 P2, 그림과 확장판 보고서
+# 에이전트 모델 비교, 사람 검수 라벨(본 실험 test)에서의 P2, 그림
 python3 -m src.eval.v2_models --cases data_v2/test --reference main --model main=results/runs/v2_test_base_main.jsonl \
     --model granite8=results/runs/v2_test_base_granite8.jsonl --manifest specs/v2/generation/test_manifest.json \
     --out results/eval/v2_test_models
@@ -111,7 +108,6 @@ python3 -m src.runner.v2 --cases data/test --methods pol+P2 --seeds 0 1 2 --mode
     --initial-from results/runs/test_b0pol_main.jsonl --out results/runs/v2_v1test_p2_main.jsonl
 uv run --with matplotlib python reports/figures/make_v2_figure.py results/eval/v2_test_main/v2_analysis.json \
     -o reports/figures/fig3_v2_main.png
-python3 reports/kcc/build_docx.py reports/kcc/content_final_v2.py -o "paper/grad_final.docx"
 ```
 
 - 실행이 중간에 멈추면 기록은 `<out>.partial`에 남고 `--resume`으로 이어서 실행한다. 업체의 요청 제한으로 실패한 실행만 다시 돌리려면 `--resume --retry-transport-fails`.
